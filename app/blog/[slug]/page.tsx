@@ -81,7 +81,7 @@ export default async function BlogPage({
       <div
         className="prose prose-lg max-w-none mt-12 prose-a:text-blue-600 prose-a:underline"
         dangerouslySetInnerHTML={{
-          __html: post.contentHtml,
+          __html: post.contentHtml ?? "",
         }}
       />
 

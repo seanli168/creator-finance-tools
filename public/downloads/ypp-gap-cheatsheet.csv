@@ -1,0 +1,13 @@
+﻿route,watch_hours_now,watch_hours_needed,watch_hours_gap,watch_minutes_per_day_365d,qualified_shorts_views_now,shorts_views_needed,shorts_views_gap,shorts_views_per_day_90d,notes
+500-subscriber earlier access,5000,3000,0,0,0,3000000,3000000,33333.333333,"Shorts pace assumes 0 current qualifying views"
+500-subscriber earlier access,3000,3000,0,0,0,3000000,3000000,33333.333333,"Shorts pace assumes 0 current qualifying views"
+500-subscriber earlier access,1000,3000,2000,328.767123,0,3000000,3000000,33333.333333,"Shorts pace assumes 0 current qualifying views"
+Current ads and Premium,5000,4000,0,0,0,10000000,10000000,111111.111111,"Shorts pace assumes 0 current qualifying views"
+Current ads and Premium,3000,4000,1000,164.383562,0,10000000,10000000,111111.111111,"Shorts pace assumes 0 current qualifying views"
+Current ads and Premium,1000,4000,3000,493.150685,0,10000000,10000000,111111.111111,"Shorts pace assumes 0 current qualifying views"
+New ads applicants from 2027-02-01,5000,8000,3000,493.150685,0,20000000,20000000,222222.222222,"Shorts pace assumes 0 current qualifying views"
+New ads applicants from 2027-02-01,3000,8000,5000,821.917808,0,20000000,20000000,222222.222222,"Shorts pace assumes 0 current qualifying views"
+New ads applicants from 2027-02-01,1000,8000,7000,1150.684932,0,20000000,20000000,222222.222222,"Shorts pace assumes 0 current qualifying views"
+Activity test from 2027-02-01,5000,1000,0,0,0,1000000,1000000,11111.111111,"Shorts pace assumes 0 views; alternatively upload 2 long-form videos or 5 Shorts per 90 days"
+Activity test from 2027-02-01,3000,1000,0,0,0,1000000,1000000,11111.111111,"Shorts pace assumes 0 views; alternatively upload 2 long-form videos or 5 Shorts per 90 days"
+Activity test from 2027-02-01,1000,1000,0,0,0,1000000,1000000,11111.111111,"Shorts pace assumes 0 views; alternatively upload 2 long-form videos or 5 Shorts per 90 days"

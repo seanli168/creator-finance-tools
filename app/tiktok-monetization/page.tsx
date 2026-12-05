@@ -59,14 +59,7 @@ return ( <main className="max-w-5xl mx-auto px-6 py-16">
 
   {/* 🔥 AUTO INTERNAL LINKS (核心新增) */}
   <HubPosts
-    title="Related TikTok Monetization Articles"
-    keyword={[
-      'tiktok',
-      'rpm',
-      'creator rewards',
-      'tiktok earnings',
-      'monetization',
-    ]}
+    keyword={'tiktok monetization'}
   />
 
   {/* ARTICLES */}

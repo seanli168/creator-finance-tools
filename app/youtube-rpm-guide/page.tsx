@@ -52,13 +52,7 @@ YouTube RPM Guide </h1>
   </section>
 
 <HubPosts
-  title="Related YouTube RPM Articles"
-  keyword={[
-    'youtube',
-    'rpm',
-    'cpm',
-    'youtube earnings',
-  ]}
+  keyword={'rpm'}
 />
   <section className="mt-24 prose prose-lg max-w-none">
     <h2>What Is YouTube RPM?</h2>

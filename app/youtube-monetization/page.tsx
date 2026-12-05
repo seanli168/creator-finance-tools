@@ -115,12 +115,7 @@ return ( <main className="max-w-5xl mx-auto px-6 py-16">
     </div>
   </section>
 <HubPosts
-  title="Related YouTube Articles"
-  keyword={[
-    'youtube',
-    'youtube monetization',
-    'youtube earnings',
-  ]}
+  keyword={'youtube'}
 />
   {/* SEO Content */}
   <section className="mt-24 prose prose-lg max-w-none">

@@ -126,12 +126,7 @@ export default function AffiliateMarketingGuidePage() {
         </div>
       </section>
 <HubPosts
-  title="Related Affiliate Articles"
-  keyword={[
-    'affiliate',
-    'affiliate marketing',
-    'blogging',
-  ]}
+  keyword={'affiliate'}
 />
       {/* SEO Content */}
       <section className="mt-24 prose prose-lg max-w-none">

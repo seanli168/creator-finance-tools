@@ -1,0 +1,8 @@
+route,effective_date,subscribers,public_uploads_last_90_days,qualified_watch_hours,watch_hour_window_days,qualified_shorts_views,shorts_view_window_days,features_unlocked,source
+"Earlier YPP feature access","current as of 2026-12-03","500","3","3000","365","3000000","90","Channel memberships, Supers, Gifts, Shopping, YouTube Creator Partnerships; feature and country rules still apply","https://support.google.com/youtube/answer/72857?hl=en"
+"Ads and Premium route - current","current as of 2026-12-03","1000","","4000","365","10000000","90","Watch Page ads, Shorts Feed ads, YouTube Premium revenue","https://support.google.com/youtube/answer/72857?hl=en"
+"Ads and Premium route - new applicants","2027-02-01","1000","","8000","365","20000000","90","Ads and Premium revenue sharing","https://support.google.com/youtube/answer/12843009?hl=en"
+"Earlier YPP feature access - unchanged in 2027","2027-02-01","500","3","3000","365","3000000","90","No change to fan funding, Creator Partnerships or Shopping eligibility","https://support.google.com/youtube/answer/12843009?hl=en"
+"Existing YPP members","2027-02-01","","","","","","","Entry-threshold increase does not apply; status not impacted","https://support.google.com/youtube/answer/12843009?hl=en"
+"Channel active status - new test","2027-02-01","","","1000","365","1000000","90","Active if ANY of: 1000 watch hours, 1M Shorts views, or 2 long-form videos / 5 Shorts every 90 days","https://support.google.com/youtube/answer/12843009?hl=en"
+"Commerce Product Module acceptance deadline","2027-01-31","","","","","","","Pre-2023 fan-funding creators and affiliate channels must accept by this date or lose those earnings on 2027-02-01","https://support.google.com/youtube/answer/12843009?hl=en"
