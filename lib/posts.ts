@@ -2,6 +2,7 @@ import fs from "fs";
 import path from "path";
 import matter from "gray-matter";
 import { remark } from "remark";
+import remarkGfm from "remark-gfm";
 import html from "remark-html";
 
 
@@ -234,7 +235,9 @@ export async function getPostBySlug(
 
     await remark()
 
-      .use(html)
+      .use(remarkGfm)
+
+      .use(html, { sanitize: false })
 
       .process(
 
