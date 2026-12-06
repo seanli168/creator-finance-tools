@@ -13,6 +13,9 @@ export const metadata: Metadata = {
 
   description:
     'Free creator economy calculators and monetization tools.',
+  other: {
+    'commission-factory-verification': 'fcc5957e6f5b48cb9d88739fc0a3c907',
+  },
 };
 export default function RootLayout({
   children,
