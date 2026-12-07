@@ -80,6 +80,22 @@ Brand deals often become a major income source.
 
 ---
 
+## Shorts views and Shorts watch time are separate measures
+
+Shorts Feed watch time does not count toward the 4,000-hour public-watch-time route. The current full ads and Premium route requires 1,000 subscribers plus either 4,000 qualified hours in the last 12 months or 10 million qualified public Shorts views in the last 90 days. For earlier fan-funding and Shopping access in eligible regions, expanded YPP uses 500 subscribers, 3 valid public uploads in the last 90 days, and either 3,000 qualified hours in the last 12 months or 3 million qualified Shorts views in the last 90 days.
+
+Only qualified public Shorts views in the Shorts Feed count. Private, unlisted, or deleted Shorts, ad campaigns, and image posts appearing in the Shorts Feed are excluded. Track the Shorts view counter separately; do not convert watch time into views or add it to long-form hours.
+
+From February 1, 2027, the announced ads and Premium entry route for new creators changes to 1,000 subscribers plus either 8,000 qualified hours in the last 365 days or 20 million qualified Shorts views in the last 90 days.
+
+### Compare Analytics with Earn in three steps
+
+1. **Match the date range.** In YouTube Studio’s Earn tab, note the exact window and check date. Set Analytics to the same start and end dates before comparing values.
+2. **Separate eligible activity.** For the hours route, isolate public long-form videos. Exclude Shorts watch time, private, unlisted or deleted videos, ad campaigns, and livestreams that are unlisted, deleted, or not converted to VOD. For the Shorts route, use qualified public Shorts Feed views separately; exclude private, unlisted or deleted Shorts, ad campaigns, and image posts in the Shorts Feed.
+3. **Compare and investigate.** Compare Analytics public long-form watch time with Earn’s qualified public watch hours for that same window. If they differ, recheck the window, format, visibility, paid traffic, and livestream VOD status. Use Earn’s qualified counter for eligibility; do not infer missing hours from total watch time.
+
+Official sources: [YouTube Partner Program eligibility and qualified activity](https://support.google.com/youtube/answer/72851) · [expanded YPP eligibility](https://support.google.com/youtube/answer/13429240) · [announced changes effective February 1, 2027](https://support.google.com/youtube/answer/12843009).
+
 # Final Thoughts
 
 YouTube Shorts can absolutely make money, but creators should understand that Shorts monetization works differently from traditional videos.
@@ -94,25 +110,8 @@ Useful tools:
 
 [YouTube Shorts vs Long Videos RPM](/blog/youtube-shorts-vs-long-videos-rpm)
 
----
+# Related Articles
 
-## Shorts views and Shorts watch time are separate measures
+- [YouTube Shorts vs Long Videos RPM](/blog/youtube-shorts-vs-long-videos-rpm/)
 
-Shorts Feed watch time does not count toward the 4,000-hour public-watch-time route. The current full ads and Premium route requires 1,000 subscribers plus either 4,000 qualified hours in the last 12 months or 10 million qualified public Shorts views in the last 90 days. For earlier fan-funding and Shopping access in eligible regions, expanded YPP uses 500 subscribers, 3 valid public uploads in the last 90 days, and either 3,000 qualified hours in the last 12 months or 3 million qualified Shorts views in the last 90 days.
-
-Only qualified public Shorts views in the Shorts Feed count. Private, unlisted, or deleted Shorts, ad campaigns, and image posts appearing in the Shorts Feed are excluded. Track the Shorts view counter separately; do not convert watch time into views or add it to long-form hours.
-
-From February 1, 2027, the announced ads and Premium entry route for new creators changes to 1,000 subscribers plus either 8,000 qualified hours in the last 365 days or 20 million qualified Shorts views in the last 90 days.
-
-### Analytics vs Earn worksheet
-
-| Audit field | Analytics entry | Earn entry | Check |
-|---|---|---|---|
-| Exact date window and check date | ___ | ___ | Match the same start and end dates. |
-| Public long-form watch time | ___ hours | ___ qualified public hours | Use public long-form videos only. |
-| Shorts Feed watch time | ___ | ___ | Keep separate; it does not count toward the 4,000-hour route. |
-| Private, unlisted, deleted, or ad-campaign activity | ___ | Excluded | List affected videos or traffic separately. |
-| Livestream status | ___ | ___ | Unlisted, deleted, or non-VOD livestreams are excluded. |
-| Difference to investigate | ___ | ___ | Recheck dates, format, visibility, deletion, and paid promotion. |
-
-Official sources: [YouTube Partner Program overview and eligible watch time](https://support.google.com/youtube/answer/72851) · [expanded YPP eligibility](https://support.google.com/youtube/answer/13429240) · [YPP changes effective February 1, 2027](https://support.google.com/youtube/answer/12843009).
+- [YouTube Monetization Requirements 2026](/blog/youtube-monetization-requirements-2026/)
