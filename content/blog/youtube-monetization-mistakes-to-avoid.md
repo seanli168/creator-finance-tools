@@ -349,6 +349,23 @@ A strong creator business combines:
 
 ---
 
+## Mistake: counting every Analytics watch hour as YPP progress
+
+Analytics watch time and qualified public watch hours are not interchangeable. YouTube excludes private, unlisted, deleted, ad-campaign, and Shorts activity from the public-hours threshold. It also excludes livestreams that are unlisted, deleted, or not converted to VOD; Shorts Feed watch time does not count toward the 4,000-hour route.
+
+For the current ads and Premium route, YouTube lists 1,000 subscribers plus 4,000 qualified hours in the last 12 months, or 10 million qualified public Shorts views in the last 90 days. Expanded YPP is separate: eligible regions, 500 subscribers, 3 valid public uploads in the last 90 days, and either 3,000 qualified hours in the last 12 months or 3 million qualified Shorts views in the last 90 days.
+
+### Repeatable watch-time audit
+Set Analytics to the exact Earn date window, isolate public long-form videos, and list excluded categories separately. Fill this worksheet with your own Studio values. A mismatch calls for checking dates, formats, visibility, and VOD status; it does not identify a particular processing delay.
+
+### Compare Analytics with Earn in three steps
+
+1. **Match the date range.** In YouTube Studio’s Earn tab, note the exact window and check date. Set Analytics to the same start and end dates before comparing values.
+2. **Separate eligible activity.** For the hours route, isolate public long-form videos. Exclude Shorts watch time, private, unlisted or deleted videos, ad campaigns, and livestreams that are unlisted, deleted, or not converted to VOD. For the Shorts route, use qualified public Shorts Feed views separately; exclude private, unlisted or deleted Shorts, ad campaigns, and image posts in the Shorts Feed.
+3. **Compare and investigate.** Compare Analytics public long-form watch time with Earn’s qualified public watch hours for that same window. If they differ, recheck the window, format, visibility, paid traffic, and livestream VOD status. Use Earn’s qualified counter for eligibility; do not infer missing hours from total watch time.
+
+Official sources: [YouTube Partner Program eligibility and qualified activity](https://support.google.com/youtube/answer/72851) · [expanded YPP eligibility](https://support.google.com/youtube/answer/13429240) · [announced changes effective February 1, 2027](https://support.google.com/youtube/answer/12843009).
+
 # YouTube Monetization Checklist
 
 Before publishing a video, ask:
@@ -431,27 +448,3 @@ Avoiding common mistakes can significantly improve your chances of building a su
 - [YouTube Channel Income Calculator Guide](/blog/youtube-channel-income-calculator-guide)
 
 - [Why Is My YouTube RPM Low](/blog/why-is-my-youtube-rpm-low)
-
----
-
-## Mistake: counting every Analytics watch hour as YPP progress
-
-Analytics watch time and qualified public watch hours are not interchangeable. YouTube excludes private, unlisted, deleted, ad-campaign, and Shorts activity from the public-hours threshold. It also excludes livestreams that are unlisted, deleted, or not converted to VOD; Shorts Feed watch time does not count toward the 4,000-hour route.
-
-For the current ads and Premium route, YouTube lists 1,000 subscribers plus 4,000 qualified hours in the last 12 months, or 10 million qualified public Shorts views in the last 90 days. Expanded YPP is separate: eligible regions, 500 subscribers, 3 valid public uploads in the last 90 days, and either 3,000 qualified hours in the last 12 months or 3 million qualified Shorts views in the last 90 days.
-
-### Repeatable watch-time audit
-Set Analytics to the exact Earn date window, isolate public long-form videos, and list excluded categories separately. Fill this worksheet with your own Studio values. A mismatch calls for checking dates, formats, visibility, and VOD status; it does not identify a particular processing delay.
-
-### Analytics vs Earn worksheet
-
-| Audit field | Analytics entry | Earn entry | Check |
-|---|---|---|---|
-| Exact date window and check date | ___ | ___ | Match the same start and end dates. |
-| Public long-form watch time | ___ hours | ___ qualified public hours | Use public long-form videos only. |
-| Shorts Feed watch time | ___ | ___ | Keep separate; it does not count toward the 4,000-hour route. |
-| Private, unlisted, deleted, or ad-campaign activity | ___ | Excluded | List affected videos or traffic separately. |
-| Livestream status | ___ | ___ | Unlisted, deleted, or non-VOD livestreams are excluded. |
-| Difference to investigate | ___ | ___ | Recheck dates, format, visibility, deletion, and paid promotion. |
-
-Official sources: [YouTube Partner Program overview and eligible watch time](https://support.google.com/youtube/answer/72851) · [expanded YPP eligibility](https://support.google.com/youtube/answer/13429240) · [YPP changes effective February 1, 2027](https://support.google.com/youtube/answer/12843009).
