@@ -13,6 +13,9 @@ export const metadata: Metadata = {
 
   description:
     'Free creator economy calculators and monetization tools.',
+  icons: {
+    icon: { url: '/favicon.ico', sizes: '16x16 32x32 48x48', type: 'image/x-icon' },
+  },
   other: {
     'commission-factory-verification': 'fcc5957e6f5b48cb9d88739fc0a3c907',
   },
