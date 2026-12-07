@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="title desc">
+  <title id="title">Four checks for YouTube monetization watch hours</title>
+  <desc id="desc">Check format, visibility, traffic source, and rolling date range before comparing watch time with the Earn eligibility counter.</desc>
+  <rect width="1200" height="640" fill="#F8FAFC"/>
+  <text x="600" y="66" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#0F172A">Audit your public watch hours</text>
+  <text x="600" y="104" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#334155">Four checks before you compare Analytics with Earn</text>
+
+  <g font-family="Arial, sans-serif">
+    <rect x="40" y="150" width="250" height="285" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+    <circle cx="76" cy="190" r="22" fill="#0F766E"/>
+    <text x="76" y="198" text-anchor="middle" font-size="21" font-weight="700" fill="#FFFFFF">1</text>
+    <text x="110" y="198" font-size="23" font-weight="700" fill="#0F172A">Format</text>
+    <text x="64" y="250" font-size="18" font-weight="700" fill="#115E59">Long-form public video</text>
+    <text x="64" y="280" font-size="17" fill="#1E293B">May qualify for the</text>
+    <text x="64" y="305" font-size="17" fill="#1E293B">watch-hour path.</text>
+    <line x1="64" y1="330" x2="266" y2="330" stroke="#CBD5E1" stroke-width="2"/>
+    <text x="64" y="366" font-size="17" font-weight="700" fill="#991B1B">Shorts-feed time</text>
+    <text x="64" y="396" font-size="17" fill="#1E293B">Track separately as</text>
+    <text x="64" y="421" font-size="17" fill="#1E293B">qualified Shorts views.</text>
+
+    <rect x="340" y="150" width="250" height="285" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+    <circle cx="376" cy="190" r="22" fill="#0F766E"/>
+    <text x="376" y="198" text-anchor="middle" font-size="21" font-weight="700" fill="#FFFFFF">2</text>
+    <text x="410" y="198" font-size="23" font-weight="700" fill="#0F172A">Visibility</text>
+    <text x="364" y="250" font-size="18" font-weight="700" fill="#115E59">Public</text>
+    <text x="364" y="280" font-size="17" fill="#1E293B">Check each video's</text>
+    <text x="364" y="305" font-size="17" fill="#1E293B">current visibility.</text>
+    <line x1="364" y1="330" x2="566" y2="330" stroke="#CBD5E1" stroke-width="2"/>
+    <text x="364" y="366" font-size="17" font-weight="700" fill="#991B1B">Private · unlisted</text>
+    <text x="364" y="396" font-size="17" font-weight="700" fill="#991B1B">· deleted</text>
+    <text x="364" y="421" font-size="16" fill="#1E293B">Excluded from the path.</text>
+
+    <rect x="640" y="150" width="250" height="285" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+    <circle cx="676" cy="190" r="22" fill="#0F766E"/>
+    <text x="676" y="198" text-anchor="middle" font-size="21" font-weight="700" fill="#FFFFFF">3</text>
+    <text x="710" y="198" font-size="23" font-weight="700" fill="#0F172A">Traffic source</text>
+    <text x="664" y="250" font-size="18" font-weight="700" fill="#115E59">Organic viewing</text>
+    <text x="664" y="280" font-size="17" fill="#1E293B">Keep the source and</text>
+    <text x="664" y="305" font-size="17" fill="#1E293B">report filter in your log.</text>
+    <line x1="664" y1="330" x2="866" y2="330" stroke="#CBD5E1" stroke-width="2"/>
+    <text x="664" y="366" font-size="17" font-weight="700" fill="#991B1B">Ad campaigns</text>
+    <text x="664" y="396" font-size="17" fill="#1E293B">Paid-promotion hours</text>
+    <text x="664" y="421" font-size="17" fill="#1E293B">do not count here.</text>
+
+    <rect x="940" y="150" width="220" height="285" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+    <circle cx="976" cy="190" r="22" fill="#0F766E"/>
+    <text x="976" y="198" text-anchor="middle" font-size="21" font-weight="700" fill="#FFFFFF">4</text>
+    <text x="1010" y="198" font-size="23" font-weight="700" fill="#0F172A">Date range</text>
+    <text x="964" y="250" font-size="18" font-weight="700" fill="#115E59">Rolling 12 months</text>
+    <text x="964" y="280" font-size="17" fill="#1E293B">Use the same period</text>
+    <text x="964" y="305" font-size="17" fill="#1E293B">for every comparison.</text>
+    <line x1="964" y1="330" x2="1136" y2="330" stroke="#CBD5E1" stroke-width="2"/>
+    <text x="964" y="366" font-size="17" font-weight="700" fill="#991B1B">Don't assume</text>
+    <text x="964" y="396" font-size="17" fill="#1E293B">Jan–Dec is the</text>
+    <text x="964" y="421" font-size="17" fill="#1E293B">eligibility window.</text>
+
+    <path d="M295 292 H328 M595 292 H628 M895 292 H928" fill="none" stroke="#0F766E" stroke-width="4" stroke-linecap="round"/>
+    <path d="M320 284 L330 292 L320 300 M620 284 L630 292 L620 300 M920 284 L930 292 L920 300" fill="none" stroke="#0F766E" stroke-width="4" stroke-linejoin="round"/>
+
+    <rect x="220" y="475" width="760" height="112" rx="18" fill="#E0F2F1" stroke="#0F766E" stroke-width="2"/>
+    <text x="600" y="515" text-anchor="middle" font-size="21" font-weight="700" fill="#0F172A">Then compare with the Earn counter</text>
+    <text x="600" y="550" text-anchor="middle" font-size="18" fill="#1E293B">Earn tracks eligibility · Analytics helps diagnose the difference</text>
+    <text x="600" y="576" text-anchor="middle" font-size="15" fill="#334155">Confirm current rules in YouTube Help and your Studio account.</text>
+  </g>
+</svg>
