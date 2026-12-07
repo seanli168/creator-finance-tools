@@ -43,7 +43,7 @@ export default function RelatedPosts({
               {post.description}
             </p>
 
-            <p className="text-sm text-gray-400 mt-4">
+            <p className="text-sm text-gray-600 mt-4">
               Read more →
             </p>
           </Link>
