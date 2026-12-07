@@ -2,70 +2,86 @@
 
 关键词：`youtube monetization`  
 用途：供下一篇文章直接选题；本清单只做选题与素材准备，不代表已发布。  
-研究边界：长尾词是依据官方问题分类与公开用户提问整理的 query-style 选题，不是 Google 搜索量报告；搜索量/难度未测，不填估算值。Reddit 内容只作用户语言与痛点线索，政策事实以 YouTube 官方帮助页为准。
+研究边界：长尾词是依据官方规则分类与公开用户提问整理的 query-style 选题，不是 Google 搜索量报告；搜索量/难度未测，不填估算值。Reddit 内容只作用户语言与痛点线索，政策事实以 YouTube 官方帮助页为准。
 
 ## 明日选题
 
 **Why Are My YouTube Analytics Watch Hours Higher Than Earn’s Valid Public Watch Hours?**
 
-来源依据：YouTube 官方资格规则列明哪些时长不计入；创作者反复提出 Analytics 与 Earn 之间的数字差异。  
-可用独家角度：给出一条可复做的“固定同一日期窗口 → 分开格式与可见状态 → 排除广告/无效来源 → 对照 Earn”的诊断路径；强调 Earn 是资格进度计数器，Analytics 是诊断视图，不从总时长倒推资格。  
-选题状态：明日优先；仓库已有相关草稿题目，写作时应以这份清单的角度校准，不重复做泛泛的门槛介绍。
+来源依据：[YouTube 官方 YPP 资格规则](https://support.google.com/youtube/answer/72851)；创作者公开提出 Analytics 与 Earn 计数差异的问题（见下方真人表达）。
 
-## A. 长尾问题词
+可用独家角度：给出可复做的“统一日期窗口 → 分开格式与视频状态 → 排除广告/非合格来源 → 对照 Earn”诊断路径。强调这篇回答“为什么两个页面数字不同”，不重复下一篇排除项专题的完整状态矩阵。
 
-以下英文标题可作为疑问句 H1/选题。表中“来源”说明问题从哪里来；角度避免把社区回复当成官方规则。
+**明日仍按重排后第 1 篇写：本题。**
+
+## A. 长尾问题词与选题
+
+下表各题保持独立搜索意图；第 2 题是把原清单第 2、3、4、5 题合并后的新专题。第 1、6、7、8、9、10 题均保持独立。
 
 | # | 疑问句标题 / 长尾词 | 来源 | 可用的独家角度 |
 |---|---|---|---|
-| 1 | **Why are my YouTube Analytics watch hours higher than Earn’s valid public watch hours?** | [YouTube 官方 YPP 资格与合格观看时长](https://support.google.com/youtube/answer/72851)；[创作者：Public Watch Hours → Content vs Earn](https://www.reddit.com/r/PartneredYoutube/comments/1vmcw05/public_watch_hours_content_vs_earn/) | 用固定日期、格式、视频状态、流量来源四栏逐项对账；区分原始观看时长和 Earn 合格进度。 |
-| 2 | **Do YouTube Shorts watch hours count toward the 4,000-hour monetization requirement?** | [YouTube 官方 YPP 资格说明](https://support.google.com/youtube/answer/72851) | 把 Shorts Feed 的观看时长与 Shorts 合格观看次数分成两条路径；用“计数路径”而不是“所有观看时长”解释。 |
-| 3 | **Do private, unlisted, or deleted videos count toward YouTube monetization watch hours?** | [YouTube 官方 qualified watch hours 列表](https://support.google.com/youtube/answer/72851) | 做视频状态变化矩阵：当前公开状态、是否删除、时长所在滚动窗口；明确官方排除项，不承诺改为公开后历史时长会补计。 |
-| 4 | **Does livestream watch time count for YouTube monetization if the replay is unlisted?** | [YouTube 官方 YPP 资格说明](https://support.google.com/youtube/answer/72851) | 用直播结束后的 VOD 状态决策树区分公开回放、未列出、删除、未转成 VOD。 |
-| 5 | **Do YouTube ad campaign views count toward YPP eligibility?** | [YouTube 官方资格说明](https://support.google.com/youtube/answer/72851)；[YouTube 官方变现功能与门槛](https://support.google.com/youtube/answer/94522) | 把付费广告带来的观看与官方列出的 Follow-on Views 区分；按页面当下规则逐条引用，避免将“推广后所有观看”一概而论。 |
-| 6 | **What are the YouTube monetization requirements for fan funding versus ad revenue?** | [YouTube 官方扩展版 YPP 门槛](https://support.google.com/youtube/answer/13429240)；[完整 YPP 资格](https://support.google.com/youtube/answer/72851) | 制作“较早功能权限 / 广告与 Premium 分成”双层表；每项标注地区、上传数、窗口和计数类型，防止把早期门槛写成广告分成资格。 |
-| 7 | **Why can’t my second YouTube channel see the expanded YPP application option?** | [创作者公开提问：第二频道看不到较早 YPP 入口](https://www.reddit.com/r/PartneredYoutube/comments/1gens0t/on_second_channel_no_option_to_enter_ypp_with_500/)；[官方扩展版 YPP 说明](https://support.google.com/youtube/answer/13429240) | 不用单一社区案例推断原因；列出官方页面可核对的国家/地区可用性、门槛、Earn 中的入口和资格通知，区分“未达资格”与“入口未显示”。 |
-| 8 | **Why was my YouTube channel rejected for reused content even though I have permission?** | [YouTube 官方变现政策：reused content](https://support.google.com/youtube/answer/1311392)；[创作者公开拒绝案例](https://www.reddit.com/r/PartneredYoutube/comments/1tn1epr/youtube_removed_my_monetization_for_reused/) | 以“版权许可”和“变现政策原创增值”两条独立检查线展开；展示频道级审核可能查看的主题、热门/最新视频、观看时长占比和元数据。 |
-| 9 | **How long does YouTube monetization review take after I apply?** | [YouTube 官方申请审核说明](https://support.google.com/youtube/answer/72851)；[创作者原话式问题：How long does it usually take to get monetized?](https://www.reddit.com/r/NewTubers/comments/1ybmxja/how_long_does_it_usually_take_to_get_monetized/) | 把“达到门槛”“完成注册步骤”“Get reviewed 显示 In Progress”“收到决定”拆成状态时间线；只陈述官方预期和可能延迟，不承诺具体个人审核天数。 |
-| 10 | **Why do I have more watch hours than subscribers for YouTube monetization?** | [创作者公开提问：3,817 Watch Hours... 284 Subscribers](https://www.reddit.com/r/NewTubers/comments/1uiquhm/3817_watch_hours_284_subscribers/)；[官方双门槛路径](https://support.google.com/youtube/answer/72851) | 将“观看时长先达标”和“订阅数先达标”分别画成路径；指出两个门槛须同时满足，不拿单个频道案例推成普遍增长规律。 |
+| 1 | **Why are my YouTube Analytics watch hours higher than Earn’s valid public watch hours?** | [YouTube 官方 YPP 资格与合格观看时长](https://support.google.com/youtube/answer/72851)；[创作者：Public Watch Hours → Content vs Earn](https://www.reddit.com/r/PartneredYoutube/comments/1vmcw05/public_watch_hours_content_vs_earn/) | 聚焦两个界面为何不一致：固定日期窗口、相同视频集合、计数口径与处理时间；用四步对账卡，不在此题展开完整“哪些观看不计入”专题。 |
+| 2 | **Which YouTube Views Don’t Count Toward Monetization?** | [YouTube 官方 YPP 合格观看时长规则](https://support.google.com/youtube/answer/72851)；[YouTube 官方变现功能与门槛](https://support.google.com/youtube/answer/94522) | 单独做排除项参考页：一次说明 Shorts Feed 观看时长、私享/未列出/已删视频、广告活动，以及未列出/已删/未转 VOD 的直播排除项；配下方视频状态矩阵。本文回答“哪些观看不计入”，不延伸成 Analytics 与 Earn 差异诊断。 |
+| 3 | **What are the YouTube monetization requirements for fan funding versus ad revenue?** | [YouTube 官方扩展版 YPP 门槛](https://support.google.com/youtube/answer/13429240)；[完整 YPP 资格](https://support.google.com/youtube/answer/72851) | 制作“较早功能权限 / 广告与 Premium 分成”双层对照表；标注地区、公开上传数、统计窗口和指标类型，不把早期门槛写成广告分成资格。 |
+| 4 | **Why can’t my second YouTube channel see the expanded YPP application option?** | [创作者公开提问：第二频道看不到较早 YPP 入口](https://www.reddit.com/r/PartneredYoutube/comments/1gens0t/on_second_channel_no_option_to_enter_ypp_with_500/)；[官方扩展版 YPP 说明](https://support.google.com/youtube/answer/13429240) | 不从单个社区案例推断原因；按官方页面核对地区可用性、门槛和 Earn 中的入口/通知，区分“未达资格”与“入口未显示”。 |
+| 5 | **Why was my YouTube channel rejected for reused content even though I have permission?** | [YouTube 官方变现政策：reused content](https://support.google.com/youtube/answer/1311392)；[创作者公开拒绝案例](https://www.reddit.com/r/PartneredYoutube/comments/1tn1epr/youtube_removed_my_monetization_for_reused/) | 将版权许可与变现政策要求的原创评论、实质改编或教育/娱乐增值分开检查；以频道级审查视角组织自查，不预测审核结果。 |
+| 6 | **How long does YouTube monetization review take after I apply?** | [YouTube 官方申请审核说明](https://support.google.com/youtube/answer/72851)；[创作者原话式问题：How long does it usually take to get monetized?](https://www.reddit.com/r/NewTubers/comments/1ybmxja/how-long-does-it-usually-take-to-get-monetized/) | 把达到门槛、完成注册步骤、Get Reviewed 显示 In Progress、收到决定拆成状态时间线；只引用官方预期与可能延迟，不保证个人审核用时。 |
+| 7 | **Why do I have more watch hours than subscribers for YouTube monetization?** | [创作者公开提问：3,817 Watch Hours... 284 Subscribers](https://www.reddit.com/r/NewTubers/comments/1uiquhm/3817_watch_hours_284_subscribers/)；[官方资格路径](https://support.google.com/youtube/answer/72851) | 聚焦订阅数与观看时长两种门槛的进度不平衡，做两条进度路径和订阅转化自查；不将个案数字说成普遍规律。 |
+
+### 选题 2 配套：视频状态矩阵
+
+适用范围：**完整广告分成路径的 4,000 小时合格公开观看时长**。这是一张资格排除矩阵，不是 Analytics 与 Earn 差额诊断表。
+
+| 观看来源 / 视频状态 | 是否计入 4,000 小时公开观看时长路径 | 核对点与官方依据 |
+|---|---|---|
+| Shorts 在 Shorts Feed 中产生的观看时长 | **不计入** | Shorts 有独立的合格观看次数路径；不能把 Shorts Feed 时长加进 4,000 小时。 |
+| 私享视频 | **不计入** | 官方把 private videos 列为排除项。 |
+| 未列出视频 | **不计入** | 官方把 unlisted videos 列为排除项。 |
+| 已删除视频 | **不计入** | 官方把 deleted videos 列为排除项。 |
+| 广告活动带来的观看时长 | **不计入** | 官方把 ad campaigns 列为排除项。 |
+| 未列出、已删除，或未转换为 VOD 的直播 | **不计入** | 这三种直播状态由官方明确列为排除项。 |
+| 设为公开的长视频 | **符合格式与状态的候选项** | 官方说明合格小时来自设为公开的长视频；仍须满足资格规则中的“qualified”条件。 |
+| 已转为 VOD 的直播回放 | **检查回放状态与资格** | 若属于设为公开的长视频，按该条规则核对；不要把“转为 VOD”单独当作自动计入承诺。 |
+
+事实依据：[YouTube Partner Program overview & eligibility — Qualified watch hours](https://support.google.com/youtube/answer/72851)。
 
 ## B. 创作者真实表达
 
-仅摘录极短原句，保留原语境。数字是该发帖者自述，不是普遍数据，也不是本站/站主数据。可用于找痛点，不可拿来当政策证据。
+以下摘录保留公开帖子的语境，只用于理解用户表达和找选题。数字是发帖者自述，不是本站或站主数据；社区帖子不能替代政策来源。
 
 | 疑问句标题 | 真人原话（短摘） | 来源 | 可用的独家角度 |
 |---|---|---|---|
-| **Why don’t Content and Earn show the same public watch hours?** | “Public Watch Hours, has been the main gripe” | [Reddit：Public Watch Hours → Content vs Earn](https://www.reddit.com/r/PartneredYoutube/comments/1vmcw05/public_watch_hours_content_vs_earn/) | 把情绪化的“差了很多”改写成逐项核对流程；附一行示例表格字段，示例不填虚构数据。 |
-| **What if watch hours reach the threshold before subscribers?** | “Has anyone else been in this situation where watch hours came much faster than subscribers?” | [Reddit：3,817 Watch Hours... 284 Subscribers](https://www.reddit.com/r/NewTubers/comments/1uiquhm/3817_watch_hours_284_subscribers/) | 回答双门槛逻辑，再给一个订阅转化复盘清单；不把作者的频道规模当典型样本。 |
-| **How long does it usually take to get monetized?** | “I can’t wait to get monetized!” | [Reddit：How long does it usually take to get monetized?](https://www.reddit.com/r/NewTubers/comments/1ybmxja/how-long-does-it-usually-take-to-get-monetized/) | 把模糊的“多久”改为三个可分别追踪的阶段：资格、申请步骤、审核决定；对应官方说明解释预计时长与延迟。 |
-| **Why is my second channel missing the earlier YPP option?** | “there is no option at all to enter YPP” | [Reddit：第二频道看不到 expanded YPP 入口](https://www.reddit.com/r/PartneredYoutube/comments/1gens0t/on-second-channel-no-option-to-enter-ypp-with-500/) | 引导先按官方资格页核验国家/地区与各个门槛，并查 Earn 通知；把论坛经验标作个案。 |
-| **Why can reused content fail monetization review after an appeal?** | “my appeal got rejected” | [Reddit：YouTube removed my monetization for reused content](https://www.reddit.com/r/PartneredYoutube/comments/1tn1epr/youtube_removed_my_monetization_for_reused/) | 将“我有权使用素材”与“频道呈现了多少原创评论、实质改编或教育/娱乐增值”拆开检查；明确版权与变现审核不是同一问题。 |
+| **Why don’t Content and Earn show the same public watch hours?** | “Public Watch Hours, has been the main gripe” | [Reddit：Public Watch Hours → Content vs Earn](https://www.reddit.com/r/PartneredYoutube/comments/1vmcw05/public_watch_hours_content_vs_earn/) | 把“差了很多”的困惑改成日期窗口和内容组逐项核对流程。 |
+| **What if watch hours reach the threshold before subscribers?** | “watch hours came much faster than subscribers” | [Reddit：3,817 Watch Hours... 284 Subscribers](https://www.reddit.com/r/NewTubers/comments/1uiquhm/3817_watch_hours_284_subscribers/) | 解释两项资格指标须各自达标，并提供订阅转化复盘角度。 |
+| **How long does it usually take to get monetized?** | “I can’t wait to get monetized!” | [Reddit：How long does it usually take to get monetized?](https://www.reddit.com/r/NewTubers/comments/1ybmxja/how-long-does-it-usually-take-to-get-monetized/) | 将“多久”拆成资格、申请流程、审核决定三个阶段。 |
+| **Why is my second channel missing the earlier YPP option?** | “there is no option at all to enter YPP” | [Reddit：第二频道看不到 expanded YPP 入口](https://www.reddit.com/r/PartneredYoutube/comments/1gens0t/on-second-channel-no-option-to-enter-ypp-with-500/) | 先按官方页面核对地区、门槛与 Earn 入口；将社区回复标为个案。 |
+| **Why can reused content fail monetization review after an appeal?** | “my appeal got rejected” | [Reddit：YouTube removed my monetization for reused content](https://www.reddit.com/r/PartneredYoutube/comments/1tn1epr/youtube_removed_my_monetization_for_reused/) | 区分“有权使用素材”和“能否体现原创增值”这两个不同问题。 |
 
 ## C. 原创素材（可复做、可插入文章）
 
-这些是本次新设计的原创呈现工具，不是假称从 YouTube 后台或用户账户拿到的数据。
+下列工具是本次设计的原创呈现形式，不代表来自 YouTube 后台或用户账户。
 
 | 疑问句标题 | 来源 | 可用的独家角度 / 原创素材设计 |
 |---|---|---|
-| **How can I reconcile Analytics and Earn without guessing?** | [YouTube 合格观看时长规则](https://support.google.com/youtube/answer/72851)；[YouTube Community 官方 FAQ](https://support.google.com/youtube/thread/677111/%F0%9F%94%8E-faq-why-can%E2%80%99t-i-sign-up-for-monetization-youtube-partner-program?hl=en-GB) | 原创四步诊断卡：①记录 Earn 检查日期和原文计数；②在 Analytics 选同一滚动窗口；③按公开长视频、Shorts、直播、私密/未列出/已删、广告活动分组；④只把官方合格桶与 Earn 对照。卡片留空给读者自己填写，不预置数字。 |
-| **Which eligibility path am I actually checking?** | [扩展版 YPP 官方门槛](https://support.google.com/youtube/answer/13429240)；[完整 YPP 官方门槛](https://support.google.com/youtube/answer/72851) | 原创双路径分流图：先问“要较早粉丝资助/Shopping 功能，还是广告与 Premium 分成？”再对应官方要求；标清地区可用性、有效公开上传和不同滚动窗口，避免把两种资格合并。 |
-| **What should I check before changing videos after a watch-hour mismatch?** | [YouTube 合格时长排除项](https://support.google.com/youtube/answer/72851) | 原创“先记录、后改动”状态清单：视频 URL、当前可见性、是否删除、格式、是否直播转 VOD、是否付费推广、Analytics 日期范围、Earn 检查日期。提醒读者先保存现状，避免把变化后的结果误当原数据。 |
-| **What does YouTube review for reused content across a channel?** | [YouTube 官方变现政策与审查示例](https://support.google.com/youtube/answer/1311392) | 原创频道级自审矩阵：主主题、热门视频、最新视频、观看时长占比高的视频、标题/说明、About；每条写“我实际增加了什么原创价值/观众如何看出来”。明确这是准备工具，不是假装能预测审核结果。 |
-| **Why might my channel not show an application option even if a number looks high?** | [官方完整 YPP 资格](https://support.google.com/youtube/answer/72851)；[扩展版资格](https://support.google.com/youtube/answer/13429240) | 原创“资格数值 ≠ 完成申请条件”检查树：地区、活动违规状态、两步验证、高级功能、目标功能层级、规定期间内的合格指标、Earn 通知/入口。每一枝链接到相应官方说明，不猜账户个案原因。 |
+| **How can I reconcile Analytics and Earn without guessing?** | [YouTube 合格观看时长规则](https://support.google.com/youtube/answer/72851)；[YouTube Community 官方 FAQ](https://support.google.com/youtube/thread/677111/%F0%9F%94%8E-faq-why-can%E2%80%99t-i-sign-up-for-monetization-youtube-partner-program?hl=en-GB) | 原创四步对账卡：记录 Earn 日期与原文状态；选定相同日期窗口；核对 Analytics 内容组和计数定义；将差额列为待解释项，不猜测成因。与选题 2 的“排除矩阵”保持不同用途。 |
+| **Which eligibility path am I actually checking?** | [扩展版 YPP 官方门槛](https://support.google.com/youtube/answer/13429240)；[完整 YPP 官方门槛](https://support.google.com/youtube/answer/72851) | 原创双路径分流图：较早的粉丝资助/Shopping 功能，或广告与 Premium 分成；逐项标出地区、有效公开上传和对应滚动窗口。 |
+| **What should I record before changing a video’s status?** | [YouTube 合格时长排除项](https://support.google.com/youtube/answer/72851) | 原创变更前记录卡：视频 URL、当前状态、视频格式、直播 VOD 状态、广告活动来源、日期范围和检查时间。保留读者自行填写栏，不预置虚构数据。 |
+| **What does YouTube review for reused content across a channel?** | [YouTube 官方变现政策与审查示例](https://support.google.com/youtube/answer/1311392) | 原创频道级自查矩阵：主主题、热门视频、最新视频、观看时长占比高的视频、标题/说明、About；每项写明创作者增加的原创价值及观众能看到的证据。 |
+| **Why might my channel not show an application option even if a number looks high?** | [官方完整 YPP 资格](https://support.google.com/youtube/answer/72851)；[扩展版资格](https://support.google.com/youtube/answer/13429240) | 原创检查树：地区、违规状态、两步验证、高级功能、目标功能层级、规定期间内的指标、Earn 通知/入口；只引导核查，不猜账户个案原因。 |
 
 ## 明日写作取用卡
 
 - **首选标题：** Why Are My YouTube Analytics Watch Hours Higher Than Earn’s Valid Public Watch Hours?
-- **开篇答案：** Analytics 的总观看时长与 Earn 的资格计数回答不同问题；先统一时间窗口，再排除格式、可见状态和广告活动等不合格来源，最终以 Earn 显示的资格进度为准。
-- **正文独家结构：** 4 步对账卡 + 官方排除项表 + “先记录再改视频”的注意点。
+- **开篇答案：** Analytics 的观看时长与 Earn 的资格进度回答不同问题。先统一日期窗口和内容组，再检查计数定义和处理状态；用 Earn 页面核对资格进度。
+- **正文独家结构：** 四步对账卡 + 一张空白记录表 + 差额原因检查顺序。不要把第 2 题的完整排除矩阵整段搬进来。
 - **最适合引用的真人痛点：** “Public Watch Hours, has been the main gripe” — [原帖](https://www.reddit.com/r/PartneredYoutube/comments/1vmcw05/public_watch_hours_content_vs_earn/)。
-- **事实来源：** [YouTube YPP overview & eligibility](https://support.google.com/youtube/answer/72851)。官方明确说明合格观看小时、排除项、审核与完整申请步骤；社区贴仅用于表达痛点。
-- **不要写：** 搜索量/难度数字、个人频道运营数据、保证几天同步或保证审核通过、把论坛回复当政策。
+- **事实来源：** [YouTube YPP overview & eligibility](https://support.google.com/youtube/answer/72851)。社区贴仅用于表达痛点。
+- **不要写：** 搜索量/难度数字、个人频道运营数据、保证固定同步时间或审核通过、把论坛回复当政策。
 
 ## 本次查证记录
 
 - 日期：2026-12-07（Asia/Shanghai）。
 - 搜索量：未取得 Google 官方实测数；未估算。
-- 政策：以 YouTube 官方帮助中心为事实源；发布当天再核对页面是否更新。
+- 政策：以 YouTube 官方帮助中心为事实源；发布当天再核对规则页面。
 - 用户表达：来自公开 Reddit 帖子，帖子中的个案数字只属于发帖者自述。
-- 素材库用途：明日选题与写作提纲；未经核对，不将本文件直接视为已发布文章内容。
+- 素材库用途：选题与写作提纲；未经核对，不将本文件直接视为已发布文章内容。
