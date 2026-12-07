@@ -7,7 +7,7 @@ export const metadata = {
   title:
     'YouTube Monetization Guide - How Creators Make Money on YouTube',
   description:
-    'Learn how YouTube monetization works, including YPP eligibility, Shorts, RPM, affiliate marketing, memberships, sponsorships, and digital products.',
+    'Learn how YouTube monetization works, including AdSense, RPM, CPM, affiliate marketing, memberships, sponsorships, and digital products.',
 };
 
 export default function YouTubeMonetizationPage() {
@@ -22,6 +22,38 @@ export default function YouTubeMonetizationPage() {
       <p className="mt-6 text-xl text-gray-600">
         Learn how creators earn money on YouTube and discover the most effective monetization strategies.
       </p>
+
+      <section className="mt-16">
+        <h2 className="text-3xl font-bold">
+          Recommended Tools
+        </h2>
+
+        <div className="grid md:grid-cols-2 gap-6 mt-8">
+          <Link
+            href="/tools/youtube-money-calculator"
+            className="border rounded-xl p-6 hover:border-black transition"
+          >
+            <h3 className="font-semibold text-xl">
+              YouTube Money Calculator
+            </h3>
+            <p className="mt-2 text-gray-600">
+              Estimate YouTube earnings from views and CPM.
+            </p>
+          </Link>
+
+          <Link
+            href="/tools/rpm-calculator"
+            className="border rounded-xl p-6 hover:border-black transition"
+          >
+            <h3 className="font-semibold text-xl">
+              RPM Calculator
+            </h3>
+            <p className="mt-2 text-gray-600">
+              Calculate revenue per 1,000 views.
+            </p>
+          </Link>
+        </div>
+      </section>
 
       <section className="mt-16">
         <h2 className="text-3xl font-bold">
