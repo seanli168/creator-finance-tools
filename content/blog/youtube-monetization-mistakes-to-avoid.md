@@ -355,9 +355,6 @@ Analytics watch time and qualified public watch hours are not interchangeable. Y
 
 For the current ads and Premium route, YouTube lists 1,000 subscribers plus 4,000 qualified hours in the last 12 months, or 10 million qualified public Shorts views in the last 90 days. Expanded YPP is separate: eligible regions, 500 subscribers, 3 valid public uploads in the last 90 days, and either 3,000 qualified hours in the last 12 months or 3 million qualified Shorts views in the last 90 days.
 
-### Repeatable watch-time audit
-Set Analytics to the exact Earn date window, isolate public long-form videos, and list excluded categories separately. Fill this worksheet with your own Studio values. A mismatch calls for checking dates, formats, visibility, and VOD status; it does not identify a particular processing delay.
-
 ### Compare Analytics with Earn in three steps
 
 1. **Match the date range.** In YouTube Studio’s Earn tab, note the exact window and check date. Set Analytics to the same start and end dates before comparing values.
@@ -436,15 +433,3 @@ A profitable channel requires:
 Avoiding common mistakes can significantly improve your chances of building a successful YouTube business.
 
 ---
-
-# Related Articles
-
-- [Best YouTube Income Sources](/blog/best-youtube-income-sources)
-
-- [How Much Does A YouTuber Make](/blog/how-much-does-a-youtuber-make)
-
-- [How YouTubers Make Money With Affiliate Marketing](/blog/how-youtubers-make-money-with-affiliate-marketing)
-
-- [YouTube Channel Income Calculator Guide](/blog/youtube-channel-income-calculator-guide)
-
-- [Why Is My YouTube RPM Low](/blog/why-is-my-youtube-rpm-low)
