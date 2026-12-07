@@ -12,6 +12,8 @@ tags:
 
 **Quick answer:** For the full YouTube Partner Program ad-revenue path, the 4,000-hour requirement is based on qualified watch time from public long-form videos in the last 12 months. Watch time from Shorts in the Shorts feed does not count toward those hours. Private, unlisted, deleted, or ad-campaign views are excluded; livestream watch time is excluded if the stream is unlisted, deleted, or never converted to a public video. Use the **Earn** tab's eligibility counter as your check—not a raw Analytics total. ([YouTube's current YPP eligibility rules](https://support.google.com/youtube/answer/72851))
 
+<img src="/images/youtube-watch-hours-audit.svg" alt="Four-step audit: check format, video visibility, traffic source, and the rolling date range, then compare with YouTube Studio Earn" width="1200" height="640" loading="lazy" />
+
 ## The short version: check the format, visibility, and date
 
 A watch-time number in YouTube Studio Analytics is useful for understanding viewing behavior. It is not automatically the same number as **valid public watch hours** in Earn. Before troubleshooting a gap, classify each source by three facts:
