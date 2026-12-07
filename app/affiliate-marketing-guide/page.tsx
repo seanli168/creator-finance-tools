@@ -3,7 +3,7 @@ import HubPosts from '@/components/HubPosts';
 
 export const metadata = {
   alternates: { canonical: '/affiliate-marketing-guide/' },
-title:
+  title:
     'Affiliate Marketing Guide - Best Niches, Programs & Strategies',
 
   description:

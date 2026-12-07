@@ -2,7 +2,7 @@ import RPMCalculator from './RPMCalculator';
 
 export const metadata = {
   alternates: { canonical: '/tools/rpm-calculator/' },
-title: 'RPM Calculator - Creator Finance Tools',
+  title: 'RPM Calculator - Creator Finance Tools',
 
   description:
     'Calculate creator earnings using RPM and total views.',

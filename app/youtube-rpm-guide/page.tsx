@@ -3,7 +3,7 @@ import HubPosts from '@/components/HubPosts';
 
 export const metadata = {
   alternates: { canonical: '/youtube-rpm-guide/' },
-title: 'YouTube RPM Guide - Understand RPM & Creator Revenue',
+  title: 'YouTube RPM Guide - Understand RPM & Creator Revenue',
 description:
 'Learn what YouTube RPM means, how it is calculated, and how creators increase revenue.',
 };

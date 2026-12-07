@@ -3,7 +3,7 @@ import HubPosts from '@/components/HubPosts';
 
 export const metadata = {
   alternates: { canonical: '/tiktok-monetization/' },
-title: 'TikTok Monetization Guide - How Creators Make Money',
+  title: 'TikTok Monetization Guide - How Creators Make Money',
 description:
 'Learn how TikTok creators make money through RPM, Creator Rewards Program, sponsorships, affiliate marketing, and monetization strategies.',
 };

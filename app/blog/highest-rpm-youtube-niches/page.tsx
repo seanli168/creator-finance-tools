@@ -2,7 +2,7 @@ import Link from '@/components/CanonicalLink';
 
 export const metadata = {
   alternates: { canonical: '/blog/highest-rpm-youtube-niches/' },
-title: 'Highest RPM YouTube Niches in 2026',
+  title: 'Highest RPM YouTube Niches in 2026',
   description:
     'Discover the highest RPM YouTube niches for creators and advertisers.',
 };

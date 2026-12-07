@@ -2,7 +2,7 @@ import EngagementRateCalculator from './EngagementRateCalculator';
 
 export const metadata = {
   alternates: { canonical: '/tools/engagement-rate-calculator/' },
-title:
+  title:
     'Engagement Rate Calculator - Creator Finance Tools',
 
   description:

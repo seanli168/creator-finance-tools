@@ -3,7 +3,7 @@ import HubPosts from '@/components/HubPosts';
 
 export const metadata = {
   alternates: { canonical: '/youtube-monetization/' },
-title:
+  title:
 'YouTube Monetization Guide - How Creators Make Money on YouTube',
 
 description:

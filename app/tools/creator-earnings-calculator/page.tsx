@@ -2,7 +2,7 @@ import CreatorEarningsCalculator from './CreatorEarningsCalculator';
 
 export const metadata = {
   alternates: { canonical: '/tools/creator-earnings-calculator/' },
-title:
+  title:
     'Creator Earnings Calculator - Creator Finance Tools',
 
   description:
