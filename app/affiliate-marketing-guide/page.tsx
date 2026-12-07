@@ -1,8 +1,9 @@
-import Link from 'next/link';
+import Link from '@/components/CanonicalLink';
 import HubPosts from '@/components/HubPosts';
 
 export const metadata = {
-  title:
+  alternates: { canonical: '/affiliate-marketing-guide/' },
+title:
     'Affiliate Marketing Guide - Best Niches, Programs & Strategies',
 
   description:

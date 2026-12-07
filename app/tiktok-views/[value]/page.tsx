@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/components/CanonicalLink';
 
 type Props = {
   params: {
@@ -40,6 +40,7 @@ export async function generateMetadata({
   const value = params.value;
 
   return {
+    alternates: { canonical: `/tiktok-views/${value.toLowerCase()}/` },
     title: `How Much Does ${value} TikTok Views Pay?`,
 
     description:

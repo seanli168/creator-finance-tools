@@ -1,3 +1,7 @@
+export const metadata = {
+  alternates: { canonical: '/contact/' },
+};
+
 export default function ContactPage() {
   return (
     <main className="max-w-4xl mx-auto px-6 py-16">

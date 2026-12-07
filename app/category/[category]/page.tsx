@@ -1,16 +1,16 @@
 export const dynamicParams = false;
 
-import Link from 'next/link';
+import Link from '@/components/CanonicalLink';
 import { Metadata } from 'next';
 import { blogPosts } from '@/app/data/blogData';
 
 export async function generateStaticParams() {
   const categories = [
-    ...new Set(blogPosts.map((post) => post.category)),
+    ...new Set(blogPosts.map((post) => post.category.toLowerCase())),
   ];
 
   return categories.map((category) => ({
-    category,
+    category: category.toLowerCase(),
   }));
 }
 
@@ -22,6 +22,7 @@ export async function generateMetadata({
   const { category } = await params;
 
   return {
+    alternates: { canonical: `/category/${encodeURIComponent(category.toLowerCase())}/` },
     title: `${category} Creator RPM (2026)`,
     description: `Explore RPM rates and monetization strategies for ${category} creators.`,
   };
@@ -35,7 +36,7 @@ export default async function CategoryPage({
   const { category } = await params;
 
   const posts = blogPosts.filter(
-    (post) => post.category === category
+    (post) => post.category.toLowerCase() === category.toLowerCase()
   );
 
   return (

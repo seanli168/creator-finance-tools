@@ -1,7 +1,8 @@
 import TikTokMoneyCalculator from './TikTokMoneyCalculator';
 
 export const metadata = {
-  title: 'TikTok Money Calculator - Creator Finance Tools',
+  alternates: { canonical: '/tools/tiktok-money-calculator/' },
+title: 'TikTok Money Calculator - Creator Finance Tools',
 
   description:
     'Estimate TikTok earnings based on views and RPM.',

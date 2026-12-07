@@ -1,7 +1,8 @@
 import CPMCalculator from './CPMCalculator';
 
 export const metadata = {
-  title: 'CPM Calculator - Creator Finance Tools',
+  alternates: { canonical: '/tools/cpm-calculator/' },
+title: 'CPM Calculator - Creator Finance Tools',
 
   description:
     'Calculate CPM from advertising cost and impressions.',

@@ -1,7 +1,8 @@
-import Link from 'next/link';
+import Link from '@/components/CanonicalLink';
 
 export const metadata = {
-  title:
+  alternates: { canonical: / },
+title:
     'Creator Finance Tools - RPM, CPM & Earnings Calculators',
 
   description:

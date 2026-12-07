@@ -1,19 +1,28 @@
-import Link from 'next/link';
+import Link from '@/components/CanonicalLink';
 
 import { blogPosts } from '@/app/data/blogData';
 
 export async function generateStaticParams() {
   const tags = Array.from(
     new Set(
-      blogPosts.flatMap(
-        (post) => post.tags || []
-      )
+      blogPosts.flatMap((post) => post.tags || []).map((tag) => tag.toLowerCase())
     )
   );
 
   return tags.map((tag) => ({
-    tag,
+    tag: tag.toLowerCase(),
   }));
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ tag: string }>;
+}) {
+  const { tag } = await params;
+  return {
+    alternates: { canonical: `/tag/${encodeURIComponent(tag.toLowerCase())}/` },
+  };
 }
 
 export default async function TagPage({
@@ -25,7 +34,7 @@ export default async function TagPage({
 
   const posts = blogPosts.filter(
     (post) =>
-      post.tags?.includes(tag)
+      post.tags?.some((postTag) => postTag.toLowerCase() === tag.toLowerCase())
   );
 
   return (

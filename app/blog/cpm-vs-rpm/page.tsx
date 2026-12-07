@@ -1,7 +1,8 @@
-import Link from 'next/link';
+import Link from '@/components/CanonicalLink';
 
 export const metadata = {
-  title: 'CPM vs RPM: What’s the Difference?',
+  alternates: { canonical: '/blog/cpm-vs-rpm/' },
+title: 'CPM vs RPM: What’s the Difference?',
   description:
     'Learn the difference between CPM and RPM for YouTube creators and publishers.',
 };

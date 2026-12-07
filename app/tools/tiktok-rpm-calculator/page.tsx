@@ -1,7 +1,8 @@
 import TikTokRPMCalculator from './TikTokRPMCalculator';
 
 export const metadata = {
-  title: 'TikTok RPM Calculator - Creator Finance Tools',
+  alternates: { canonical: '/tools/tiktok-rpm-calculator/' },
+title: 'TikTok RPM Calculator - Creator Finance Tools',
 
   description:
     'Calculate TikTok RPM from views and revenue.',
