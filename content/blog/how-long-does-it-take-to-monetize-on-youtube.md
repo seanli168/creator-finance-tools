@@ -102,6 +102,22 @@ Most successful creators eventually combine:
 
 ---
 
+## Qualification time and review time are different
+
+The qualification thresholds use rolling windows, not lifetime totals. The current ads and Premium route is 1,000 subscribers plus either 4,000 qualified watch hours in the last 12 months or 10 million qualified public Shorts views in the last 90 days. Compare Analytics and Earn over the same exact dates and eligible formats.
+
+After the signup steps are complete, YouTube says a decision is typically made in about one month. Delays can happen, so this is an estimate rather than a guaranteed approval schedule. If you are tracking the watch-hour path, record the Earn count and audit public long-form videos instead of projecting from all-channel watch time.
+
+YouTube has announced that new creators’ ads and Premium entry changes on February 1, 2027: 1,000 subscribers plus either 8,000 qualified hours in the last 365 days or 20 million qualified Shorts views in the last 90 days. Use the rule effective on the date you apply.
+
+### Compare Analytics with Earn in three steps
+
+1. **Match the date range.** In YouTube Studio’s Earn tab, note the exact window and check date. Set Analytics to the same start and end dates before comparing values.
+2. **Separate eligible activity.** For the hours route, isolate public long-form videos. Exclude Shorts watch time, private, unlisted or deleted videos, ad campaigns, and livestreams that are unlisted, deleted, or not converted to VOD. For the Shorts route, use qualified public Shorts Feed views separately; exclude private, unlisted or deleted Shorts, ad campaigns, and image posts in the Shorts Feed.
+3. **Compare and investigate.** Compare Analytics public long-form watch time with Earn’s qualified public watch hours for that same window. If they differ, recheck the window, format, visibility, paid traffic, and livestream VOD status. Use Earn’s qualified counter for eligibility; do not infer missing hours from total watch time.
+
+Official sources: [YouTube Partner Program eligibility and qualified activity](https://support.google.com/youtube/answer/72851) · [expanded YPP eligibility](https://support.google.com/youtube/answer/13429240) · [announced changes effective February 1, 2027](https://support.google.com/youtube/answer/12843009).
+
 # Final Thoughts
 
 There’s no exact timeline for YouTube monetization.
@@ -118,25 +134,8 @@ Useful tools:
 
 [How To Increase YouTube RPM](/blog/how-to-increase-youtube-rpm)
 
----
+# Related Articles
 
-## Qualification time and review time are different
+- [YouTube Monetization Requirements 2026](/blog/youtube-monetization-requirements-2026/)
 
-The qualification thresholds use rolling windows, not lifetime totals. The current ads and Premium route is 1,000 subscribers plus either 4,000 qualified watch hours in the last 12 months or 10 million qualified public Shorts views in the last 90 days. Compare Analytics and Earn over the same exact dates and eligible formats.
-
-After the signup steps are complete, YouTube says a decision is typically made in about one month. Delays can happen, so this is an estimate rather than a guaranteed approval schedule. If you are tracking the watch-hour path, record the Earn count and audit public long-form videos instead of projecting from all-channel watch time.
-
-YouTube has announced that new creators’ ads and Premium entry changes on February 1, 2027: 1,000 subscribers plus either 8,000 qualified hours in the last 365 days or 20 million qualified Shorts views in the last 90 days. Use the rule effective on the date you apply.
-
-### Analytics vs Earn worksheet
-
-| Audit field | Analytics entry | Earn entry | Check |
-|---|---|---|---|
-| Exact date window and check date | ___ | ___ | Match the same start and end dates. |
-| Public long-form watch time | ___ hours | ___ qualified public hours | Use public long-form videos only. |
-| Shorts Feed watch time | ___ | ___ | Keep separate; it does not count toward the 4,000-hour route. |
-| Private, unlisted, deleted, or ad-campaign activity | ___ | Excluded | List affected videos or traffic separately. |
-| Livestream status | ___ | ___ | Unlisted, deleted, or non-VOD livestreams are excluded. |
-| Difference to investigate | ___ | ___ | Recheck dates, format, visibility, deletion, and paid promotion. |
-
-Official sources: [YouTube Partner Program overview and eligible watch time](https://support.google.com/youtube/answer/72851) · [expanded YPP eligibility](https://support.google.com/youtube/answer/13429240) · [YPP changes effective February 1, 2027](https://support.google.com/youtube/answer/12843009).
+- [Can You Monetize YouTube With 500 Subscribers?](/blog/can-you-monetize-youtube-with-500-subscribers/)

@@ -295,6 +295,25 @@ Yes. Small channels can earn through ads, affiliates, sponsorships, and products
 
 ---
 
+## Subscriber count is only one part of monetization eligibility
+
+For ads and YouTube Premium revenue sharing, YouTube’s current route is 1,000 subscribers plus either 4,000 qualified watch hours in the last 12 months or 10 million qualified public Shorts views in the last 90 days. In eligible regions, expanded YPP offers earlier fan-funding and Shopping access at 500 subscribers, 3 valid public uploads in the last 90 days, and either 3,000 qualified hours in the last 12 months or 3 million qualified Shorts views in the last 90 days.
+
+Subscriber count does not establish that watch time is qualified. Hours from public long-form videos can count; private, unlisted, deleted, ad-campaign, and Shorts watch time is excluded, as are ineligible livestreams.
+
+### Check subscriber count and watch time separately
+Read subscriber count and the qualified counter in Earn. Then compare Analytics over the same date range and eligible formats. Do not use total views or all-channel watch time to fill the qualified-hours field.
+
+Starting February 1, 2027, the announced ads and Premium threshold for new creators changes to 1,000 subscribers plus either 8,000 qualified hours in the last 365 days or 20 million qualified Shorts views in the last 90 days.
+
+### Compare Analytics with Earn in three steps
+
+1. **Match the date range.** In YouTube Studio’s Earn tab, note the exact window and check date. Set Analytics to the same start and end dates before comparing values.
+2. **Separate eligible activity.** For the hours route, isolate public long-form videos. Exclude Shorts watch time, private, unlisted or deleted videos, ad campaigns, and livestreams that are unlisted, deleted, or not converted to VOD. For the Shorts route, use qualified public Shorts Feed views separately; exclude private, unlisted or deleted Shorts, ad campaigns, and image posts in the Shorts Feed.
+3. **Compare and investigate.** Compare Analytics public long-form watch time with Earn’s qualified public watch hours for that same window. If they differ, recheck the window, format, visibility, paid traffic, and livestream VOD status. Use Earn’s qualified counter for eligibility; do not infer missing hours from total watch time.
+
+Official sources: [YouTube Partner Program eligibility and qualified activity](https://support.google.com/youtube/answer/72851) · [expanded YPP eligibility](https://support.google.com/youtube/answer/13429240) · [announced changes effective February 1, 2027](https://support.google.com/youtube/answer/12843009).
+
 # Final Thoughts
 
 Subscriber count is an important growth metric, but it is not the main factor determining YouTube income.
@@ -318,29 +337,3 @@ A smaller channel in a profitable niche can outperform a larger channel with low
 - [What Is RPM On YouTube](/blog/what-is-rpm-on-youtube)
 
 - [YouTube RPM Calculator](/tools/youtube-rpm-calculator)
-
----
-
-## Subscriber count is only one part of monetization eligibility
-
-For ads and YouTube Premium revenue sharing, YouTube’s current route is 1,000 subscribers plus either 4,000 qualified watch hours in the last 12 months or 10 million qualified public Shorts views in the last 90 days. In eligible regions, expanded YPP offers earlier fan-funding and Shopping access at 500 subscribers, 3 valid public uploads in the last 90 days, and either 3,000 qualified hours in the last 12 months or 3 million qualified Shorts views in the last 90 days.
-
-Subscriber count does not establish that watch time is qualified. Hours from public long-form videos can count; private, unlisted, deleted, ad-campaign, and Shorts watch time is excluded, as are ineligible livestreams.
-
-### Check subscriber count and watch time separately
-Read subscriber count and the qualified counter in Earn. Then compare Analytics over the same date range and eligible formats. Do not use total views or all-channel watch time to fill the qualified-hours field.
-
-Starting February 1, 2027, the announced ads and Premium threshold for new creators changes to 1,000 subscribers plus either 8,000 qualified hours in the last 365 days or 20 million qualified Shorts views in the last 90 days.
-
-### Analytics vs Earn worksheet
-
-| Audit field | Analytics entry | Earn entry | Check |
-|---|---|---|---|
-| Exact date window and check date | ___ | ___ | Match the same start and end dates. |
-| Public long-form watch time | ___ hours | ___ qualified public hours | Use public long-form videos only. |
-| Shorts Feed watch time | ___ | ___ | Keep separate; it does not count toward the 4,000-hour route. |
-| Private, unlisted, deleted, or ad-campaign activity | ___ | Excluded | List affected videos or traffic separately. |
-| Livestream status | ___ | ___ | Unlisted, deleted, or non-VOD livestreams are excluded. |
-| Difference to investigate | ___ | ___ | Recheck dates, format, visibility, deletion, and paid promotion. |
-
-Official sources: [YouTube Partner Program overview and eligible watch time](https://support.google.com/youtube/answer/72851) · [expanded YPP eligibility](https://support.google.com/youtube/answer/13429240) · [YPP changes effective February 1, 2027](https://support.google.com/youtube/answer/12843009).
