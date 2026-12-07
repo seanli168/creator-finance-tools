@@ -4,7 +4,7 @@ type Props = {
   };
 };
 
-import Link from 'next/link';
+import Link from '@/components/CanonicalLink';
 
 function estimateRevenue(value: string) {
   const revenueMap: Record<string, string> = {
@@ -42,6 +42,7 @@ export async function generateMetadata({
   const value = params.value;
 
   return {
+    alternates: { canonical: `/youtube-views/${value.toLowerCase()}/` },
     title: `How Much Does ${value} YouTube Views Make?`,
 
     description:

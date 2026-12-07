@@ -1,6 +1,7 @@
 import TikTokMoneyCalculator from './TikTokMoneyCalculator';
 
 export const metadata = {
+  alternates: { canonical: '/tools/tiktok-money-calculator/' },
   title: 'TikTok Money Calculator - Creator Finance Tools',
 
   description:

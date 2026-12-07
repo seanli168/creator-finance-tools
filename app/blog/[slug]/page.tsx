@@ -34,6 +34,7 @@ export async function generateMetadata({
   }
 
   return {
+    alternates: { canonical: `/blog/${post.slug}/` },
     title: post.title,
     description: post.description,
 

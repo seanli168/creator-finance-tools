@@ -1,6 +1,7 @@
 import CPMCalculator from './CPMCalculator';
 
 export const metadata = {
+  alternates: { canonical: '/tools/cpm-calculator/' },
   title: 'CPM Calculator - Creator Finance Tools',
 
   description:

@@ -1,6 +1,10 @@
-import Link from 'next/link';
+import Link from '@/components/CanonicalLink';
 
 import { getAllPosts } from '@/lib/posts';
+
+export const metadata = {
+  alternates: { canonical: '/blog/' },
+};
 
 export default function BlogPage() {
   const posts = getAllPosts();

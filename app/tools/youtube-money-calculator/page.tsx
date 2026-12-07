@@ -1,6 +1,7 @@
 import YouTubeMoneyCalculator from './YouTubeMoneyCalculator';
 
 export const metadata = {
+  alternates: { canonical: '/tools/youtube-money-calculator/' },
   title:
     'YouTube Money Calculator - Creator Finance Tools',
 

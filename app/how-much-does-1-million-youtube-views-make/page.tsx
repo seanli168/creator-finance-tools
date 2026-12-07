@@ -1,3 +1,7 @@
+export const metadata = {
+  alternates: { canonical: '/how-much-does-1-million-youtube-views-make/' },
+};
+
 export default function YouTubeViewsPage() {
   return (
     <main className="max-w-4xl mx-auto px-6 py-16">

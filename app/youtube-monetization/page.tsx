@@ -1,8 +1,9 @@
-import Link from 'next/link';
+import Link from '@/components/CanonicalLink';
 import HubPosts from '@/components/HubPosts';
 
 export const metadata = {
-title:
+  alternates: { canonical: '/youtube-monetization/' },
+  title:
 'YouTube Monetization Guide - How Creators Make Money on YouTube',
 
 description:

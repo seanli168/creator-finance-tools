@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/components/CanonicalLink';
 
 type Props = {
   params: {
@@ -36,6 +36,7 @@ export async function generateMetadata({
   const value = params.value;
 
   return {
+    alternates: { canonical: `/instagram-followers/${value.toLowerCase()}/` },
     title: `How Much Do ${value} Instagram Followers Make?`,
 
     description:

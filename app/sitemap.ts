@@ -2,59 +2,29 @@ import { MetadataRoute } from 'next';
 
 import { getAllPosts } from '@/lib/posts';
 
-export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl =
-    'https://creatorfinancehub.com';
+const baseUrl = 'https://creatorfinancehub.com';
 
+function pageUrl(pathname: string) {
+  const normalizedPath = pathname.toLowerCase().replace(/^\/+|\/+$/g, '');
+  return normalizedPath ? `${baseUrl}/${normalizedPath}/` : `${baseUrl}/`;
+}
+
+export default function sitemap(): MetadataRoute.Sitemap {
   const posts = getAllPosts();
 
   const blogUrls = posts.map((post) => ({
-    url: `${baseUrl}/blog/${post.slug}`,
-
+    url: pageUrl(`/blog/${post.slug}`),
     lastModified: new Date(),
   }));
 
   return [
-    {
-      url: baseUrl,
-
-      lastModified: new Date(),
-    },
-
-    {
-      url: `${baseUrl}/blog`,
-
-      lastModified: new Date(),
-    },
-
-    {
-      url: `${baseUrl}/tools/rpm-calculator`,
-
-      lastModified: new Date(),
-    },
-
-    {
-      url: `${baseUrl}/tools/youtube-money-calculator`,
-
-      lastModified: new Date(),
-    },
-
-    {
-      url: `${baseUrl}/tools/instagram-earnings-calculator`,
-
-      lastModified: new Date(),
-    },
-
+    { url: pageUrl('/'), lastModified: new Date() },
+    { url: pageUrl('/blog'), lastModified: new Date() },
+    { url: pageUrl('/tools/rpm-calculator'), lastModified: new Date() },
+    { url: pageUrl('/tools/youtube-money-calculator'), lastModified: new Date() },
+    { url: pageUrl('/tools/instagram-earnings-calculator'), lastModified: new Date() },
     ...blogUrls,
-
-    {
-  url: `${baseUrl}/tools/tiktok-money-calculator`,
-  lastModified: new Date(),
-},
-
-{
-  url: `${baseUrl}/tools/cpm-calculator`,
-  lastModified: new Date(),
-},
+    { url: pageUrl('/tools/tiktok-money-calculator'), lastModified: new Date() },
+    { url: pageUrl('/tools/cpm-calculator'), lastModified: new Date() },
   ];
 }

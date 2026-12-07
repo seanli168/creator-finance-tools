@@ -5,6 +5,49 @@ import { remark } from "remark";
 import remarkGfm from "remark-gfm";
 import html from "remark-html";
 
+const SITE_ORIGIN = "https://creatorfinancehub.com";
+const SITE_HOSTS = new Set(["creatorfinancehub.com", "www.creatorfinancehub.com"]);
+
+function normalizeSitePath(pathname: string) {
+  const lowercasePath = pathname.toLowerCase();
+  const isFile = /\.[^/]+$/.test(lowercasePath);
+  const isWellKnown = lowercasePath.startsWith("/.well-known/");
+
+  if (isFile || isWellKnown || lowercasePath === "/") {
+    return lowercasePath;
+  }
+
+  return `${lowercasePath.replace(/\/+$/, "")}/`;
+}
+
+function canonicalizePostLinks(contentHtml: string) {
+  return contentHtml.replace(/href=(["'])([^"']+)\1/gi, (match, quote: string, rawHref: string) => {
+    const isRootRelative = rawHref.startsWith("/") && !rawHref.startsWith("//");
+    const isSiteAbsolute = /^(?:https?:)?\/\/(?:www\.)?creatorfinancehub\.com(?:[/:?#]|$)/i.test(rawHref);
+
+    if (!isRootRelative && !isSiteAbsolute) {
+      return match;
+    }
+
+    try {
+      const url = new URL(rawHref, SITE_ORIGIN);
+      if (!SITE_HOSTS.has(url.hostname.toLowerCase())) {
+        return match;
+      }
+
+      const pathname = normalizeSitePath(url.pathname);
+      const suffix = `${url.search}${url.hash}`;
+      const href = isRootRelative
+        ? `${pathname}${suffix}`
+        : `${SITE_ORIGIN}${pathname}${suffix}`;
+
+      return `href=${quote}${href}${quote}`;
+    } catch {
+      return match;
+    }
+  });
+}
+
 
 const postsDirectory = path.join(
   process.cwd(),
@@ -318,7 +361,7 @@ export async function getPostBySlug(
 
     contentHtml:
 
-      processedContent.toString(),
+      canonicalizePostLinks(processedContent.toString()),
 
 
 

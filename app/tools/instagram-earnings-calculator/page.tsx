@@ -1,6 +1,7 @@
 import InstagramEarningsCalculator from './InstagramEarningsCalculator';
 
 export const metadata = {
+  alternates: { canonical: '/tools/instagram-earnings-calculator/' },
   title:
     'Instagram Earnings Calculator - Creator Finance Tools',
 
