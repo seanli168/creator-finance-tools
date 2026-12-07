@@ -4,9 +4,30 @@ import matter from "gray-matter";
 import { remark } from "remark";
 import remarkGfm from "remark-gfm";
 import html from "remark-html";
+import { isYouTubeMonetizationSlug } from "@/lib/youtube-monetization-clusters";
 
 const SITE_ORIGIN = "https://creatorfinancehub.com";
 const SITE_HOSTS = new Set(["creatorfinancehub.com", "www.creatorfinancehub.com"]);
+
+function addYouTubeMonetizationHubLink(contentHtml: string, slug: string) {
+  if (!isYouTubeMonetizationSlug(slug)) {
+    return contentHtml;
+  }
+
+  if (/href=["'](?:https:\/\/creatorfinancehub\.com)?\/youtube-monetization\/?["']/i.test(contentHtml)) {
+    return contentHtml;
+  }
+
+  const hubLink = '<a href="/youtube-monetization/">YouTube monetization guide</a>';
+  const firstParagraphEnd = contentHtml.indexOf("</p>");
+
+  if (firstParagraphEnd < 0) {
+    return `${contentHtml}<p>${hubLink}</p>`;
+  }
+
+  return `${contentHtml.slice(0, firstParagraphEnd)} ${hubLink}${contentHtml.slice(firstParagraphEnd)}`;
+}
+
 
 function normalizeSitePath(pathname: string) {
   const lowercasePath = pathname.toLowerCase();
@@ -361,7 +382,7 @@ export async function getPostBySlug(
 
     contentHtml:
 
-      canonicalizePostLinks(processedContent.toString()),
+      addYouTubeMonetizationHubLink(canonicalizePostLinks(processedContent.toString()), slug),
 
 
 
