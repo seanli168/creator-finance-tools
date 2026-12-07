@@ -14,7 +14,7 @@ tags:
 
 **Quick answer:** Appeal if YouTube’s review appears to have misread your channel and the appeal deadline shown in YouTube Studio is still open. Reapply if the rejection points to real channel-wide policy problems you can fix. For a first application rejection, YouTube says you can usually reapply 30 days after the rejection email; after a later rejection or previous reapplication, the wait is 90 days. The YPP rejection FAQ says an appeal is available within 21 days of the rejection, regardless of application history. Check the deadline shown in your own Earn tab before acting. ([YouTube rejection FAQ](https://support.google.com/youtube/answer/9235730), [appeal guide](https://support.google.com/youtube/answer/9564590))
 
-![Decision flow for choosing a YouTube Partner Program appeal or reapplication](/images/ypp-rejection-next-step.svg)
+<img src="/images/ypp-rejection-next-step.svg" alt="Decision flow for choosing a YouTube Partner Program appeal or reapplication" width="1200" height="640" loading="lazy" />
 
 ## Start with the notice, not the calendar
 
