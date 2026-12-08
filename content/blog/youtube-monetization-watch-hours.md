@@ -14,7 +14,7 @@ tags:
 
 For a separate public subscriber-count check, use the [YouTube monetization checker](/tools/youtube-monetization-checker/); qualified watch hours still need to be verified in Studio’s Earn tab.
 
-<img src="/images/youtube-watch-hours-audit.svg alt="Four-step audit: check format, video visibility, traffic source, and the rolling date range, then compare with YouTube Studio Earn" width="1200" height="640" loading="lazy" />
+<img src="/images/youtube-watch-hours-audit.svg" alt="Four-step audit: check format, video visibility, traffic source, and the rolling date range, then compare with YouTube Studio Earn" width="1200" height="640" loading="lazy" />
 
 ## The short version: check the format, visibility, and date
 
