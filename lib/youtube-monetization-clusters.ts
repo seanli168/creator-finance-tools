@@ -24,6 +24,7 @@ export const YOUTUBE_MONETIZATION_CLUSTERS: YouTubeMonetizationCluster[] = [
       "youtube-monetization-watch-hours",
       "youtube-monetization-approved-not-earning",
       "youtube-partner-program-requirements",
+      "youtube-expanded-ypp-apply-option-missing-second-channel",
     ],
   },
   {
