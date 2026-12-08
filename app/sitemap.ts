@@ -22,6 +22,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: pageUrl('/blog'), lastModified: new Date() },
     { url: pageUrl('/tools/rpm-calculator'), lastModified: new Date() },
     { url: pageUrl('/tools/youtube-money-calculator'), lastModified: new Date() },
+    { url: pageUrl('/tools/youtube-monetization-checker'), lastModified: new Date() },
     { url: pageUrl('/tools/instagram-earnings-calculator'), lastModified: new Date() },
     ...blogUrls,
     { url: pageUrl('/tools/tiktok-money-calculator'), lastModified: new Date() },
