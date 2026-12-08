@@ -35,7 +35,7 @@ export default function MonetizationCheckerPage() {
         <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_18rem] lg:items-start">
           <div className="min-w-0">
             <p className="text-sm font-semibold uppercase tracking-wide text-blue-800">Creator channel public-data tool</p>
-            <h1 className="mt-2 text-3xl font-bold tracking-tight text-slate-950 sm:text-4xl">Monetization Checker: Check a YouTube Channel</h1>
+            <h1 className="mt-2 text-3xl font-bold tracking-tight text-slate-950 sm:text-4xl">Monetization Checker: Is This Channel Earning?</h1>
             <p className="mt-3 max-w-3xl text-base leading-7 text-slate-700">Wondering whether a creator channel shows signs of monetization? This page gives the broad answer in context, then checks the public YouTube counts available to this tool. It cannot see private earnings or certify that a creator is earning.</p>
             <div className="mt-6"><ChannelChecker description="Use the profile lookup to see a creator’s public audience size and public video total alongside the latest upload date." limitNote="The returned figures describe public YouTube data. They cannot show creator payments, account review, or monetization on another platform." /></div>
             <section className="mt-12" aria-labelledby="meaning-of-result">
