@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">Four checks for a missing Expanded YPP application option</title>
+  <desc id="desc">Verify the selected YouTube channel, choose Expanded YPP or full ad revenue, check region and channel-specific counters, and read the exact Earn status.</desc>
+  <rect width="1200" height="520" rx="28" fill="#f8fafc"/>
+  <text x="600" y="74" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#0f172a">Find the next check without guessing</text>
+  <g font-family="Arial,sans-serif" text-anchor="middle">
+    <rect x="55" y="145" width="245" height="230" rx="20" fill="#fff" stroke="#0f766e" stroke-width="3"/>
+    <circle cx="177" cy="203" r="30" fill="#ccfbf1"/><text x="177" y="214" font-size="30" font-weight="700" fill="#115e59">1</text>
+    <text x="177" y="270" font-size="22" font-weight="700" fill="#0f172a">Selected channel</text><text x="177" y="309" font-size="18" fill="#334155">Confirm name or handle</text><text x="177" y="338" font-size="16" fill="#475569">before opening Earn</text>
+    <path d="M307 260h36m-12-12 12 12-12 12" fill="none" stroke="#64748b" stroke-width="4"/>
+    <rect x="350" y="145" width="245" height="230" rx="20" fill="#fff" stroke="#0f766e" stroke-width="3"/>
+    <circle cx="472" cy="203" r="30" fill="#ccfbf1"/><text x="472" y="214" font-size="30" font-weight="700" fill="#115e59">2</text>
+    <text x="472" y="270" font-size="22" font-weight="700" fill="#0f172a">Target path</text><text x="472" y="309" font-size="18" fill="#334155">Expanded YPP</text><text x="472" y="338" font-size="16" fill="#475569">or full ad revenue</text>
+    <path d="M602 260h36m-12-12 12 12-12 12" fill="none" stroke="#64748b" stroke-width="4"/>
+    <rect x="645" y="145" width="245" height="230" rx="20" fill="#fff" stroke="#0f766e" stroke-width="3"/>
+    <circle cx="767" cy="203" r="30" fill="#ccfbf1"/><text x="767" y="214" font-size="30" font-weight="700" fill="#115e59">3</text>
+    <text x="767" y="270" font-size="22" font-weight="700" fill="#0f172a">Region + counters</text><text x="767" y="309" font-size="18" fill="#334155">Use this channel’s</text><text x="767" y="338" font-size="16" fill="#475569">Earn dates and metrics</text>
+    <path d="M897 260h36m-12-12 12 12-12 12" fill="none" stroke="#64748b" stroke-width="4"/>
+    <rect x="940" y="145" width="205" height="230" rx="20" fill="#fff" stroke="#0f766e" stroke-width="3"/>
+    <circle cx="1042" cy="203" r="30" fill="#ccfbf1"/><text x="1042" y="214" font-size="30" font-weight="700" fill="#115e59">4</text>
+    <text x="1042" y="270" font-size="22" font-weight="700" fill="#0f172a">Earn status</text><text x="1042" y="309" font-size="18" fill="#334155">Read the exact</text><text x="1042" y="338" font-size="16" fill="#475569">message shown</text>
+  </g>
+  <text x="600" y="440" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#334155">A missing button alone does not identify its cause.</text>
+</svg>
