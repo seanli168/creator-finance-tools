@@ -20,6 +20,8 @@ The short answer is:
 
 **Yes, 1,000 subscribers can qualify you for YouTube monetization, but subscribers alone are not enough.**
 
+The [YouTube monetization checker](/tools/youtube-monetization-checker/) compares a public subscriber count with the 1,000 line; watch-hour, policy, and application requirements still need their own checks.
+
 You also need to meet additional YouTube Partner Program requirements.
 
 ---
