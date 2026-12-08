@@ -60,4 +60,4 @@
 - 生产 curl 最终核对：新文章 HTTP 200；sitemap HTTP 200 且含 `/blog/youtube-monetization-approved-not-earning/`；H1 数量 1；首段原文以 `Quick answer:` 开头；同集群页脚链接 4 条；正文 hub 链接 1 条。
 - 部署传播初次检查曾返回 404；READY 部署传播后再次 curl，最终四项门槛全部通过。
 - PageSpeed/Lighthouse：未验证（非发布门槛）。首页 curl HTTP 200；T1 仅作 HTML/源码检查，未发现足以安全判定的视觉问题，本轮无外观改动。
-- 周期 GSC 报告未到；本轮没有可引用的 GA4 实数，不输出估算或旧值。
+- 周期 GSC 报告未到；GSC 编入索引、点击、平均排名按既定流程由用户在周期节点读取提供，助手本轮未读取。GA4 当前数据本轮不可读/未取得；不以零、估算或旧值代替。
