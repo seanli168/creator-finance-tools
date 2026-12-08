@@ -12,6 +12,8 @@ tags:
 
 **Quick answer:** YPP acceptance does not automatically switch on every earning feature or every video. In YouTube Studio, check the module for the revenue type you want, the feature or video-level switch, and the video's monetization status. A video set to On is eligible for most ads, but YouTube says that choosing to turn on ads does not guarantee that ads will automatically appear on that video. ([YouTube's module and ad settings guide](https://support.google.com/youtube/answer/94522))
 
+For a public subscriber-threshold snapshot, the [monetization checker](/tools/monetization-checker/) is a quick starting point; Studio remains the place to verify accepted modules, video settings, and actual earnings status.
+
 If you are still sorting out eligibility or watch-hour counts, start with our [YouTube monetization guide](/youtube-monetization/) and the [watch-hour audit checklist](/blog/youtube-monetization-watch-hours/). This page is for the next question: what to inspect after a channel is accepted.
 
 ## “Approved” is only the first checkpoint
