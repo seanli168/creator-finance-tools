@@ -6,7 +6,7 @@ export const metadata = {
     'Creator Finance Tools - RPM, CPM & Earnings Calculators',
 
   description:
-    'Free creator finance tools for YouTube, TikTok, Instagram, RPM, CPM, and earnings estimation. Calculate creator revenue instantly.',
+    'Free calculators to estimate creator earnings with your own inputs and compare RPM and CPM across YouTube, TikTok, and more.',
 };
 
 const coreTools = [
@@ -80,25 +80,74 @@ const latestPosts = [
 
 export default function HomePage() {
   return (
-    <main className="max-w-6xl mx-auto px-6 py-16">
+    <main className="mx-auto w-full max-w-6xl px-4 py-8 sm:px-6 sm:py-12">
 
       {/* HERO */}
-      <section>
-        <h1 className="text-6xl font-bold">
-          Creator Finance Tools
-        </h1>
+      <section
+        aria-labelledby="home-hero-title"
+        className="grid gap-8 overflow-hidden rounded-[2rem] bg-slate-950 px-5 py-8 text-white shadow-xl sm:px-9 sm:py-11 lg:grid-cols-[minmax(0,1fr)_19rem] lg:items-center lg:gap-10 lg:px-12 lg:py-12"
+      >
+        <div className="max-w-3xl">
+          <p className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-3 py-1.5 text-xs font-semibold uppercase tracking-[0.12em] text-lime-200">
+            <span aria-hidden="true" className="h-2 w-2 rounded-full bg-lime-300" />
+            Free creator calculators
+          </p>
 
-        <p className="mt-6 text-2xl text-gray-600 max-w-3xl">
-          Free tools to calculate RPM, CPM, YouTube earnings,
-          TikTok revenue, and creator monetization insights.
-        </p>
+          <h1
+            id="home-hero-title"
+            className="mt-4 text-[clamp(2.25rem,9vw,4.5rem)] font-bold leading-[1.04] tracking-[-0.045em]"
+          >
+            Estimate what your creator views could earn.
+          </h1>
 
-        <div className="mt-8 text-gray-700 text-lg max-w-3xl">
-          Understand how much creators earn and optimize
-          your content strategy with real monetization data.
+          <p className="mt-4 max-w-2xl text-base leading-7 text-slate-200 sm:text-lg sm:leading-8">
+            Use your own inputs to estimate YouTube and TikTok earnings, compare RPM and CPM, and explore creator monetization across platforms.
+          </p>
+
+          <p className="mt-2 text-sm leading-6 text-slate-300">
+            Estimates are directional; actual payouts vary by channel and audience.
+          </p>
+
+          <div className="mt-6 flex flex-col gap-3 min-[480px]:flex-row">
+            <Link
+              href="/tools/youtube-money-calculator"
+              className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-lime-300 px-5 py-3 font-semibold text-slate-950 transition hover:bg-lime-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-lime-200"
+            >
+              Estimate YouTube earnings
+              <span aria-hidden="true">→</span>
+            </Link>
+            <Link
+              href="/tools"
+              className="inline-flex min-h-12 items-center justify-center rounded-xl border border-white/30 bg-white/5 px-5 py-3 font-semibold text-white transition hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+            >
+              Browse all calculators
+            </Link>
+          </div>
+
+          <ul className="mt-6 flex flex-wrap gap-2 text-sm text-slate-200" aria-label="Calculator features">
+            <li className="rounded-full border border-white/15 px-3 py-1.5">Free to use</li>
+            <li className="rounded-full border border-white/15 px-3 py-1.5">RPM &amp; CPM</li>
+            <li className="rounded-full border border-white/15 px-3 py-1.5">YouTube · TikTok · Instagram</li>
+          </ul>
         </div>
-      </section>
 
+        <aside className="hidden rounded-2xl border border-white/15 bg-white/5 p-5 lg:block" aria-labelledby="quick-start-title">
+          <h2 id="quick-start-title" className="text-lg font-semibold">Start with a calculator</h2>
+          <p className="mt-1 text-sm leading-6 text-slate-300">Choose the metric you already have.</p>
+          <div className="mt-4 space-y-3">
+            {[coreTools[2], coreTools[0], coreTools[1]].map((tool) => (
+              <Link
+                key={tool.href}
+                href={tool.href}
+                className="block rounded-xl border border-white/10 bg-slate-900/60 p-3 transition hover:border-lime-200/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-lime-200"
+              >
+                <span className="block font-semibold text-white">{tool.title}</span>
+                <span className="mt-1 block text-sm leading-5 text-slate-300">{tool.description}</span>
+              </Link>
+            ))}
+          </div>
+        </aside>
+      </section>
       {/* CORE TOOLS */}
       <section className="mt-20">
         <h2 className="text-3xl font-bold mb-8">
