@@ -11,6 +11,8 @@ Many creators ask the same question:
 
 What do you need to qualify for YouTube monetization?
 
+To compare a channel’s public subscriber count with the 1,000-subscriber line, use the [YouTube monetization checker](/tools/youtube-monetization-checker/); it cannot read qualified watch hours or review status.
+
 ## YouTube Partner Program Requirements
 
 Creators generally need one of the following:
