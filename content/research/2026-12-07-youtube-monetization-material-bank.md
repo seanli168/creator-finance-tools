@@ -12,7 +12,7 @@
 
 可用独家角度：给出可复做的“统一日期窗口 → 分开格式与视频状态 → 排除广告/非合格来源 → 对照 Earn”诊断路径。强调这篇回答“为什么两个页面数字不同”，不重复下一篇排除项专题的完整状态矩阵。
 
-**明日仍按重排后第 1 篇写：本题。**
+**执行状态（2026-12-08）：此题已按计划发布为 [Which YouTube Watch Hours Count Toward Monetization?](https://creatorfinancehub.com/blog/youtube-monetization-watch-hours/)。本段保留作历史选题记录；下一轮主题状态见文末更新。**
 
 ## A. 长尾问题词与选题
 
@@ -85,3 +85,31 @@
 - 政策：以 YouTube 官方帮助中心为事实源；发布当天再核对规则页面。
 - 用户表达：来自公开 Reddit 帖子，帖子中的个案数字只属于发帖者自述。
 - 素材库用途：选题与写作提纲；未经核对，不将本文件直接视为已发布文章内容。
+
+## 2026-12-08 — 队列状态与下一轮候选
+
+固定词和竞品保持不变：youtube monetization；onewrk.com、studiobinder.com、justanswer.com。此节更新题库状态，供下一个每日运行从已查证主题继续，不覆盖 12 月 7 日的历史素材。
+
+### 已用与去重状态
+
+- 选题 1「Analytics watch hours higher than Earn」：已发布为 [Which YouTube Watch Hours Count Toward Monetization?](https://creatorfinancehub.com/blog/youtube-monetization-watch-hours/)，因此不再排队。
+- 选题 2「Which YouTube Views Don't Count Toward Monetization?」：完整排除项及矩阵已在 watch-hours 文章涵盖；不再作为独立文章重复写。
+- 选题 3「fan funding versus ad revenue requirements」：与现有 requirements / 500 subscribers 页面重叠，暂不单独写。
+- 选题 5「reused content despite permission」：先对照拒绝/申诉文章后再排期，本轮不选。
+- 选题 6「application review takes how long」：与现有 how-long-does-it-take 页面重叠，本轮不选。
+- 选题 7「watch hours ahead of subscribers」：与资格/门槛主题及现有内容重叠，本轮不选。
+- 今日新文「Approved but Not Earning」已发布；明天不重复模块、视频开关或状态图标诊断。
+
+### 下一轮优先候选
+
+**Why Can’t My Second YouTube Channel See the Expanded YPP Application Option?**
+
+- **新鲜度与差异:** 本仓库现有 500-subscriber / YPP requirements 页面不讨论多个频道之间 Earn 入口的诊断；今天已对当前 main 的频道文档列表和相邻页面标题做去重。
+- **官方事实源:** [Overview of the expanded YouTube Partner Program](https://support.google.com/youtube/answer/13429240)（2026-12-08 复核）：资格需满足相应订阅数、公开上传与长视频/Shorts 指标；Expanded YPP 只在官方列出的国家/地区提供；未符合时可以在 Earn 选择 Get notified；符合后通过 Earn 的 Apply Now 开始流程。[标准 YPP overview](https://support.google.com/youtube/answer/72851)另列地区、频道政策、有效状态、2-Step Verification、高级功能等基础条件。文章必须以当前所选频道的 Earn 信息为准，不把同一 Google 账号下其它频道的数字或状态套用过来，也不对个案猜原因。
+- **T2 样本:** Onewrk 的 monetization/partner-program 指南和 StudioBinder 的 requirements 文章主要覆盖门槛与申请步骤，没有第二频道 Earn 入口的单独检查图；JustAnswer 的灰色 Apply 按钮案例混有互相矛盾/过期回答，仅用于发现“按钮灰/看不到 Apply”的用户问题，不作事实依据。样本链接： [Onewrk enable guide](https://onewrk.com/how-to-enable-monetization-on-youtube/)、[Onewrk YPP guide](https://onewrk.com/youtube-partner-program-guide-2025/)、[StudioBinder requirements](https://www.studiobinder.com/blog/youtube-monetization-requirements/)、[JustAnswer grey Apply case](https://www.justanswer.com/software/p5zr7-created-youtube-channel-met-requirements.html)。
+- **真人问题线索:** [Reddit second-channel question](https://www.reddit.com/r/PartneredYoutube/comments/1gens0t/on_second_channel_no_option_to_enter_ypp_with_500/)；只作为提问样本，不采纳社区答案。
+- **可复做的独家素材:** 按当前频道记录：所在国家/地区是否在官方 Expanded YPP 列表、目标功能层级、公开上传数与日期窗口、Earn 所示两类指标、是否显示 Get notified / Apply Now、基础账号条件。做成“先确认选中频道 → 地区和目标 tier → Earn 指标/通知状态 → 官方入口”的诊断表；不使用账户数据、外推资格或保证入口出现。
+- **T4 直接问题:** “Why can one YouTube channel show Apply Now while another channel on the same Google account cannot?” 直接答：先在 Studio 确认当前选中的频道，再按该频道的地区、资格 tier、规定窗口内的指标和 Earn 提示逐项核对；不借用另一个频道的状态。若仍不明，指向 YouTube Help/Creator Support，不编造平台原因。
+- **Google 官方 query 数据:** 本轮未取得；不记搜索量、趋势数或估算。
+- **T5 视觉/视频种子:** 四格分流卡（当前频道 / 国家地区 / 要申请的 tier / Earn 显示的入口或通知）；45 秒说明脚本可在该题实际选中时再制作。未连接/确认 YouTube 频道，不声称上传。
+
