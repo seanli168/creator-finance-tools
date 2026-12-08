@@ -17,16 +17,34 @@ const coreTools = [
       'Calculate RPM using revenue and views.',
   },
   {
-    title: 'CPM Calculator',
-    href: '/tools/cpm-calculator',
-    description:
-      'Calculate CPM based on ad spend and impressions.',
-  },
-  {
     title: 'YouTube Money Calculator',
     href: '/tools/youtube-money-calculator',
     description:
       'Estimate YouTube earnings using views and CPM.',
+  },
+  {
+    title: 'YouTube Monetization Checker',
+    href: '/tools/youtube-monetization-checker',
+    description:
+      'Compare a public YouTube subscriber count with the 1,000-subscriber line.',
+  },
+  {
+    title: 'Monetization Checker',
+    href: '/tools/monetization-checker',
+    description:
+      'Check a creator channel’s public YouTube subscriber count and threshold.',
+  },
+  {
+    title: 'Is This Channel Monetized?',
+    href: '/tools/is-this-channel-monetized',
+    description:
+      'Review a new channel’s public count and what you still need to check in Studio.',
+  },
+  {
+    title: 'CPM Calculator',
+    href: '/tools/cpm-calculator',
+    description:
+      'Calculate CPM based on ad spend and impressions.',
   },
   {
     title: 'TikTok RPM Calculator',
@@ -135,7 +153,11 @@ export default function HomePage() {
           <h2 id="quick-start-title" className="text-lg font-semibold">Start with a calculator</h2>
           <p className="mt-1 text-sm leading-6 text-slate-300">Choose the metric you already have.</p>
           <div className="mt-4 space-y-3">
-            {[coreTools[2], coreTools[0], coreTools[1]].map((tool) => (
+            {[
+              coreTools.find((tool) => tool.href === '/tools/youtube-money-calculator')!,
+              coreTools.find((tool) => tool.href === '/tools/rpm-calculator')!,
+              coreTools.find((tool) => tool.href === '/tools/cpm-calculator')!,
+            ].map((tool) => (
               <Link
                 key={tool.href}
                 href={tool.href}

@@ -12,6 +12,8 @@ tags:
 
 **Quick answer:** If YouTube’s Expanded YPP Apply Now option is missing on a second channel, switch YouTube Studio to the channel you want to check, then read that channel’s Earn page. Expanded YPP is available only in listed countries and has its own subscriber, upload, and watch-time or Shorts-view thresholds. Earn may show Get notified when the program or the channel’s eligibility is not yet available. Do not use another channel’s counters or infer a specific cause from a missing button. ([YouTube’s Expanded YPP overview](https://support.google.com/youtube/answer/13429240))
 
+If you are checking one recently started channel, the [new-channel monetization check](/tools/is-this-channel-monetized/) can compare its public subscriber count with the threshold; channel selection and Earn status still need to be checked in Studio.
+
 <img src="/images/youtube-expanded-ypp-entry-check.svg" alt="Four checks for a missing Expanded YPP application option: selected channel, target eligibility path, region and channel-specific counters, and Earn status" width="1200" height="520" loading="lazy" />
 
 For other YouTube monetization paths, see our [YouTube monetization guide](/youtube-monetization/) and [YPP requirements overview](/blog/youtube-monetization-requirements-2026/). This checklist focuses on a narrower problem: one channel in a multi-channel Google login does not show the Expanded YPP application option.

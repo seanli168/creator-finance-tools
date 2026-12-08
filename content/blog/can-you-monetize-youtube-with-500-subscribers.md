@@ -9,6 +9,8 @@ date: "2026-07-23"
 
 Many new creators reach 500 subscribers and wonder whether monetization is possible.
 
+If you are checking your own first channel, the [new-channel monetization check](/tools/is-this-channel-monetized/) shows its public subscriber count against the threshold; it cannot confirm YPP approval.
+
 ## Can You Earn Ad Revenue?
 
 In most cases:

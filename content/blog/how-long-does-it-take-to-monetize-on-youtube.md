@@ -13,6 +13,8 @@ One of the biggest questions new creators ask is how long it takes to start earn
 
 The answer varies a lot depending on niche, consistency, and content strategy.
 
+For your own new channel, the [new-channel monetization check](/tools/is-this-channel-monetized/) gives a public-count snapshot, while Studio shows application progress and any review decision.
+
 ---
 
 # YouTube Monetization Requirements
