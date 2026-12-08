@@ -109,6 +109,15 @@
 - **T2 样本:** Onewrk 的 monetization/partner-program 指南和 StudioBinder 的 requirements 文章主要覆盖门槛与申请步骤，没有第二频道 Earn 入口的单独检查图；JustAnswer 的灰色 Apply 按钮案例混有互相矛盾/过期回答，仅用于发现“按钮灰/看不到 Apply”的用户问题，不作事实依据。样本链接： [Onewrk enable guide](https://onewrk.com/how-to-enable-monetization-on-youtube/)、[Onewrk YPP guide](https://onewrk.com/youtube-partner-program-guide-2025/)、[StudioBinder requirements](https://www.studiobinder.com/blog/youtube-monetization-requirements/)、[JustAnswer grey Apply case](https://www.justanswer.com/software/p5zr7-created-youtube-channel-met-requirements.html)。
 - **真人问题线索:** [Reddit second-channel question](https://www.reddit.com/r/PartneredYoutube/comments/1gens0t/on_second_channel_no_option_to_enter_ypp_with_500/)；只作为提问样本，不采纳社区答案。
 - **可复做的独家素材:** 按当前频道记录：所在国家/地区是否在官方 Expanded YPP 列表、目标功能层级、公开上传数与日期窗口、Earn 所示两类指标、是否显示 Get notified / Apply Now、基础账号条件。做成“先确认选中频道 → 地区和目标 tier → Earn 指标/通知状态 → 官方入口”的诊断表；不使用账户数据、外推资格或保证入口出现。
+
+- **写作提纲（下一轮执行时再复核官方页面）**
+  1. 第一段直接答：先确认当前切换到的是哪一个频道；同一 Google 登录下不要把其他频道的 Earn 状态当成此频道的状态。
+  2. 用一张两行“Expanded YPP / 广告与 Premium 分成”门槛表，逐行分别引用官方发布的要求；不把早期功能门槛说成广告分成资格。
+  3. 给可复做的逐频道核对序列：Studio 当前频道 → Earn 页面目标层级 → 地区是否在官方列表 → 页面显示的当前计数/日期窗口 → Get notified 或 Apply Now 原文 → 标准 YPP 的基础账号要求（仅适用时按官方页列出）。
+  4. 用一张状态表分流：Get notified、Apply Now、指标未达标、地区不适用、所需账号步骤未完成。只解释官方文案能证明的含义；“没有入口”本身不证明具体原因。
+  5. 收尾提供一份不含假数的读者自填诊断卡，并指向 Earn / YouTube Help；不给出“重新登录一定解决”、等待天数、绕过地区条件或审核保证。
+- **避免重复:** 不再解释 watch-hours 与 Earn 差额（已发布 12/08 watch-hours 文）；不再做模块/视频 monetization toggles（已发布 12/08 post-approval 文）；不复述完整的通用门槛指南作为主体。
+
 - **T4 直接问题:** “Why can one YouTube channel show Apply Now while another channel on the same Google account cannot?” 直接答：先在 Studio 确认当前选中的频道，再按该频道的地区、资格 tier、规定窗口内的指标和 Earn 提示逐项核对；不借用另一个频道的状态。若仍不明，指向 YouTube Help/Creator Support，不编造平台原因。
 - **Google 官方 query 数据:** 本轮未取得；不记搜索量、趋势数或估算。
 - **T5 视觉/视频种子:** 四格分流卡（当前频道 / 国家地区 / 要申请的 tier / Earn 显示的入口或通知）；45 秒说明脚本可在该题实际选中时再制作。未连接/确认 YouTube 频道，不声称上传。
