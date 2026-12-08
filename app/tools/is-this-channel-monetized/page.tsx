@@ -37,7 +37,7 @@ export default function IsThisChannelMonetizedPage() {
             <p className="text-sm font-semibold uppercase tracking-wide text-blue-800">For a channel you just launched</p>
             <h1 className="mt-2 text-3xl font-bold tracking-tight text-slate-950 sm:text-4xl">Is This YouTube Channel Monetized?</h1>
             <p className="mt-3 max-w-3xl text-base leading-7 text-slate-700">If this is your first channel, begin with the public count check below. It can show how your channel sits against the 1,000-subscriber line, while your own Studio remains the place to confirm review and earnings details.</p>
-            <div className="mt-6"><ChannelChecker /></div>
+            <div className="mt-6"><ChannelChecker description="Paste your channel home link or handle to get a quick snapshot of its published statistics and most recent public upload." limitNote="Treat this as a starting point for your own review. Your private Earn status and application messages remain in YouTube Studio." /></div>
             <section className="mt-12" aria-labelledby="new-channel-next-steps">
               <h2 id="new-channel-next-steps" className="text-2xl font-bold text-slate-950">What to do after checking your channel</h2>
               <p className="mt-3 leading-7 text-slate-700">Treat the public result as an orientation point. Check your eligibility progress in Studio, read the requirements for the path available to your channel, and follow any account-specific prompts there. Subscriber count alone does not complete those steps.</p>
