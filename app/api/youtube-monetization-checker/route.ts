@@ -1,4 +1,4 @@
-import { checkPublicYouTubeChannel } from '@/lib/youtube-monetization-checker';
+import { checkPublicYouTubeChannel, YouTubeCheckerError } from '@/lib/youtube-monetization-checker';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
@@ -21,16 +21,28 @@ export async function POST(request: Request) {
     return Response.json({ error: 'Enter a YouTube channel URL, @handle, or channel ID (up to 300 characters).' }, { status: 400 });
   }
 
-  const result = await checkPublicYouTubeChannel(input);
-  if (!result) {
-    return Response.json({ error: 'That format was not recognized. Use a YouTube channel URL, @handle, or UC channel ID.' }, { status: 400 });
+  try {
+    const result = await checkPublicYouTubeChannel(input);
+    if (!result) {
+      return Response.json({ error: 'That format was not recognized. Use a YouTube channel URL, @handle, or UC channel ID.' }, { status: 400 });
+    }
+
+    return Response.json(result, {
+      headers: {
+        'Cache-Control': 'no-store, max-age=0',
+        'X-Content-Type-Options': 'nosniff',
+      },
+    });
+  } catch (error) {
+    if (error instanceof YouTubeCheckerError) {
+      return Response.json({ error: error.message }, {
+        status: error.status,
+        headers: { 'Cache-Control': 'no-store, max-age=0' },
+      });
+    }
+    return Response.json({ error: 'The channel check failed. Please try again.' }, {
+      status: 502,
+      headers: { 'Cache-Control': 'no-store, max-age=0' },
+    });
   }
-
-  return Response.json(result, {
-    headers: {
-      'Cache-Control': 'no-store, max-age=0',
-      'X-Content-Type-Options': 'nosniff',
-    },
-  });
 }
-
