@@ -122,3 +122,12 @@
 - **Google 官方 query 数据:** 本轮未取得；不记搜索量、趋势数或估算。
 - **T5 视觉/视频种子:** 四格分流卡（当前频道 / 国家地区 / 要申请的 tier / Earn 显示的入口或通知）；45 秒说明脚本可在该题实际选中时再制作。未连接/确认 YouTube 频道，不声称上传。
 
+## 2026-12-08 — second article status and next queue
+
+- Candidate #4, “Why can’t my second YouTube channel see the expanded YPP application option?”, has been published at https://creatorfinancehub.com/blog/youtube-expanded-ypp-apply-option-missing-second-channel/ . See the dated research addendum content/research/2026-12-08-expanded-ypp-channel-entry.md.
+- Next candidate: **Why Do YouTube Watch Hours Reach the Threshold Before Subscribers?**
+- Why it remains distinct: it focuses on two independent eligibility counters progressing at different rates and the reader’s next route decision, not on the requirements table itself, the watch-hours difference between Analytics and Earn, or missing application entry on a second channel.
+- Original structure: identify the intended YPP tier; read the exact subscribers and qualified hours/views shown in Earn; label which requirement is still short; compare the remaining path against the official eligible route; revisit the relevant rolling date window. Never use an individual forum post's numbers as a benchmark or calculate a user's eligibility from unprovided data.
+- Source leads: [YPP eligibility](https://support.google.com/youtube/answer/72851); public question from a creator whose watch hours were ahead of subscribers: https://www.reddit.com/r/NewTubers/comments/1uiquhm/3817_watch_hours_284_subscribers/ . Community details are pain-point evidence only.
+- Existing coverage check: broad YPP and 500-subscriber articles list thresholds, but the inventory's question is the progress imbalance and route choice. Before drafting, inspect those pages again and keep any new post on the progress decision, not a duplicate tier explainer.
+- Google official query data: not obtained; no search-volume estimate or trend value is recorded.
