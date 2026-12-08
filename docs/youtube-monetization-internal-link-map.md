@@ -2,12 +2,12 @@
 
 本文件对应 PR #9 的集群配置。表中使用站内规范路径，底部目标按各组顺序轮换。
 
-- Hub `/youtube-monetization/` → 下表全部 61 篇博客：61 条。
-- 每篇博客正文 → `/youtube-monetization/`：61 条。
-- 每篇博客底部 → 同集群按顺序循环排列的后 4 篇（跳过自身）：244 条。
-- 新增合计：366 条。首页原有的 hub 入口未改，不计入新增。
+- Hub `/youtube-monetization/` → 下表全部 62 篇博客：62 条。
+- 每篇博客正文 → `/youtube-monetization/`：62 条。
+- 每篇博客底部 → 同集群按顺序循环排列的后 4 篇（跳过自身）：248 条。
+- 新增合计：372 条。首页原有的 hub 入口未改，不计入新增。
 
-## YouTube Partner Program eligibility and applications (10 篇)
+## YouTube Partner Program eligibility and applications (11 篇)
 
 | 源文章 | 正文新增链接 | 底部 4 个同组目标（有序） |
 |---|---|---|
@@ -21,6 +21,8 @@
 | [`/blog/youtube-monetization-thresholds-2027/`](https://creatorfinancehub.com/blog/youtube-monetization-thresholds-2027/) | [`/youtube-monetization/`](https://creatorfinancehub.com/youtube-monetization/) | [`/blog/youtube-monetization-watch-hours/`](https://creatorfinancehub.com/blog/youtube-monetization-watch-hours/)<br>[`/blog/youtube-partner-program-requirements/`](https://creatorfinancehub.com/blog/youtube-partner-program-requirements/)<br>[`/blog/can-you-monetize-youtube-with-1000-subscribers/`](https://creatorfinancehub.com/blog/can-you-monetize-youtube-with-1000-subscribers/)<br>[`/blog/can-you-monetize-youtube-with-500-subscribers/`](https://creatorfinancehub.com/blog/can-you-monetize-youtube-with-500-subscribers/) |
 | [`/blog/youtube-monetization-watch-hours/`](https://creatorfinancehub.com/blog/youtube-monetization-watch-hours/) | [`/youtube-monetization/`](https://creatorfinancehub.com/youtube-monetization/) | [`/blog/youtube-partner-program-requirements/`](https://creatorfinancehub.com/blog/youtube-partner-program-requirements/)<br>[`/blog/can-you-monetize-youtube-with-1000-subscribers/`](https://creatorfinancehub.com/blog/can-you-monetize-youtube-with-1000-subscribers/)<br>[`/blog/can-you-monetize-youtube-with-500-subscribers/`](https://creatorfinancehub.com/blog/can-you-monetize-youtube-with-500-subscribers/)<br>[`/blog/how-long-does-it-take-to-monetize-on-youtube/`](https://creatorfinancehub.com/blog/how-long-does-it-take-to-monetize-on-youtube/) |
 | [`/blog/youtube-partner-program-requirements/`](https://creatorfinancehub.com/blog/youtube-partner-program-requirements/) | [`/youtube-monetization/`](https://creatorfinancehub.com/youtube-monetization/) | [`/blog/can-you-monetize-youtube-with-1000-subscribers/`](https://creatorfinancehub.com/blog/can-you-monetize-youtube-with-1000-subscribers/)<br>[`/blog/can-you-monetize-youtube-with-500-subscribers/`](https://creatorfinancehub.com/blog/can-you-monetize-youtube-with-500-subscribers/)<br>[`/blog/how-long-does-it-take-to-monetize-on-youtube/`](https://creatorfinancehub.com/blog/how-long-does-it-take-to-monetize-on-youtube/)<br>[`/blog/how-to-monetize-a-small-youtube-channel/`](https://creatorfinancehub.com/blog/how-to-monetize-a-small-youtube-channel/) |
+
+| [`/blog/youtube-monetization-approved-not-earning/`](https://creatorfinancehub.com/blog/youtube-monetization-approved-not-earning/) | [`/youtube-monetization/`](https://creatorfinancehub.com/youtube-monetization/) | [`/blog/can-you-monetize-youtube-with-1000-subscribers/`](https://creatorfinancehub.com/blog/can-you-monetize-youtube-with-1000-subscribers/)<br>[`/blog/can-you-monetize-youtube-with-500-subscribers/`](https://creatorfinancehub.com/blog/can-you-monetize-youtube-with-500-subscribers/)<br>[`/blog/how-long-does-it-take-to-monetize-on-youtube/`](https://creatorfinancehub.com/blog/how-long-does-it-take-to-monetize-on-youtube/)<br>[`/blog/how-to-monetize-a-small-youtube-channel/`](https://creatorfinancehub.com/blog/how-to-monetize-a-small-youtube-channel/) |
 
 ## YouTube Shorts monetization and payouts (8 篇)
 
