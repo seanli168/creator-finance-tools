@@ -28,57 +28,30 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className="bg-white text-black">
-        <header className="border-b">
-          <div className="max-w-6xl mx-auto px-6 py-5 flex items-center justify-between">
-            <Link
-              href="/"
-              className="text-2xl font-bold"
-            >
-              Creator Finance Tools
-            </Link>
-
-            <nav className="flex items-center gap-6 text-sm font-medium">
+        <header className="border-b border-slate-200 bg-white">
+          <div className="mx-auto max-w-6xl px-4 sm:px-6">
+            <div className="flex min-h-16 items-center justify-between gap-4 py-3">
               <Link
                 href="/"
-                className="hover:text-gray-600"
+                className="shrink-0 whitespace-nowrap rounded-sm text-lg font-bold tracking-tight text-slate-950 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700 sm:text-2xl"
               >
-                Home
+                Creator Finance Tools
               </Link>
 
-              <Link
-                href="/tools"
-                className="hover:text-gray-600"
-              >
-                Tools
-              </Link>
+              <nav aria-label="Primary navigation" className="hidden items-center gap-5 text-sm font-medium lg:flex">
+                <Link href="/" className="inline-flex min-h-11 items-center rounded-sm text-slate-700 hover:text-slate-950 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700">Home</Link>
+                <Link href="/tools" className="inline-flex min-h-11 items-center rounded-sm text-slate-700 hover:text-slate-950 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700">Tools</Link>
+                <Link href="/blog" className="inline-flex min-h-11 items-center rounded-sm text-slate-700 hover:text-slate-950 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700">Blog</Link>
+                <Link href="/about" className="inline-flex min-h-11 items-center rounded-sm text-slate-700 hover:text-slate-950 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700">About</Link>
+                <Link href="/contact" className="inline-flex min-h-11 items-center rounded-sm text-slate-700 hover:text-slate-950 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700">Contact</Link>
+                <Link href="/privacy-policy" className="inline-flex min-h-11 items-center rounded-sm text-slate-700 hover:text-slate-950 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700">Privacy</Link>
+              </nav>
+            </div>
 
-              <Link
-                href="/blog"
-                className="hover:text-gray-600"
-              >
-                Blog
-              </Link>
-
-              <Link
-                href="/about"
-                className="hover:text-gray-600"
-              >
-                About
-              </Link>
-
-              <Link
-                href="/contact"
-                className="hover:text-gray-600"
-              >
-                Contact
-              </Link>
-
-              <Link
-                href="/privacy-policy"
-                className="hover:text-gray-600"
-              >
-                Privacy
-              </Link>
+            <nav aria-label="Primary navigation" className="grid grid-cols-3 gap-2 pb-3 lg:hidden">
+              <Link href="/tools" className="inline-flex min-h-11 items-center justify-center rounded-xl bg-slate-100 px-2 text-[13px] font-semibold text-slate-800 hover:bg-slate-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Tools</Link>
+              <Link href="/youtube-monetization" className="inline-flex min-h-11 items-center justify-center rounded-xl bg-slate-100 px-2 text-[13px] font-semibold text-slate-800 hover:bg-slate-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">YouTube guide</Link>
+              <Link href="/blog" className="inline-flex min-h-11 items-center justify-center rounded-xl bg-slate-100 px-2 text-[13px] font-semibold text-slate-800 hover:bg-slate-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Blog</Link>
             </nav>
           </div>
         </header>
@@ -128,3 +101,4 @@ export default function RootLayout({
     </html>
   );
 }
+
