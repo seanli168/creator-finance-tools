@@ -3,11 +3,11 @@ import ChannelChecker from '@/components/youtube-checker/ChannelChecker';
 
 export const metadata = {
   alternates: { canonical: '/tools/monetization-checker/' },
-  title: 'Monetization Checker for YouTube Channels | Creator Finance Tools',
-  description: 'Check whether a creator channel has reached a public YouTube subscriber threshold. See the data behind the answer and what public signals cannot confirm.',
+  title: 'Monetization Checker | Creator Finance Tools',
+  description: 'A monetization checker for the broad creator-channel question, with a transparent public-data check and clear limits on what it can confirm.',
   openGraph: {
-    title: 'Monetization Checker for YouTube Channels | Creator Finance Tools',
-    description: 'A public-data channel check for the broad question: has this creator reached the visible YouTube subscriber threshold?',
+    title: 'Monetization Checker | Creator Finance Tools',
+    description: 'Explore whether a creator channel shows public monetization signals and learn what a channel owner must verify privately.',
     url: 'https://creatorfinancehub.com/tools/monetization-checker/',
     siteName: 'Creator Finance Tools',
     type: 'website',
@@ -36,7 +36,7 @@ export default function MonetizationCheckerPage() {
           <div className="min-w-0">
             <p className="text-sm font-semibold uppercase tracking-wide text-blue-800">Creator channel public-data tool</p>
             <h1 className="mt-2 text-3xl font-bold tracking-tight text-slate-950 sm:text-4xl">Monetization Checker: Check a YouTube Channel</h1>
-            <p className="mt-3 max-w-3xl text-base leading-7 text-slate-700">Wondering whether a channel has reached YouTube’s public subscriber threshold? Enter its handle or channel link. This checker reports public counts; it cannot see private earnings or certify that a creator is earning.</p>
+            <p className="mt-3 max-w-3xl text-base leading-7 text-slate-700">Wondering whether a creator channel shows signs of monetization? This page gives the broad answer in context, then checks the public YouTube counts available to this tool. It cannot see private earnings or certify that a creator is earning.</p>
             <div className="mt-6"><ChannelChecker description="Use the profile lookup to see a creator’s public audience size and public video total alongside the latest upload date." limitNote="The returned figures describe public YouTube data. They cannot show creator payments, account review, or monetization on another platform." /></div>
             <section className="mt-12" aria-labelledby="meaning-of-result">
               <h2 id="meaning-of-result" className="text-2xl font-bold text-slate-950">Read the result as a public threshold</h2>
