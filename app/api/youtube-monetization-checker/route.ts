@@ -26,7 +26,6 @@ export async function POST(request: Request) {
     if (!result) {
       return Response.json({ error: 'That format was not recognized. Use a YouTube channel URL, @handle, or UC channel ID.' }, { status: 400 });
     }
-
     return Response.json(result, {
       headers: {
         'Cache-Control': 'no-store, max-age=0',
