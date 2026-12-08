@@ -56,6 +56,8 @@
 
 - 文章源码：content/blog/youtube-monetization-approved-not-earning.md
 - 新增至 ypp-eligibility 集群；目标底部同组四链按现有集群轮转机制生成。
-- 发布前自审：**线上 200 待发布后核对；sitemap 待发布后核对；恰好一个 H1 待发布后核对；首段 Quick answer 待发布后核对。**
-- PageSpeed/Lighthouse：未验证。
-- 周期 GSC 报告未到；无 GSC 数值或 GA4 当前实数在本轮读取，不输出推算数。
+- PR #10 已合并，生产 Vercel 部署对应 commit `f93af8d02c3ec0e3b1afd1eac4325ddb4e695a72`，部署记录状态 READY。
+- 生产 curl 最终核对：新文章 HTTP 200；sitemap HTTP 200 且含 `/blog/youtube-monetization-approved-not-earning/`；H1 数量 1；首段原文以 `Quick answer:` 开头；同集群页脚链接 4 条；正文 hub 链接 1 条。
+- 部署传播初次检查曾返回 404；READY 部署传播后再次 curl，最终四项门槛全部通过。
+- PageSpeed/Lighthouse：未验证（非发布门槛）。首页 curl HTTP 200；T1 仅作 HTML/源码检查，未发现足以安全判定的视觉问题，本轮无外观改动。
+- 周期 GSC 报告未到；本轮没有可引用的 GA4 实数，不输出估算或旧值。
