@@ -75,13 +75,13 @@ export default function YouTubeMonetizationCheckerPage() {
           <div className="min-w-0">
             <p className="text-sm font-semibold uppercase tracking-wide text-blue-800">Free public-signal check</p>
             <h1 className="mt-2 text-3xl font-bold tracking-tight text-slate-950 sm:text-4xl">YouTube Monetization Checker</h1>
-            <p className="mt-3 max-w-3xl text-base leading-7 text-slate-700">Enter a channel URL, @handle, or channel ID. The input is above the fold; results show every public signal read, its value, and what remains unknown.</p>
+            <p className="mt-3 max-w-3xl text-base leading-7 text-slate-700">Enter a channel URL, @handle, or channel ID. Check the public signals the page can read.</p>
             <div className="mt-6">
               <Checker />
             </div>
             <section className="mt-12" aria-labelledby="how-it-works">
               <h2 id="how-it-works" className="text-2xl font-bold text-slate-950">What this check can and cannot tell you</h2>
-              <p className="mt-3 leading-7 text-slate-700">The checker looks for public subscribers and video counts, a visible membership entry, ad-placement metadata on up to three recent public videos, and paid-promotion disclosures. Public counts help describe the channel; they do not establish whether a channel is approved or currently earning from YouTube.</p>
+              <p className="mt-3 leading-7 text-slate-700">The checker looks for public subscribers and video counts, a visible membership entry, ad-placement metadata on up to three recent public videos, and paid-promotion disclosures. Each result lists what it read for each signal and flags anything unavailable. Public counts help describe the channel; they do not establish whether a channel is approved or currently earning from YouTube.</p>
               <p className="mt-3 leading-7 text-slate-700">YouTube says ads may appear on content even when the channel is not yet eligible to receive a revenue share. Membership and sponsorship signals also refer to different features. The result therefore avoids turning one signal into a blanket monetized/not-monetized claim.</p>
             </section>
             <section className="mt-12" aria-labelledby="checker-faq">
