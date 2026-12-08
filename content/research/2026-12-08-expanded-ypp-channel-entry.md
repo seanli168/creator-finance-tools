@@ -24,6 +24,7 @@ This is a second original article published on the same date; it does not replac
 
 - Official facts checked 2026-12-08: Expanded YPP country list, threshold paths, Get notified behavior, Apply Now instructions, and In Progress meaning: https://support.google.com/youtube/answer/13429240.
 - Standard YPP basic conditions and full-ad thresholds: https://support.google.com/youtube/answer/72851.
+- Channel switching: YouTube says only one connected channel is in use at a time and directs users to Studio if a channel is missing from the selector: https://support.google.com/youtube/answer/3046356.
 - Original diagnostic material: four-step decision flow and per-channel comparison table. No actual user/channel values were entered.
 - Human-language question source is linked in T2 above; it is not used as evidence for policy.
 - Google official query data: not obtained this run; no volume or trend estimate used.
