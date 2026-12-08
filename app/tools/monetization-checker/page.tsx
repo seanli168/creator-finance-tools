@@ -37,7 +37,7 @@ export default function MonetizationCheckerPage() {
             <p className="text-sm font-semibold uppercase tracking-wide text-blue-800">Creator channel public-data tool</p>
             <h1 className="mt-2 text-3xl font-bold tracking-tight text-slate-950 sm:text-4xl">Monetization Checker: Check a YouTube Channel</h1>
             <p className="mt-3 max-w-3xl text-base leading-7 text-slate-700">Wondering whether a channel has reached YouTube’s public subscriber threshold? Enter its handle or channel link. This checker reports public counts; it cannot see private earnings or certify that a creator is earning.</p>
-            <div className="mt-6"><ChannelChecker /></div>
+            <div className="mt-6"><ChannelChecker description="Use the profile lookup to see a creator’s public audience size and public video total alongside the latest upload date." limitNote="The returned figures describe public YouTube data. They cannot show creator payments, account review, or monetization on another platform." /></div>
             <section className="mt-12" aria-labelledby="meaning-of-result">
               <h2 id="meaning-of-result" className="text-2xl font-bold text-slate-950">Read the result as a public threshold</h2>
               <p className="mt-3 leading-7 text-slate-700">A result below 1,000 indicates the returned public count is under that line; a result at or above it shows the channel has crossed that subscriber threshold. Neither result tells you whether a review passed, which features are active, or what money was paid.</p>

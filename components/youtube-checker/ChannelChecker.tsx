@@ -5,7 +5,9 @@ import type { CheckResult } from '@/lib/youtube-checker-result';
 import ChannelInput from './ChannelInput';
 import ChannelResult from './ChannelResult';
 
-export default function ChannelChecker() {
+type Props = { description: string; limitNote: string };
+
+export default function ChannelChecker({ description, limitNote }: Props) {
   const [channel, setChannel] = useState('');
   const [result, setResult] = useState<CheckResult | null>(null);
   const [error, setError] = useState('');
@@ -37,8 +39,8 @@ export default function ChannelChecker() {
       <section className="rounded-3xl border border-slate-200 bg-white p-5 shadow-sm sm:p-7" aria-labelledby="checker-form-title">
         <h2 id="checker-form-title" className="text-lg font-semibold text-slate-950">Enter a YouTube channel</h2>
         <ChannelInput value={channel} loading={loading} onValueChange={setChannel} onSubmit={check} />
-        <p className="mt-4 text-sm leading-6 text-slate-600">The result uses public subscriber and video counts plus the latest public upload date from YouTube Data API. It does not read YouTube Studio or private revenue records.</p>
-        <p className="mt-2 text-xs leading-5 text-slate-500">Subscriber counts over 1,000 are rounded by YouTube to three significant figures. Meeting the public threshold does not establish YPP approval.</p>
+        <p className="mt-4 text-sm leading-6 text-slate-600">{description}</p>
+        <p className="mt-2 text-xs leading-5 text-slate-500">{limitNote}</p>
       </section>
 
       <div aria-live="polite" aria-atomic="true" className="mt-6">
