@@ -112,18 +112,12 @@ function channelMetadata(data: Record<string, unknown> | null) {
       title = textValue(metadata.title);
       channelId = typeof metadata.externalId === 'string' ? metadata.externalId : null;
     }
-    if (!title && object.c4TabbedHeaderRenderer && typeof object.c4TabbedHeaderRenderer === 'object') {
+    if (object.c4TabbedHeaderRenderer && typeof object.c4TabbedHeaderRenderer === 'object') {
       const header = object.c4TabbedHeaderRenderer as Record<string, unknown>;
-      title = textValue(header.title);
+      title = title ?? textValue(header.title);
       channelId = typeof header.channelId === 'string' ? header.channelId : channelId;
-      subscribers = textValue(header.subscriberCountText) ?? subscribers;
-      videoCount = textValue(header.videosCountText) ?? videoCount;
-    }
-    if (!subscribers && Object.hasOwn(object, 'subscriberCountText')) {
-      subscribers = textValue(object.subscriberCountText);
-    }
-    if (!videoCount && Object.hasOwn(object, 'videoCountText')) {
-      videoCount = textValue(object.videoCountText);
+      subscribers = subscribers ?? textValue(header.subscriberCountText);
+      videoCount = videoCount ?? textValue(header.videosCountText);
     }
     if (object.videoRenderer && typeof object.videoRenderer === 'object') {
       const videoId = (object.videoRenderer as Record<string, unknown>).videoId;
