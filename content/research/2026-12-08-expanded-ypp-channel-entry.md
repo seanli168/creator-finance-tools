@@ -41,4 +41,7 @@ This is a second original article published on the same date; it does not replac
 
 ## Publication gates
 
-PR #11 merge and live verification are recorded below after the production curl checks. PageSpeed/Lighthouse is not a gate; when unavailable, record “未验证.”
+- PR #11 merged as production commit 109e3ff3f4658e7f8e29b640fc1aa1884e56b49b; Vercel deployment dpl_6zB1VEWg6BJBZg9XJ3Tqrb18h68W reached READY and aliases creatorfinancehub.com.
+- Final production curl: article HTTP 200; sitemap HTTP 200 and contains the canonical URL; H1 count 1; first article paragraph begins Quick answer:.
+- The new article renders 4 same-cluster footer links and 1 contextual body link to /youtube-monetization/.
+- PageSpeed/Lighthouse: 未验证 (not a publication gate).
