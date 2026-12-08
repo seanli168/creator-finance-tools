@@ -22,6 +22,7 @@ export const YOUTUBE_MONETIZATION_CLUSTERS: YouTubeMonetizationCluster[] = [
       "youtube-monetization-requirements-2026",
       "youtube-monetization-thresholds-2027",
       "youtube-monetization-watch-hours",
+      "youtube-monetization-approved-not-earning",
       "youtube-partner-program-requirements",
     ],
   },
