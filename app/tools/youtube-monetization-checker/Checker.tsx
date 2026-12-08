@@ -3,12 +3,6 @@
 import { useState, type FormEvent } from 'react';
 import type { CheckResult } from '@/lib/youtube-monetization-checker';
 
-const stateLabels = {
-  found: '读到',
-  not_found: '未读到',
-  unavailable: '查不出',
-} as const;
-
 export default function Checker() {
   const [channel, setChannel] = useState('');
   const [result, setResult] = useState<CheckResult | null>(null);
@@ -60,57 +54,52 @@ export default function Checker() {
             disabled={loading}
             type="submit"
           >
-            {loading ? 'Checking public signals…' : 'Check channel'}
+            {loading ? 'Checking channel…' : 'Check channel'}
           </button>
         </form>
         <p className="mt-4 text-sm leading-6 text-slate-600">
-          Checks public subscriber and video counts, a visible Join entry, ad-placement metadata on up to three recent public videos, and paid-promotion labels. Counts and video-page markers alone cannot prove YPP approval or creator revenue.
+          Reads subscriber count, video count, and the newest upload through YouTube Data API. A visible Join entry is checked separately on the public channel page.
         </p>
         <p className="mt-2 text-xs leading-5 text-slate-500">
-          Your entry is fetched on demand for this check and is not saved by this site. YouTube may block or omit public page data; any unreadable signal is shown as unavailable.
+          This check does not access YouTube Studio, private analytics, YPP application status, or payout records. Public counts cannot prove that ad revenue is enabled.
         </p>
       </section>
 
       <div aria-live="polite" aria-atomic="true" className="mt-6">
         {loading ? (
-          <p className="rounded-xl bg-blue-50 p-4 text-sm text-blue-950">Reading public channel data and up to three recent public video pages. This can take a few seconds.</p>
+          <p className="rounded-xl bg-blue-50 p-4 text-sm text-blue-950">Reading public channel data. This can take a few seconds.</p>
         ) : null}
         {error ? <p className="rounded-xl border border-rose-200 bg-rose-50 p-4 text-sm text-rose-900">{error}</p> : null}
         {result ? (
           <section className="rounded-3xl border border-slate-200 bg-white p-5 shadow-sm sm:p-7" aria-labelledby="result-title">
-            <h2 id="result-title" className="text-xl font-bold text-slate-950">
-              {result.channelName ?? 'Public channel check'}
-            </h2>
+            <h2 id="result-title" className="text-xl font-bold text-slate-950">{result.channelName}</h2>
             <a className="mt-1 inline-block break-all text-sm text-blue-800 underline underline-offset-2" href={result.channelUrl} rel="noreferrer" target="_blank">{result.channelUrl}</a>
-            <p className={`mt-5 rounded-2xl p-4 text-base font-semibold leading-7 ${result.conflict ? 'bg-amber-50 text-amber-950' : 'bg-slate-100 text-slate-950'}`}>
-              {result.conflict ? `信号不一致：${result.conflictDetails}` : result.conclusion}
-            </p>
+            <p className="mt-5 rounded-2xl bg-slate-100 p-4 text-xl font-bold text-slate-950">判定：{result.tier}</p>
+            <p className="mt-3 text-sm leading-6 text-slate-700">{result.basis}</p>
 
-            <h3 className="mt-7 text-base font-semibold text-slate-950">Signals read for this result</h3>
-            <ul className="mt-3 divide-y divide-slate-200">
-              {result.signals.map((signal) => (
-                <li className="py-4 first:pt-0 last:pb-0" key={signal.name}>
-                  <div className="flex flex-wrap items-center gap-2">
-                    <h4 className="font-semibold text-slate-950">{signal.name}</h4>
-                    <span className="rounded-full bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-700">{stateLabels[signal.state]}</span>
-                  </div>
-                  <p className="mt-1 text-sm leading-6 text-slate-700">{signal.value}</p>
-                  <p className="mt-1 break-all text-xs leading-5 text-slate-500">Source: {signal.source}</p>
-                </li>
-              ))}
-            </ul>
+            <dl className="mt-6 grid gap-3 sm:grid-cols-3">
+              <div className="rounded-xl border border-slate-200 p-4">
+                <dt className="text-sm text-slate-600">订阅数（YouTube Data API）</dt>
+                <dd className="mt-1 text-lg font-semibold text-slate-950">{result.subscriberCount.toLocaleString('en-US')}</dd>
+              </div>
+              <div className="rounded-xl border border-slate-200 p-4">
+                <dt className="text-sm text-slate-600">视频数（YouTube Data API）</dt>
+                <dd className="mt-1 text-lg font-semibold text-slate-950">{result.videoCount.toLocaleString('en-US')}</dd>
+              </div>
+              <div className="rounded-xl border border-slate-200 p-4">
+                <dt className="text-sm text-slate-600">最近一条公开视频日期</dt>
+                <dd className="mt-1 text-lg font-semibold text-slate-950">{result.latestVideoDate}</dd>
+              </div>
+            </dl>
 
-            <details className="mt-6 rounded-xl border border-slate-200 p-4">
-              <summary className="min-h-11 cursor-pointer py-2 font-medium text-slate-800">Pages read and attempted</summary>
-              <ul className="mt-2 list-disc space-y-2 pl-5 text-sm leading-6 text-slate-600">
-                {result.readAttempts.map((attempt) => <li className="break-all" key={attempt}>{attempt}</li>)}
-              </ul>
-            </details>
-            <p className="mt-4 text-xs leading-5 text-slate-500">Public page snapshot only. This tool does not access YouTube Studio, private analytics, YPP application state, or payout records.</p>
+            <div className="mt-4 rounded-xl border border-slate-200 p-4">
+              <h3 className="font-semibold text-slate-950">会员入口</h3>
+              <p className="mt-1 text-sm leading-6 text-slate-700">{result.joinEntry ? '读到公开的 Join / 会员入口。' : '会员入口未读到。公开页未读到入口不代表频道没有开通会员。'}</p>
+            </div>
+            <p className="mt-4 text-xs leading-5 text-slate-500">{result.note}</p>
           </section>
         ) : null}
       </div>
     </>
   );
 }
-
