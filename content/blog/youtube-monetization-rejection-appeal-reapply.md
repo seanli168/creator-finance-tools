@@ -14,7 +14,7 @@ tags:
 
 For a public starting point, the [monetization checker](/tools/monetization-checker/) compares YouTube subscriber counts with the threshold; it cannot reveal an appeal or review decision.
 
-<img src="/images/ypp-rejection-next-step.svg alt="Decision flow for choosing a YouTube Partner Program appeal or reapplication" width="1200" height="640" loading="lazy" />
+<img src="/images/ypp-rejection-next-step.svg" alt="Decision flow for choosing a YouTube Partner Program appeal or reapplication" width="1200" height="640" loading="lazy" />
 
 ## Start with the notice, not the calendar
 
