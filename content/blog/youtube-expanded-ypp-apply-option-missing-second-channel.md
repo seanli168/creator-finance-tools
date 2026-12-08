@@ -16,7 +16,7 @@ For other YouTube monetization paths, see our [YouTube monetization guide](/yout
 
 ## First identify the channel and the program tier
 
-A Google login can be associated with more than one YouTube channel. The first useful check is the channel currently selected in Studio—not the account name alone and not a status copied from another channel. Open YouTube Studio, use the profile/channel selector if necessary, and confirm the channel name or handle before reading Earn.
+YouTube allows people to switch between channels connected to the same Google Account, but only one channel is in use at a time. The first useful check is the channel currently selected in Studio—not the account name alone and not a status copied from another channel. Confirm the channel name or handle before reading Earn. If the channel is missing from the selector, YouTube’s Help Center directs users to switch channels in Studio. ([Switch between channels on a Google Account](https://support.google.com/youtube/answer/3046356))
 
 Then identify which monetization path you mean. The Expanded YouTube Partner Program provides earlier access to eligible fan-funding and Shopping features. It is not the same threshold as full ad and YouTube Premium revenue sharing. YouTube publishes separate eligibility routes for those paths. ([Expanded YPP overview](https://support.google.com/youtube/answer/13429240) · [standard YPP overview](https://support.google.com/youtube/answer/72851))
 
