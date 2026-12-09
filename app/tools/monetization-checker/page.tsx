@@ -2,10 +2,10 @@ import Link from '@/components/CanonicalLink';
 
 export const metadata = {
   alternates: { canonical: '/tools/monetization-checker/' },
-  title: 'YouTube Monetization: Does a Visible Ad Mean the Creator Earns? | Creator Finance Tools',
+  title: 'Monetization Checker: Can Public YouTube Signals Prove a Creator Earns? | Creator Finance Tools',
   description: 'A guide to the YouTube ad, rights, YPP, and revenue mechanisms that public viewing cannot reveal.',
   openGraph: {
-    title: 'YouTube Monetization: Does a Visible Ad Mean the Creator Earns? | Creator Finance Tools',
+    title: 'Monetization Checker: Can Public YouTube Signals Prove a Creator Earns? | Creator Finance Tools',
     description: 'Understand why an ad in a public playback is not evidence of a creator’s YPP status or revenue.',
     url: 'https://creatorfinancehub.com/tools/monetization-checker/',
     siteName: 'Creator Finance Tools',
@@ -45,8 +45,9 @@ export default function MonetizationCheckerPage() {
       <main className="mx-auto w-full max-w-4xl px-4 py-8 sm:px-6 sm:py-12">
         <article className="min-w-0">
           <p className="text-sm font-semibold uppercase tracking-wide text-blue-800">YouTube monetization guide</p>
-          <h1 className="mt-2 text-3xl font-bold tracking-tight text-slate-950 sm:text-4xl">YouTube Monetization: Does a Visible Ad Mean the Creator Earns?</h1>
-          <p className="mt-4 max-w-3xl text-lg leading-8 text-slate-700">An ad in a public video proves only that an ad appeared in that playback. It does not show whether the channel is in the YouTube Partner Program, who controls the ad placement, or whether the creator received revenue. Those are separate events governed by account settings, rights, eligibility, and YouTube’s revenue-sharing terms.</p>
+          <h1 className="mt-2 text-3xl font-bold tracking-tight text-slate-950 sm:text-4xl">Monetization Checker: What Can Public YouTube Signals Tell You About Earnings?</h1>
+          <p className="mt-4 max-w-3xl text-lg leading-8 text-slate-700">This monetization checker helps you judge what a public YouTube ad can—and cannot—show about creator earnings; it cannot verify whether the creator was paid. An ad in a public video proves only that it appeared in that playback. It does not show whether the channel is in the YouTube Partner Program or who controls the ad placement.</p>
+          <div className="mt-5 rounded-2xl border border-blue-200 bg-blue-50 p-4 sm:p-5"><p className="leading-7 text-slate-700"><Link className="font-semibold text-blue-800 underline" href="/tools/youtube-monetization-checker/">Check a channel’s public subscriber threshold</Link>. This is the page’s only tool entry; it cannot determine ad revenue, private watch time, or approval.</p></div>
 
           <section className="mt-10" aria-labelledby="ad-is-not-payment">
             <h2 id="ad-is-not-payment" className="text-2xl font-bold text-slate-950">An ad is a playback event, not a payment receipt</h2>
@@ -72,11 +73,6 @@ export default function MonetizationCheckerPage() {
           <section className="mt-10" aria-labelledby="owner-checks">
             <h2 id="owner-checks" className="text-2xl font-bold text-slate-950">Where a channel owner should verify</h2>
             <p className="mt-3 leading-7 text-slate-700">Open <a className="text-blue-800 underline" href="https://studio.youtube.com/">YouTube Studio</a> and use <strong>Earn</strong> to see eligibility and application status. Check the channel’s monetization modules and individual video settings for ad access. For the account’s reported revenue and agreement terms, review <strong>Analytics → Revenue</strong> and <strong>Settings → Agreements</strong>. YouTube’s <a className="text-blue-800 underline" href="https://support.google.com/youtube/answer/72902?hl=en">partner earnings guidance</a> explains revenue shares and AdSense for YouTube payments. This guide has no access to those private records.</p>
-          </section>
-
-          <section className="mt-10 rounded-2xl border border-blue-200 bg-blue-50 p-5 sm:p-6" aria-labelledby="one-tool-entry">
-            <h2 id="one-tool-entry" className="text-xl font-bold text-slate-950">Need one public channel check?</h2>
-            <p className="mt-2 leading-7 text-slate-700">The <Link className="font-semibold text-blue-800 underline" href="/tools/youtube-monetization-checker/">YouTube Monetization Checker</Link> reads the public subscriber count against its threshold. It cannot determine ad revenue, private watch time, or approval.</p>
           </section>
 
           <section className="mt-12" aria-labelledby="public-signal-faq">
