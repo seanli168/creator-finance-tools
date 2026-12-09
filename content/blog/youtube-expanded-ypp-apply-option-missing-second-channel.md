@@ -29,7 +29,9 @@ Then identify which monetization path you mean. The Expanded YouTube Partner Pro
 | Expanded YPP | 500 subscribers, 3 valid public uploads in the last 90 days, and either 3,000 qualified watch hours in the last 12 months or 3 million qualified Shorts views in the last 90 days | Earlier access to eligible fan-funding and Shopping features |
 | Full ad and Premium revenue eligibility | 1,000 subscribers and either 4,000 qualified watch hours in the last 12 months or 10 million qualified public Shorts views in the last 90 days | Additional ad and YouTube Premium revenue-sharing features for YPP creators |
 
-The table summarizes the published routes; it does not establish that a particular channel qualifies. Check the current requirements and displayed Earn progress for the selected channel. ([Expanded YPP thresholds](https://support.google.com/youtube/answer/13429240) · [full YPP thresholds](https://support.google.com/youtube/answer/72851))
+The table summarizes the published routes; it does not establish that a particular channel qualifies.
+
+<img src="/images/youtube-expanded-ypp-channel-matrix.svg" alt="Compare each YouTube channel separately by selecting it in Studio and recording its own Earn counters and status" width="1200" height="490" loading="lazy" /> Check the current requirements and displayed Earn progress for the selected channel. ([Expanded YPP thresholds](https://support.google.com/youtube/answer/13429240) · [full YPP thresholds](https://support.google.com/youtube/answer/72851))
 
 ## Follow this channel-by-channel check
 
@@ -59,6 +61,8 @@ YouTube says eligible creators can select **Get notified** in Earn and will rece
 | **Apply Now** | The page offers the application step for that channel and path. | Follow the on-screen steps. The Expanded YPP instructions say to accept the base terms and set up or link an active AdSense for YouTube account. |
 | A counter below a stated threshold | That displayed metric has not reached that route’s published number yet. | Check the right route, format, and date window on this channel. Do not replace the Earn figure with another channel’s value. |
 | No Expanded YPP card or no Apply Now wording | The absence alone does not reveal a specific cause. | Recheck channel selection and current region/eligibility information; follow the status text shown in Earn or YouTube’s official help flow. |
+
+<img src="/images/youtube-expanded-ypp-status-map.svg" alt="Meaning of Get notified, Apply Now, In Progress, and a missing Expanded YPP card, with the next check for each status" width="1200" height="650" loading="lazy" />
 
 When an eligible application is submitted and the signup steps are complete, YouTube says the Get Reviewed step can show **In Progress**. That wording indicates the application was received; it is different from an eligibility counter or a monetization-feature status. ([Expanded YPP application steps](https://support.google.com/youtube/answer/13429240))
 
