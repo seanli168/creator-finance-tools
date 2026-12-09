@@ -28,6 +28,8 @@ Use this three-layer map before changing settings:
 | Video or feature switch | Studio → Content for video ads; the feature controls for memberships, Supers, or other Commerce features | Whether that specific upload or earning feature is turned on |
 | Video status | The Monetization column and its status details | Whether the video is checking, On, Limited, Off, or ineligible, and what to investigate next |
 
+<img src="/images/youtube-approved-earn-layers.svg" alt="Trace a YouTube monetization issue through channel status, revenue module terms, the video or feature switch, and the displayed status" width="1200" height="650" loading="lazy" />
+
 This separates a channel-wide setup issue from a setting on one upload. It also prevents a misleading test: seeing an ad on a video does not by itself show that your channel receives a revenue share. YouTube says it may serve ads on content outside the higher YPP criteria without sharing that revenue with the uploader. Check the channel's Earn status and your own Studio details. ([YPP overview](https://support.google.com/youtube/answer/72851))
 
 ## Step 1: Match the module to the revenue stream
@@ -56,6 +58,8 @@ Treat Shorts separately. The official icon guide says **Off** beside a Watch Pag
 | **Off** | For Watch Page videos, monetization was left off. For Shorts, the Shorts Monetization Module has not been accepted. | Check the format first, then the matching control from Steps 1 and 2. |
 | **Ineligible** | YouTube says this most often appears when a video has a copyright claim. | Open the status details and check the claim or other reason shown there. |
 
+<img src="/images/youtube-monetization-off-by-format.svg" alt="A Watch Page video's Off status refers to its video setting, while a Short's Off status means the Shorts Monetization Module has not been accepted" width="1200" height="490" loading="lazy" />
+
 YouTube's icon meanings and review caveats are documented in its [Studio monetization icon guide](https://support.google.com/youtube/answer/9208564). When an ad-suitability check is active, ads are not shown on that video until the check is complete. Turning monetization on also confirms that you have the necessary rights to the video's visual and audio elements. ([Ad settings and rights](https://support.google.com/youtube/answer/94522))
 
 ## Keep a one-video activation trace
@@ -69,6 +73,8 @@ Choose one representative upload in the format that is not earning and write dow
 5. **Status detail:** the exact Monetization status and any reason shown in Studio.
 
 Then change only the control that matches the evidence. For example, a long-form upload marked Off points first to its video switch; a Short marked Off points first to the Shorts module. If both the relevant module and video setting are active but the video says Checking or Limited, investigate that status rather than repeatedly toggling monetization. This small trace is an original troubleshooting aid, not a substitute for Studio's own eligibility or revenue records.
+
+<img src="/images/youtube-one-video-activation-trace.svg" alt="A one-video checklist to record its format and visibility, match the revenue module, inspect the video control, and save the status and date" width="1200" height="650" loading="lazy" />
 
 ## Check the 2027 terms date
 
