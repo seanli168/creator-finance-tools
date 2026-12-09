@@ -25,6 +25,8 @@ The February 2027 announcement contains separate requirements for different purp
 | Shorts Creator Pool earnings | Creators earning from the Shorts pool in a given month | From February 1, 2027, maintain 10 million qualified Shorts views over the last 90 days to earn from the pool that month | Missing this target does not remove a creator from YPP or change other YPP earnings |
 | YPP activity | Existing YPP channels under the new activity rules | YouTube lists alternative activity signals: 1,000 qualified watch hours in the past 365 days, 1 million qualified Shorts views in the last 90 days, or 2 long-form uploads or 5 Shorts in 90 days | This is a separate activity test, not the entry threshold for ads and Premium |
 
+<img src="/images/youtube-2027-ypp-rule-map.svg" alt="Four separate YouTube monetization checks for 2027: new ads and Premium entry, updated module terms, monthly Shorts Pool earnings, and channel activity" width="1200" height="650" loading="lazy" />
+
 These are YouTube’s stated categories as checked on December 9, 2026. Its announcement says the higher ads and Premium entry thresholds apply to new creators and that a channel already in YPP is not impacted by that threshold change. The page does not give a separate example for someone who has earlier-access features but has not activated ads or Premium sharing. If that describes your channel, read the exact path and status shown in your own Studio → Earn page instead of assuming which cohort applies. ([YouTube’s YPP changes](https://support.google.com/youtube/answer/12843009) · [YPP overview and eligibility](https://support.google.com/youtube/answer/72851))
 
 ## What current partners should do before January 31
@@ -39,6 +41,8 @@ Use this module-by-module checklist:
 4. Open **Review** for the module that has a notice, read its updated terms, then complete the displayed acceptance flow.
 5. Return to the module list and record the resulting status and date. Do not infer that accepting one module accepted every other module.
 
+<img src="/images/youtube-2027-module-deadline.svg" alt="Four steps for checking YouTube module terms: open Earn, review each module, accept the terms, and record the resulting status" width="1200" height="480" loading="lazy" />
+
 This makes the deadline actionable without treating “YPP member” as a single switch. A channel may have one revenue path active and another module still awaiting action. The authoritative evidence is the module’s own Studio status.
 
 ## Keep the Shorts thresholds separate
@@ -51,6 +55,8 @@ A reproducible monthly check is:
 2. Write down that row’s exact rolling window and the date you checked it.
 3. Compare only the matching Earn measure with that rule. Do not substitute total Shorts views from Analytics or combine long-form hours with Shorts views.
 4. Record whether the rule affects applying, one month of Shorts pool earnings, or activity status. Those outcomes are not interchangeable.
+
+<img src="/images/youtube-2027-shorts-rule-lanes.svg" alt="Three YouTube Shorts thresholds separated by purpose: 20 million for new ad and Premium entry, 10 million for monthly pool earnings, and 1 million as an activity alternative" width="1200" height="500" loading="lazy" />
 
 YouTube says falling below the 10-million monthly Shorts pool target does not remove a creator from YPP or affect other YPP earnings. That qualification matters: the monthly pool threshold should not be presented as a program-wide removal rule. ([YouTube’s YPP changes](https://support.google.com/youtube/answer/12843009))
 
