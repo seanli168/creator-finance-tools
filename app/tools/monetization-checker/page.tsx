@@ -1,13 +1,12 @@
 import Link from '@/components/CanonicalLink';
-import ChannelChecker from '@/components/youtube-checker/ChannelChecker';
 
 export const metadata = {
   alternates: { canonical: '/tools/monetization-checker/' },
-  title: 'Monetization Checker: Public YouTube Signals | Creator Finance Tools',
-  description: 'See what public YouTube channel signals can show and why they cannot prove that a creator receives revenue.',
+  title: 'YouTube Monetization: Does a Visible Ad Mean the Creator Earns? | Creator Finance Tools',
+  description: 'A guide to the YouTube ad, rights, YPP, and revenue mechanisms that public viewing cannot reveal.',
   openGraph: {
-    title: 'Monetization Checker: Public YouTube Signals | Creator Finance Tools',
-    description: 'Interpret public YouTube counts without treating them as proof of YPP approval or creator earnings.',
+    title: 'YouTube Monetization: Does a Visible Ad Mean the Creator Earns? | Creator Finance Tools',
+    description: 'Understand why an ad in a public playback is not evidence of a creator’s YPP status or revenue.',
     url: 'https://creatorfinancehub.com/tools/monetization-checker/',
     siteName: 'Creator Finance Tools',
     type: 'website',
@@ -17,15 +16,15 @@ export const metadata = {
 const faq = [
   {
     question: 'Does an ad on a video prove the creator receives a share?',
-    answer: 'No. YouTube can serve ads on content without establishing that the channel owner receives an ad-revenue share. An ad is not proof of the creator’s payment status.',
+    answer: 'No. YouTube says it may serve ads on content across the platform, including videos from channels outside YPP. A rights holder may also choose to place ads when the uploader does not own all necessary rights. The viewing itself does not identify who receives any revenue.',
   },
   {
     question: 'How can I check monetization status on my own channel?',
-    answer: 'Open YouTube Studio and select Earn. That private account area shows your eligibility and application-review status. This public checker cannot access it.',
+    answer: 'Sign in to YouTube Studio and open Earn for eligibility and application status. Review the channel’s accepted monetization modules and video-level settings there as well. For revenue details, use the account’s Analytics Revenue and review the relevant agreement; this guide cannot access private account data.',
   },
   {
-    question: 'Can this checker review channels on other platforms?',
-    answer: 'No. The input and public fields come from YouTube Data API. This page checks YouTube channel signals only; it does not query other social platforms.',
+    question: 'Can this guide check monetization on other platforms?',
+    answer: 'No. The mechanisms described here are specific to YouTube. This page does not inspect other platforms or private creator accounts.',
   },
 ];
 
@@ -43,91 +42,50 @@ export default function MonetizationCheckerPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <main className="mx-auto w-full max-w-6xl px-4 py-8 sm:px-6 sm:py-12">
-        <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_18rem] lg:items-start">
-          <div className="min-w-0">
-            <p className="text-sm font-semibold uppercase tracking-wide text-blue-800">Public YouTube signal guide</p>
-            <h1 className="mt-2 text-3xl font-bold tracking-tight text-slate-950 sm:text-4xl">Monetization Checker: Are Public YouTube Signals Proof?</h1>
-            <p className="mt-3 max-w-3xl text-base leading-7 text-slate-700">This page interprets public YouTube channel signals and answers whether they prove that a creator earns: they do not. The checker reads public YouTube fields only; it does not query other platforms, YouTube Studio, or private revenue records.</p>
-            <div className="mt-6"><ChannelChecker description="Review the public subscriber total, public video total, and date of the latest public upload returned for a YouTube channel." limitNote="These fields describe public channel information. None is a watch-time total, an approval notice, or a creator payment record." /></div>
+      <main className="mx-auto w-full max-w-4xl px-4 py-8 sm:px-6 sm:py-12">
+        <article className="min-w-0">
+          <p className="text-sm font-semibold uppercase tracking-wide text-blue-800">YouTube monetization guide</p>
+          <h1 className="mt-2 text-3xl font-bold tracking-tight text-slate-950 sm:text-4xl">YouTube Monetization: Does a Visible Ad Mean the Creator Earns?</h1>
+          <p className="mt-4 max-w-3xl text-lg leading-8 text-slate-700">An ad in a public video proves only that an ad appeared in that playback. It does not show whether the channel is in the YouTube Partner Program, who controls the ad placement, or whether the creator received revenue. Those are separate events governed by account settings, rights, eligibility, and YouTube’s revenue-sharing terms.</p>
 
-            <section className="mt-12" aria-labelledby="signal-steps">
-              <h2 id="signal-steps" className="text-2xl font-bold text-slate-950">Read the public signals in three steps</h2>
-              <ol className="mt-4 list-decimal space-y-3 pl-6 leading-7 text-slate-700">
-                <li>Paste a YouTube channel URL, @handle, or channel ID. This checker accepts these YouTube inputs only.</li>
-                <li>Review the public channel fields and upload date listed below. The lookup does not use private analytics or payment records.</li>
-                <li>Use the result only as a public subscriber-threshold classification. The fields can describe channel size and recent public uploads; they cannot establish watch-hour eligibility, a passed review, or creator earnings.</li>
-              </ol>
-              <div className="mt-5 overflow-x-auto rounded-2xl border border-slate-200">
-                <table className="w-full min-w-[34rem] border-collapse text-left text-sm">
-                  <thead className="bg-slate-50 text-slate-900"><tr><th className="p-4 font-semibold">Displayed result</th><th className="p-4 font-semibold">Public data source</th></tr></thead>
-                  <tbody className="divide-y divide-slate-200 text-slate-700">
-                    <tr><th scope="row" className="p-4 font-semibold text-slate-900">Channel name</th><td className="p-4"><code>channels.list</code> → <code>snippet.title</code></td></tr>
-                    <tr><th scope="row" className="p-4 font-semibold text-slate-900">Channel ID and link</th><td className="p-4"><code>channels.list</code> → <code>id</code>; the link is formed from that ID</td></tr>
-                    <tr><th scope="row" className="p-4 font-semibold text-slate-900">Subscriber and public video counts</th><td className="p-4"><code>channels.list</code> → <code>statistics.subscriberCount</code> and <code>statistics.videoCount</code></td></tr>
-                    <tr><th scope="row" className="p-4 font-semibold text-slate-900">Latest public upload date</th><td className="p-4"><code>contentDetails.relatedPlaylists.uploads</code>, then <code>playlistItems</code> and <code>videos.list</code> → <code>snippet.publishedAt</code></td></tr>
-                    <tr><th scope="row" className="p-4 font-semibold text-slate-900">Tier and basis</th><td className="p-4">Derived from the returned <code>subscriberCount</code> compared with 1,000</td></tr>
-                  </tbody>
-                </table>
-              </div>
-            </section>
+          <section className="mt-10" aria-labelledby="ad-is-not-payment">
+            <h2 id="ad-is-not-payment" className="text-2xl font-bold text-slate-950">An ad is a playback event, not a payment receipt</h2>
+            <p className="mt-3 leading-7 text-slate-700">YouTube’s help guidance gives two reasons an ad can appear without proving that the uploader earns from it: YouTube may place ads on videos from channels that are not in YPP, and a rights holder may choose to run ads when the uploader does not own all necessary rights. The player does not label which arrangement applies or identify the recipient of any revenue.</p>
+            <p className="mt-3 leading-7 text-slate-700">That makes an ad a weak public clue. It records what one viewer saw at one moment; it does not expose the channel’s private program status, its rights arrangements, or an account’s revenue ledger.</p>
+            <p className="mt-3 text-sm leading-6 text-slate-600">Official explanation: <a className="text-blue-800 underline" href="https://support.google.com/youtube/answer/2475463?hl=en">Why ads can appear when you are not a YouTube partner</a>.</p>
+          </section>
 
-            <section className="mt-12" aria-labelledby="signal-limits">
-              <h2 id="signal-limits" className="text-2xl font-bold text-slate-950">What public signals can and cannot prove</h2>
-              <div className="mt-5 overflow-x-auto rounded-2xl border border-slate-200">
-                <table className="w-full min-w-[38rem] border-collapse text-left text-sm">
-                  <thead className="bg-slate-50 text-slate-900"><tr><th className="p-4 font-semibold">Observed item</th><th className="p-4 font-semibold">Reasonable reading</th><th className="p-4 font-semibold">Not proven by this item</th></tr></thead>
-                  <tbody className="divide-y divide-slate-200 text-slate-700">
-                    <tr><th scope="row" className="p-4 font-semibold text-slate-900">Subscriber count at or above 1,000</th><td className="p-4">The channel crossed one public subscriber threshold.</td><td className="p-4">It does not equal complete eligibility or a successful YPP review.</td></tr>
-                    <tr><th scope="row" className="p-4 font-semibold text-slate-900">Public video count</th><td className="p-4">The API returned this number of public videos.</td><td className="p-4">It does not equal qualified public watch hours.</td></tr>
-                    <tr><th scope="row" className="p-4 font-semibold text-slate-900">Ads visible on a video</th><td className="p-4">An ad was shown in that viewing context.</td><td className="p-4">It does not prove the creator receives a revenue share.</td></tr>
-                    <tr><th scope="row" className="p-4 font-semibold text-slate-900">Any public API fields</th><td className="p-4">A limited snapshot of public channel information.</td><td className="p-4">It is not private eligibility, approval, watch-time, or revenue data.</td></tr>
-                  </tbody>
-                </table>
-              </div>
-            </section>
+          <section className="mt-10" aria-labelledby="revenue-mechanism">
+            <h2 id="revenue-mechanism" className="text-2xl font-bold text-slate-950">The creator’s revenue path has several private checkpoints</h2>
+            <p className="mt-3 leading-7 text-slate-700">A creator’s share starts with program eligibility and YouTube’s channel review. The owner then completes the applicable signup terms and accepts the monetization module for the format, such as Watch Page or Shorts Feed ads. YouTube’s own guidance also separates channel-level access from video-level settings and advertiser-suitability review. A public viewer cannot see those account decisions from the playback screen.</p>
+            <p className="mt-3 leading-7 text-slate-700">Even after monetization is enabled, an ad is not guaranteed on every view: YouTube says an ad may not be available for a particular viewing. So neither direction works as a reliable test: seeing an ad does not prove a creator share, and not seeing one does not prove that a channel is unmonetized.</p>
+            <p className="mt-3 text-sm leading-6 text-slate-600">Official details: <a className="text-blue-800 underline" href="https://support.google.com/youtube/answer/72851?hl=en">YPP eligibility, review, and revenue sharing</a> and <a className="text-blue-800 underline" href="https://support.google.com/youtube/answer/94522?hl=en">monetization modules and video ad settings</a>.</p>
+          </section>
 
-            <section className="mt-12" aria-labelledby="qualification-levels">
-              <h2 id="qualification-levels" className="text-2xl font-bold text-slate-950">Two different YouTube eligibility levels</h2>
-              <p className="mt-3 leading-7 text-slate-700">A subscriber count is only one part of either level. YouTube also applies location, account, policy, feature, and review requirements.</p>
-              <div className="mt-5 grid gap-4 md:grid-cols-2">
-                <article className="rounded-2xl border border-slate-200 bg-white p-5">
-                  <h3 className="text-lg font-bold text-slate-950">Expanded YPP: earlier access</h3>
-                  <p className="mt-3 leading-7 text-slate-700">For eligible countries or regions: 500 subscribers, 3 valid public uploads in the last 90 days, and either 3,000 qualified watch hours in the last 12 months or 3 million qualified Shorts views in the last 90 days. This level can unlock eligible fan-funding and Shopping features; it is not the ad-revenue-sharing threshold.</p>
-                </article>
-                <article className="rounded-2xl border border-slate-200 bg-white p-5">
-                  <h3 className="text-lg font-bold text-slate-950">YPP ad-revenue sharing</h3>
-                  <p className="mt-3 leading-7 text-slate-700">The published threshold is 1,000 subscribers and either 4,000 qualified watch hours in the last 12 months or 10 million qualified public Shorts views in the last 90 days. YouTube still reviews the channel; meeting the numbers alone does not guarantee acceptance.</p>
-                </article>
-              </div>
-              <p className="mt-4 text-sm leading-6 text-slate-600">The public fields returned here do not include qualified watch hours, qualified Shorts views, or private review status. Compare the two levels in <a className="text-blue-800 underline" href="https://support.google.com/youtube/answer/13429240?hl=en">YouTube’s expanded YPP guidance</a> and its <a className="text-blue-800 underline" href="https://support.google.com/youtube/answer/72851?hl=en">YPP eligibility guidance</a>.</p>
-            </section>
+          <section className="mt-10 rounded-2xl border border-slate-200 bg-slate-50 p-5 sm:p-6" aria-labelledby="evidence-limits">
+            <h2 id="evidence-limits" className="text-2xl font-bold text-slate-950">What a public viewer can conclude</h2>
+            <p className="mt-3 leading-7 text-slate-700"><strong className="text-slate-950">Observed:</strong> an ad was served during the playback you saw.</p>
+            <p className="mt-2 leading-7 text-slate-700"><strong className="text-slate-950">Not observable from that event:</strong> whether the creator is approved for YPP, accepted the relevant module, enabled monetization on that video, owns all of its rights, or received a share.</p>
+            <p className="mt-2 leading-7 text-slate-700"><strong className="text-slate-950">Evidence that can answer the owner’s question:</strong> the signed-in channel’s YouTube Studio status and revenue reports. These are private account records, so a public checker cannot retrieve them.</p>
+          </section>
 
-            <section className="mt-12 rounded-2xl border border-blue-200 bg-blue-50 p-5" aria-labelledby="signal-field-example">
-              <h2 id="signal-field-example" className="text-xl font-bold text-slate-950">Example of a real public field</h2>
-              <p className="mt-3 leading-7 text-slate-700"><code>statistics.videoCount</code> is the public video-total field returned by YouTube Data API for a channel. It counts videos, not their viewing duration, qualified watch hours, ad eligibility, or revenue. No sample channel or invented count is used.</p>
-            </section>
+          <section className="mt-10" aria-labelledby="owner-checks">
+            <h2 id="owner-checks" className="text-2xl font-bold text-slate-950">Where a channel owner should verify</h2>
+            <p className="mt-3 leading-7 text-slate-700">Open <a className="text-blue-800 underline" href="https://studio.youtube.com/">YouTube Studio</a> and use <strong>Earn</strong> to see eligibility and application status. Check the channel’s monetization modules and individual video settings for ad access. For the account’s reported revenue and agreement terms, review <strong>Analytics → Revenue</strong> and <strong>Settings → Agreements</strong>. YouTube’s <a className="text-blue-800 underline" href="https://support.google.com/youtube/answer/72902?hl=en">partner earnings guidance</a> explains revenue shares and AdSense for YouTube payments. This guide has no access to those private records.</p>
+          </section>
 
-            <section className="mt-12" aria-labelledby="verify-earn">
-              <h2 id="verify-earn" className="text-2xl font-bold text-slate-950">Where to verify your own status</h2>
-              <p className="mt-3 leading-7 text-slate-700">For your own channel, open <a className="text-blue-800 underline" href="https://studio.youtube.com/">YouTube Studio</a> and select <strong>Earn</strong>. That private page is where YouTube shows eligibility and application-review status; this public checker cannot read it.</p>
-            </section>
+          <section className="mt-10 rounded-2xl border border-blue-200 bg-blue-50 p-5 sm:p-6" aria-labelledby="one-tool-entry">
+            <h2 id="one-tool-entry" className="text-xl font-bold text-slate-950">Need one public channel check?</h2>
+            <p className="mt-2 leading-7 text-slate-700">The <Link className="font-semibold text-blue-800 underline" href="/tools/youtube-monetization-checker/">YouTube Monetization Checker</Link> reads the public subscriber count against its threshold. It cannot determine ad revenue, private watch time, or approval.</p>
+          </section>
 
-            <section className="mt-12" aria-labelledby="public-signal-faq">
-              <h2 id="public-signal-faq" className="text-2xl font-bold text-slate-950">Public monetization signals FAQ</h2>
-              <div className="mt-5 divide-y divide-slate-200 rounded-2xl border border-slate-200 bg-white px-5">
-                {faq.map(({ question, answer }) => <details className="py-4" key={question}><summary className="min-h-11 cursor-pointer py-2 font-semibold text-slate-900">{question}</summary><p className="pb-2 leading-7 text-slate-700">{answer}</p></details>)}
-              </div>
-            </section>
-          </div>
-          <aside className="rounded-2xl border border-slate-200 bg-slate-50 p-5 lg:sticky lg:top-6" aria-labelledby="related-sidebar-title">
-            <h2 id="related-sidebar-title" className="text-lg font-bold text-slate-950">Related channel checks</h2>
-            <ul className="mt-3 space-y-2">
-              <li><Link className="inline-flex min-h-11 items-center rounded-md text-sm leading-5 text-blue-800 underline underline-offset-4" href="/tools/youtube-monetization-checker/">Check a channel’s public subscriber threshold</Link></li>
-              <li><Link className="inline-flex min-h-11 items-center rounded-md text-sm leading-5 text-blue-800 underline underline-offset-4" href="/tools/is-this-channel-monetized/">Follow the new-channel walkthrough</Link></li>
-            </ul>
-          </aside>
-        </div>
+          <section className="mt-12" aria-labelledby="public-signal-faq">
+            <h2 id="public-signal-faq" className="text-2xl font-bold text-slate-950">YouTube ad and revenue FAQ</h2>
+            <div className="mt-5 divide-y divide-slate-200 rounded-2xl border border-slate-200 bg-white px-5">
+              {faq.map(({ question, answer }) => <details className="py-4" key={question}><summary className="min-h-11 cursor-pointer py-2 font-semibold text-slate-900">{question}</summary><p className="pb-2 leading-7 text-slate-700">{answer}</p></details>)}
+            </div>
+          </section>
+        </article>
       </main>
     </>
   );
