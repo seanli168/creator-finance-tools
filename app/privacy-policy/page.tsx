@@ -39,6 +39,21 @@ export default function PrivacyPolicyPage() {
           their own privacy policies.
         </p>
 
+        <h2>YouTube Upload Authorization</h2>
+        <p>
+          The Creator Finance Tools YouTube uploader is an owner-operated utility used to upload videos to the
+          Creator Finance Tools YouTube channel. If the channel owner authorizes Google OAuth, the uploader receives
+          permission to upload videos to that channel. It does not request permission to read channel analytics,
+          earnings, or private account data.
+        </p>
+        <p>
+          The OAuth refresh token is stored in a local configuration file on the owner&apos;s computer and is not sent
+          to or stored on the Creator Finance Tools website. Video files and the titles, descriptions, and visibility
+          settings selected for an upload are sent to YouTube through the YouTube Data API. Uploaded videos may be
+          visible to the public when set to public. Google handles this data under its own privacy policy. The owner
+          can revoke the uploader&apos;s access from their Google Account security settings.
+        </p>
+
         <h2>Advertising</h2>
 
         <p>

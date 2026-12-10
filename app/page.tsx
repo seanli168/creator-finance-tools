@@ -170,6 +170,18 @@ export default function HomePage() {
           </div>
         </aside>
       </section>
+      <section className="mt-16 rounded-2xl border border-slate-200 bg-slate-50 p-6 sm:p-8" aria-labelledby="youtube-publishing-title">
+        <h2 id="youtube-publishing-title" className="text-2xl font-bold">YouTube publishing</h2>
+        <p className="mt-3 max-w-3xl leading-7 text-slate-700">
+          Creator Finance Tools also operates a private, owner-managed utility to upload its own videos to its YouTube channel.
+          It uses Google authorization only for video uploads; it does not read channel analytics or earnings data.
+        </p>
+        <p className="mt-3 text-sm text-slate-700">
+          <Link href="/privacy-policy/" className="underline">Privacy policy</Link>
+          {' · '}
+          <Link href="/terms-of-service/" className="underline">Terms of service</Link>
+        </p>
+      </section>
       {/* CORE TOOLS */}
       <section className="mt-20">
         <h2 className="text-3xl font-bold mb-8">
