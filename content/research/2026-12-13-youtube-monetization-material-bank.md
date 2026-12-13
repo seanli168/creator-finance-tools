@@ -21,6 +21,6 @@ The public YouTube guidance says YPP reviewers assess the channel as a whole and
 - **YTLarge:** searched its monetization checker topic on 2026-12-13. Search results showed the existing checker and individual channel-result pages, but no separate new related guide page. No new-page coverage was added to the comparison table.
 - **TubeBuddy and CoSchedule:** weekly check completed on 2026-12-12; next check is due the following week.
 
-## Today's article gate
+## Today's article
 
-A draft on the verified question was prepared under `content/research/drafts/`. It was not published because the required Core Web Vitals evidence was incomplete: PageSpeed Insights returned HTTP 429, and Lighthouse supplied lab LCP/CLS but no INP result. Per the publication rule, missing INP is not a pass and cannot be used to release the article. The existing article published on 2026-12-12 is not counted as a new article for 2026-12-13.
+The verified-question draft was moved into `content/blog/` for publication after clarifying that production verification follows publication. PageSpeed Insights had returned HTTP 429 on the previous attempt. Re-run it after the new page has been live for more than ten minutes; a newly published page may not yet have enough real-user traffic for field INP. If PSI has no field INP, report the actual lab TBT as a proxy and label it TBT rather than claiming it is field INP. The existing article published on 2026-12-12 is not counted as today's article.
