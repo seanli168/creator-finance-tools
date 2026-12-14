@@ -71,6 +71,7 @@ Last Updated: 2026-07-21
 * best-youtube-niches-for-high-rpm
 * faceless-youtube-channels-make-money
 * ai-youtube-channels-how-they-make-money
+* youtube-monetization-adsense-step-2-stuck
 
 ## TODO
 
