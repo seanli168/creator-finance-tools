@@ -12,6 +12,8 @@ tags:
 
 # How Much Does YouTube Pay For 1 Million Views In 2026?
 
+<img src="/images/youtube-million-views-revenue-framework.svg" alt="One million views does not set a fixed payout: estimate with period-matched RPM, then separate ad revenue from sponsors and affiliates" width="1200" height="480" loading="lazy" />
+
 One of the most common questions from new creators is:
 
 **How much money does YouTube pay for 1 million views?**
