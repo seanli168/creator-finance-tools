@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" role="img" aria-labelledby="title desc">
+  <title id="title">A framework for interpreting one million YouTube views</title>
+  <desc id="desc">One million views is not a fixed payout. Estimated ad revenue depends on RPM and view mix, while sponsorship and affiliate revenue are separate sources.</desc>
+  <rect width="1200" height="480" rx="28" fill="#f3f7fb"/>
+  <text x="60" y="72" fill="#12304a" font-family="Arial,sans-serif" font-size="32" font-weight="700">A view count is an input, not a payout promise</text>
+  <g font-family="Arial,sans-serif">
+    <rect x="70" y="140" width="300" height="220" rx="22" fill="#fff" stroke="#bfd2e2" stroke-width="2"/>
+    <text x="220" y="205" text-anchor="middle" fill="#176b87" font-size="34" font-weight="700">1,000,000</text>
+    <text x="220" y="250" text-anchor="middle" fill="#12304a" font-size="23" font-weight="700">total views</text>
+    <text x="220" y="300" text-anchor="middle" fill="#435b6c" font-size="18">Different formats and</text>
+    <text x="220" y="328" text-anchor="middle" fill="#435b6c" font-size="18">playback types can differ</text>
+    <path d="M390 250h75m-20-12 20 12-20 12" fill="none" stroke="#176b87" stroke-width="4"/>
+    <rect x="485" y="140" width="300" height="220" rx="22" fill="#fff" stroke="#bfd2e2" stroke-width="2"/>
+    <text x="635" y="205" text-anchor="middle" fill="#176b87" font-size="31" font-weight="700">RPM × views ÷ 1,000</text>
+    <text x="635" y="250" text-anchor="middle" fill="#12304a" font-size="23" font-weight="700">one estimate lens</text>
+    <text x="635" y="300" text-anchor="middle" fill="#435b6c" font-size="18">Use your own Analytics RPM</text>
+    <text x="635" y="328" text-anchor="middle" fill="#435b6c" font-size="18">for a period-matched estimate</text>
+    <path d="M805 250h75m-20-12 20 12-20 12" fill="none" stroke="#176b87" stroke-width="4"/>
+    <rect x="900" y="140" width="230" height="220" rx="22" fill="#e4f2f5" stroke="#7fb5c2" stroke-width="2"/>
+    <text x="1015" y="205" text-anchor="middle" fill="#12304a" font-size="24" font-weight="700">Then separate</text>
+    <text x="1015" y="255" text-anchor="middle" fill="#183347" font-size="19">Ads · sponsors</text>
+    <text x="1015" y="286" text-anchor="middle" fill="#183347" font-size="19">· affiliates</text>
+    <text x="1015" y="330" text-anchor="middle" fill="#435b6c" font-size="17">Not all revenue is RPM</text>
+  </g>
+</svg>

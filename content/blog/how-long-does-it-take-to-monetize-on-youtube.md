@@ -9,6 +9,8 @@ tags: ["youtube monetization", "youtube growth", "youtube partner program"]
 
 # How Long Does It Take To Monetize On YouTube?
 
+<img src="/images/youtube-monetization-timeline-checkpoints.svg" alt="Three monetization checkpoints: track eligible activity, check application steps in Studio Earn, then follow the private channel review status" width="1200" height="480" loading="lazy" />
+
 One of the biggest questions new creators ask is how long it takes to start earning money on YouTube.
 
 The answer varies a lot depending on niche, consistency, and content strategy.

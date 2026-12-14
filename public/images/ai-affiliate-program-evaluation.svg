@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" role="img" aria-labelledby="title desc">
+  <title id="title">A practical path for evaluating an AI affiliate program</title>
+  <desc id="desc">Check product fit, review commission and attribution terms, publish a useful comparison with disclosure, then track clicks and approved conversions.</desc>
+  <rect width="1200" height="480" rx="28" fill="#f3f7fb"/>
+  <text x="60" y="70" fill="#12304a" font-family="Arial,sans-serif" font-size="32" font-weight="700">Evaluate the program before you promote it</text>
+  <g font-family="Arial,sans-serif">
+    <rect x="60" y="130" width="245" height="230" rx="20" fill="#fff" stroke="#bfd2e2" stroke-width="2"/>
+    <circle cx="105" cy="180" r="24" fill="#176b87"/><text x="105" y="188" fill="#fff" font-size="24" font-weight="700" text-anchor="middle">1</text>
+    <text x="145" y="187" fill="#12304a" font-size="24" font-weight="700">Product fit</text>
+    <text x="85" y="245" fill="#183347" font-size="19"><tspan x="85">Does it solve a real</tspan><tspan x="85" dy="29">problem for your</tspan><tspan x="85" dy="29">audience?</tspan></text>
+    <path d="M315 245h35m-12-10 12 10-12 10" fill="none" stroke="#176b87" stroke-width="4"/>
+    <rect x="365" y="130" width="245" height="230" rx="20" fill="#fff" stroke="#bfd2e2" stroke-width="2"/>
+    <circle cx="410" cy="180" r="24" fill="#176b87"/><text x="410" y="188" fill="#fff" font-size="24" font-weight="700" text-anchor="middle">2</text>
+    <text x="450" y="187" fill="#12304a" font-size="24" font-weight="700">Terms</text>
+    <text x="390" y="245" fill="#183347" font-size="19"><tspan x="390">Read commission,</tspan><tspan x="390" dy="29">attribution window,</tspan><tspan x="390" dy="29">refund and payout rules.</tspan></text>
+    <path d="M620 245h35m-12-10 12 10-12 10" fill="none" stroke="#176b87" stroke-width="4"/>
+    <rect x="670" y="130" width="245" height="230" rx="20" fill="#fff" stroke="#bfd2e2" stroke-width="2"/>
+    <circle cx="715" cy="180" r="24" fill="#176b87"/><text x="715" y="188" fill="#fff" font-size="24" font-weight="700" text-anchor="middle">3</text>
+    <text x="755" y="187" fill="#12304a" font-size="24" font-weight="700">Explain</text>
+    <text x="695" y="245" fill="#183347" font-size="19"><tspan x="695">Show who it suits,</tspan><tspan x="695" dy="29">what it costs and</tspan><tspan x="695" dy="29">disclose the link.</tspan></text>
+    <path d="M925 245h35m-12-10 12 10-12 10" fill="none" stroke="#176b87" stroke-width="4"/>
+    <rect x="975" y="130" width="165" height="230" rx="20" fill="#e4f2f5" stroke="#7fb5c2" stroke-width="2"/>
+    <text x="1000" y="187" fill="#12304a" font-size="22" font-weight="700">Measure</text>
+    <text x="995" y="245" fill="#183347" font-size="18"><tspan x="995">Clicks and</tspan><tspan x="995" dy="28">approved sales,</tspan><tspan x="995" dy="28">not commission</tspan><tspan x="995" dy="28">claims alone.</tspan></text>
+  </g>
+</svg>

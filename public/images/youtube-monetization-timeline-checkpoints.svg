@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" role="img" aria-labelledby="title desc">
+  <title id="title">Three checkpoints on the path to YouTube monetization</title>
+  <desc id="desc">Track qualifying audience activity, check application availability and eligibility in Studio Earn, then follow the channel review. Timing varies and public signals cannot reveal private application status.</desc>
+  <rect width="1200" height="480" rx="28" fill="#f3f7fb"/>
+  <text x="60" y="72" fill="#12304a" font-family="Arial,sans-serif" font-size="32" font-weight="700">Track checkpoints, not a promised number of days</text>
+  <g font-family="Arial,sans-serif">
+    <rect x="70" y="135" width="310" height="245" rx="22" fill="#fff" stroke="#bfd2e2" stroke-width="2"/>
+    <circle cx="120" cy="190" r="27" fill="#176b87"/><text x="120" y="199" text-anchor="middle" fill="#fff" font-size="26" font-weight="700">1</text>
+    <text x="165" y="198" fill="#12304a" font-size="25" font-weight="700">Build eligible activity</text>
+    <text x="100" y="260" fill="#183347" font-size="19"><tspan x="100">Watch the Earn page for the</tspan><tspan x="100" dy="30">counts and time windows that</tspan><tspan x="100" dy="30">apply to your channel.</tspan></text>
+    <path d="M397 255h50m-16-12 16 12-16 12" fill="none" stroke="#176b87" stroke-width="4"/>
+    <rect x="460" y="135" width="310" height="245" rx="22" fill="#fff" stroke="#bfd2e2" stroke-width="2"/>
+    <circle cx="510" cy="190" r="27" fill="#176b87"/><text x="510" y="199" text-anchor="middle" fill="#fff" font-size="26" font-weight="700">2</text>
+    <text x="555" y="198" fill="#12304a" font-size="25" font-weight="700">Check application</text>
+    <text x="490" y="260" fill="#183347" font-size="19"><tspan x="490">Studio Earn shows whether</tspan><tspan x="490" dy="30">your channel can apply and</tspan><tspan x="490" dy="30">what steps remain.</tspan></text>
+    <path d="M777 255h50m-16-12 16 12-16 12" fill="none" stroke="#176b87" stroke-width="4"/>
+    <rect x="840" y="135" width="290" height="245" rx="22" fill="#e4f2f5" stroke="#7fb5c2" stroke-width="2"/>
+    <circle cx="890" cy="190" r="27" fill="#176b87"/><text x="890" y="199" text-anchor="middle" fill="#fff" font-size="26" font-weight="700">3</text>
+    <text x="935" y="198" fill="#12304a" font-size="25" font-weight="700">Follow review</text>
+    <text x="870" y="260" fill="#183347" font-size="19"><tspan x="870">Use Studio for the private</tspan><tspan x="870" dy="30">review status. Public pages</tspan><tspan x="870" dy="30">cannot show the decision.</tspan></text>
+  </g>
+</svg>
