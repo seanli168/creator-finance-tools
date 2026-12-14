@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+  <title id="title">Three separate YouTube monetization questions about private videos</title>
+  <desc id="desc">Separate channel-level YPP review, public watch-hour eligibility, and video-level ad-suitability checks; public guidance does not say whether every private video is inspected in YPP review.</desc>
+  <rect width="1200" height="560" rx="28" fill="#f3f7fb"/>
+  <text x="60" y="72" fill="#12304a" font-family="Arial,sans-serif" font-size="32" font-weight="700">Three processes. Three different answers.</text>
+  <g font-family="Arial,sans-serif">
+    <rect x="60" y="120" width="330" height="310" rx="20" fill="#fff" stroke="#bfd2e2" stroke-width="2"/>
+    <rect x="60" y="120" width="330" height="72" rx="20" fill="#176b87"/>
+    <text x="88" y="165" fill="#fff" font-size="24" font-weight="700">1 · YPP channel review</text>
+    <text x="88" y="235" fill="#183347" font-size="20"><tspan x="88">YouTube says reviewers assess</tspan><tspan x="88" dy="30">the channel as a whole.</tspan></text>
+    <rect x="88" y="320" width="275" height="74" rx="14" fill="#fff0dc"/>
+    <text x="106" y="350" fill="#74440d" font-size="17" font-weight="700"><tspan x="106">Every private video?</tspan><tspan x="106" dy="24">Public help doesn't specify.</tspan></text>
+    <rect x="435" y="120" width="330" height="310" rx="20" fill="#fff" stroke="#bfd2e2" stroke-width="2"/>
+    <rect x="435" y="120" width="330" height="72" rx="20" fill="#176b87"/>
+    <text x="463" y="165" fill="#fff" font-size="24" font-weight="700">2 · Watch-hour eligibility</text>
+    <text x="463" y="235" fill="#183347" font-size="20"><tspan x="463">The public-hours path counts</tspan><tspan x="463" dy="30">qualifying public long-form activity.</tspan></text>
+    <rect x="463" y="320" width="275" height="74" rx="14" fill="#e1f3ee"/>
+    <text x="481" y="350" fill="#125343" font-size="17" font-weight="700"><tspan x="481">Private / unlisted hours</tspan><tspan x="481" dy="24">don't count toward that total.</tspan></text>
+    <rect x="810" y="120" width="330" height="310" rx="20" fill="#fff" stroke="#bfd2e2" stroke-width="2"/>
+    <rect x="810" y="120" width="330" height="72" rx="20" fill="#176b87"/>
+    <text x="838" y="165" fill="#fff" font-size="24" font-weight="700">3 · Video ad suitability</text>
+    <text x="838" y="235" fill="#183347" font-size="20"><tspan x="838">Private videos may receive</tspan><tspan x="838" dy="30">an ad-suitability review.</tspan></text>
+    <rect x="838" y="320" width="275" height="74" rx="14" fill="#e1f3ee"/>
+    <text x="856" y="350" fill="#125343" font-size="17" font-weight="700"><tspan x="856">This is video-level</tspan><tspan x="856" dy="24">and isn't a YPP decision.</tspan></text>
+  </g>
+  <text x="60" y="495" fill="#536a7c" font-family="Arial,sans-serif" font-size="18">Check channel application status in Studio → Earn. Keep eligibility counts and video notices separate.</text>
+</svg>

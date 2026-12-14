@@ -27,6 +27,8 @@ YouTube's application has setup steps before a channel enters review. Its public
 
 The table maps displayed states to the next check; it does not diagnose a particular account. Use the wording and controls currently shown in your own Studio.
 
+<img src="/images/youtube-adsense-step2-route.svg" alt="Four checks for AdSense setup in YPP Step 2, followed by separate paths for an applicant and a channel already approved for YPP" width="1200" height="570" loading="lazy" />
+
 ## A safe four-step check for a wrong or missing account
 
 ### 1. Confirm the channel before changing accounts

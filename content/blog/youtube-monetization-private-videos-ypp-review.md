@@ -22,6 +22,8 @@ The original creator question is simple: [“Do they review privated videos? Or 
 
 Sources: [YPP eligibility and application review](https://support.google.com/youtube/answer/72851?hl=en) and [YouTube channel monetization policies](https://support.google.com/youtube/answer/1311392?hl=en), checked December 13, 2026.
 
+<img src="/images/youtube-private-video-review-lanes.svg" alt="Separate YouTube channel-level YPP review, public watch-hour eligibility, and video-level ad-suitability review; official guidance leaves one private-video inspection question unresolved" width="1200" height="560" loading="lazy" />
+
 ## Use this evidence check without guessing
 
 1. **Read the channel-level status.** In the correct channel’s YouTube Studio, open **Earn** and copy the exact application step shown. YouTube says **In Progress** under **Get Reviewed** means it has received the application. A video’s ad status is not a substitute for this message.
