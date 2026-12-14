@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 570" role="img" aria-labelledby="title desc">
+  <title id="title">A safe check for AdSense for YouTube application Step 2</title>
+  <desc id="desc">Verify the selected channel, sign in to the existing AdSense owner's Google account, confirm the email and channel before accepting, then read the AdSense step and YPP review as separate statuses.</desc>
+  <rect width="1200" height="570" rx="28" fill="#f3f7fb"/>
+  <text x="60" y="72" fill="#12304a" font-family="Arial,sans-serif" font-size="32" font-weight="700">Check the account before you accept</text>
+  <g font-family="Arial,sans-serif" fill="#12304a">
+    <rect x="60" y="120" width="245" height="180" rx="18" fill="#fff" stroke="#bfd2e2" stroke-width="2"/>
+    <circle cx="95" cy="158" r="20" fill="#176b87"/><text x="95" y="166" fill="#fff" font-size="22" font-weight="700" text-anchor="middle">1</text>
+    <text x="125" y="165" font-size="23" font-weight="700">Confirm channel</text>
+    <text x="84" y="210" font-size="19"><tspan x="84">Check channel name</tspan><tspan x="84" dy="27">and Earn page first.</tspan></text>
+    <path d="M315 210h42" stroke="#176b87" stroke-width="4"/><path d="m348 200 12 10-12 10" fill="none" stroke="#176b87" stroke-width="4"/>
+    <rect x="370" y="120" width="245" height="180" rx="18" fill="#fff" stroke="#bfd2e2" stroke-width="2"/>
+    <circle cx="405" cy="158" r="20" fill="#176b87"/><text x="405" y="166" fill="#fff" font-size="22" font-weight="700" text-anchor="middle">2</text>
+    <text x="435" y="165" font-size="22" font-weight="700">Use existing login</text>
+    <text x="394" y="210" font-size="19"><tspan x="394">AdSense owner login</tspan><tspan x="394" dy="27">may differ from YouTube.</tspan></text>
+    <path d="M625 210h42" stroke="#176b87" stroke-width="4"/><path d="m658 200 12 10-12 10" fill="none" stroke="#176b87" stroke-width="4"/>
+    <rect x="680" y="120" width="245" height="180" rx="18" fill="#fff" stroke="#bfd2e2" stroke-width="2"/>
+    <circle cx="715" cy="158" r="20" fill="#176b87"/><text x="715" y="166" fill="#fff" font-size="22" font-weight="700" text-anchor="middle">3</text>
+    <text x="745" y="165" font-size="22" font-weight="700">Verify association</text>
+    <text x="704" y="210" font-size="19"><tspan x="704">Check email and channel</tspan><tspan x="704" dy="27">URL before accepting.</tspan></text>
+    <path d="M935 210h42" stroke="#176b87" stroke-width="4"/><path d="m968 200 12 10-12 10" fill="none" stroke="#176b87" stroke-width="4"/>
+    <rect x="990" y="120" width="150" height="180" rx="18" fill="#fff" stroke="#bfd2e2" stroke-width="2"/>
+    <circle cx="1025" cy="158" r="20" fill="#176b87"/><text x="1025" y="166" fill="#fff" font-size="22" font-weight="700" text-anchor="middle">4</text>
+    <text x="1014" y="210" font-size="19" font-weight="700"><tspan x="1014">Read each</tspan><tspan x="1014" dy="26">status on</tspan><tspan x="1014" dy="26">its own.</tspan></text>
+  </g>
+  <rect x="60" y="350" width="520" height="145" rx="18" fill="#e1f3ee" stroke="#73b8a6" stroke-width="2"/>
+  <text x="88" y="390" fill="#125343" font-family="Arial,sans-serif" font-size="22" font-weight="700">Applicant's Step 2</text>
+  <text x="88" y="430" fill="#183a35" font-family="Arial,sans-serif" font-size="19"><tspan x="88">Finish the correct AdSense setup in Studio.</tspan><tspan x="88" dy="28">Don't create a duplicate to bypass a mismatch.</tspan></text>
+  <rect x="620" y="350" width="520" height="145" rx="18" fill="#fff0dc" stroke="#e0a75f" stroke-width="2"/>
+  <text x="648" y="390" fill="#74440d" font-family="Arial,sans-serif" font-size="22" font-weight="700">Already approved for YPP</text>
+  <text x="648" y="430" fill="#4e361b" font-family="Arial,sans-serif" font-size="19"><tspan x="648">The documented account-change flow is for approved</tspan><tspan x="648" dy="28">channels; it is not a general applicant reset button.</tspan></text>
+  <text x="60" y="540" fill="#536a7c" font-family="Arial,sans-serif" font-size="16">Use Studio's exact status; public channel counts cannot reveal private setup state.</text>
+</svg>

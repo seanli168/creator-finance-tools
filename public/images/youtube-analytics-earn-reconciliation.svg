@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
+  <title id="title">Three steps to compare YouTube Analytics with the Earn counter</title>
+  <desc id="desc">Match date windows, separate qualifying activity by format and visibility, then compare Analytics with Earn without using total watch time to infer missing eligible hours.</desc>
+  <rect width="1200" height="500" rx="28" fill="#f3f7fb"/>
+  <text x="60" y="72" fill="#12304a" font-family="Arial,sans-serif" font-size="32" font-weight="700">Reconcile two counters without mixing them</text>
+  <g font-family="Arial,sans-serif">
+    <rect x="60" y="125" width="330" height="245" rx="20" fill="#fff" stroke="#bfd2e2" stroke-width="2"/>
+    <circle cx="105" cy="175" r="24" fill="#176b87"/><text x="105" y="183" fill="#fff" font-size="24" font-weight="700" text-anchor="middle">1</text>
+    <text x="145" y="183" fill="#12304a" font-size="24" font-weight="700">Match dates</text>
+    <text x="90" y="235" fill="#183347" font-size="19"><tspan x="90">Copy the exact start and end</tspan><tspan x="90" dy="29">dates from Earn. Set Analytics</tspan><tspan x="90" dy="29">to that same window.</tspan></text>
+    <path d="M400 245h45" stroke="#176b87" stroke-width="4"/><path d="m435 235 12 10-12 10" fill="none" stroke="#176b87" stroke-width="4"/>
+    <rect x="460" y="125" width="330" height="245" rx="20" fill="#fff" stroke="#bfd2e2" stroke-width="2"/>
+    <circle cx="505" cy="175" r="24" fill="#176b87"/><text x="505" y="183" fill="#fff" font-size="24" font-weight="700" text-anchor="middle">2</text>
+    <text x="545" y="183" fill="#12304a" font-size="24" font-weight="700">Filter activity</text>
+    <text x="490" y="235" fill="#183347" font-size="19"><tspan x="490">Separate public long-form hours</tspan><tspan x="490" dy="29">from Shorts, private / unlisted</tspan><tspan x="490" dy="29">uploads, ads, and excluded live VODs.</tspan></text>
+    <path d="M800 245h45" stroke="#176b87" stroke-width="4"/><path d="m835 235 12 10-12 10" fill="none" stroke="#176b87" stroke-width="4"/>
+    <rect x="860" y="125" width="280" height="245" rx="20" fill="#fff" stroke="#bfd2e2" stroke-width="2"/>
+    <circle cx="905" cy="175" r="24" fill="#176b87"/><text x="905" y="183" fill="#fff" font-size="24" font-weight="700" text-anchor="middle">3</text>
+    <text x="945" y="183" fill="#12304a" font-size="24" font-weight="700">Compare</text>
+    <text x="890" y="235" fill="#183347" font-size="19"><tspan x="890">Record both values and</tspan><tspan x="890" dy="29">Earn's update date. Use</tspan><tspan x="890" dy="29">Earn for eligibility.</tspan></text>
+  </g>
+  <rect x="60" y="405" width="1080" height="58" rx="14" fill="#fff0dc"/>
+  <text x="88" y="442" fill="#74440d" font-family="Arial,sans-serif" font-size="20" font-weight="700">Never subtract total Analytics watch time to invent “missing” eligible hours.</text>
+</svg>

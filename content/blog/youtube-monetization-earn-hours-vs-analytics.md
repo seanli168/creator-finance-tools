@@ -9,6 +9,8 @@ tags: ["youtube monetization", "youtube partner program", "watch hours", "youtub
 
 If YouTube Studio Analytics shows more watch time than the Earn eligibility counter, the totals answer different questions. Analytics reports viewing for the range and metric you select; Earn tracks qualified public watch hours for the YPP route. Reconcile the range and excluded activity before treating the difference as an error. YouTube does not publish a fixed processing delay on its eligibility page, so this guide does not promise one.
 
+<img src="/images/youtube-analytics-earn-reconciliation.svg" alt="Three steps to compare Analytics and Earn: match dates, filter activity by format and eligibility, then compare without estimating missing hours" width="1200" height="500" loading="lazy" />
+
 ## Step 1: Match the date window before comparing totals
 
 For the long-form watch-hour route, YouTube uses qualified public watch hours within the previous 365 days. In Studio Analytics, set a custom range covering that same rolling period. Do not compare a lifetime Analytics total, calendar-year total, or a different 12-month window with Earn's rolling eligibility count. If Earn displays a “data as of” date, record it and end the Analytics comparison on that date; otherwise note that the counters may not be using the same freshness cutoff. YouTube documents the eligibility window and qualifying activity, but does not specify a universal counter-update schedule. [YouTube Partner Program overview and eligibility](https://support.google.com/youtube/answer/72851?hl=en)

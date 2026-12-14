@@ -13,6 +13,8 @@ tags: ["youtube monetization", "youtube monetization checker", "youtube data api
 
 The checker uses YouTube Data API `channels.list` for public channel details. The API exposes fields such as `statistics.subscriberCount` and `statistics.videoCount`; this checker also follows the channel’s uploads playlist to get the latest public upload date. These are observations about the channel page, not a readout of YPP status. [YouTube documents the channel resource fields](https://developers.google.com/youtube/data/reference/rest/v3/channels).
 
+<img src="/images/youtube-public-vs-earn-signal-boundary.svg" alt="Public subscriber, video, and upload signals are separate from private Studio Earn eligibility, review, and module data" width="1200" height="530" loading="lazy" />
+
 Here is a dated, repeatable sample from December 12, 2026. I entered `@MrBeast` in the live checker and recorded the returned fields:
 
 | Input | Public subscriber count returned | Public video count returned | Latest upload date returned | What this establishes |
