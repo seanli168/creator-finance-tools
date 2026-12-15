@@ -19,6 +19,7 @@ export const YOUTUBE_MONETIZATION_CLUSTERS: YouTubeMonetizationCluster[] = [
       "how-to-monetize-a-small-youtube-channel",
       "youtube-monetization-mistakes-to-avoid",
       "youtube-monetization-rejection-appeal-reapply",
+      "youtube-monetization-content-license-reused-content",
       "youtube-monetization-requirements-2026",
       "youtube-monetization-thresholds-2027",
       "youtube-monetization-watch-hours",
@@ -115,3 +116,4 @@ export function isYouTubeMonetizationSlug(slug: string) {
     cluster.slugs.includes(slug),
   );
 }
+
