@@ -1,4 +1,5 @@
 import Link from '@/components/CanonicalLink';
+import Image from 'next/image';
 
 export const metadata = {
   alternates: { canonical: '/tools/monetization-checker/' },
@@ -48,6 +49,10 @@ export default function MonetizationCheckerPage() {
           <h1 className="mt-2 text-3xl font-bold tracking-tight text-slate-950 sm:text-4xl">Monetization Checker: What Can Public YouTube Signals Tell You About Earnings?</h1>
           <p className="mt-4 max-w-3xl text-lg leading-8 text-slate-700">This monetization checker helps you judge whether a public YouTube ad proves that a creator earns; public ads cannot verify private revenue.</p>
           <div className="mt-4 rounded-2xl border border-blue-200 bg-blue-50 p-4 sm:p-5"><p className="leading-7 text-slate-700"><Link className="font-semibold text-blue-800 underline" href="/tools/youtube-monetization-checker/">Check a channel’s public subscriber threshold</Link></p><p className="mt-1 text-sm leading-6 text-slate-600">It reads subscriber counts only; it cannot verify earnings, private watch time, or approval.</p></div>
+          <figure className="mt-8">
+            <Image src="/images/public-ad-signal-limits.svg" alt="An observed ad may come from YouTube ads on a channel outside YPP or from a rights holder; neither case shows whether the uploader receives a share" width={1200} height={440} unoptimized className="h-auto w-full rounded-2xl border border-slate-200" />
+            <figcaption className="mt-2 text-sm leading-6 text-slate-600">The playback does not identify YPP status, the payee, or private revenue.</figcaption>
+          </figure>
 
           <section className="mt-10" aria-labelledby="ad-is-not-payment">
             <h2 id="ad-is-not-payment" className="text-2xl font-bold text-slate-950">An ad is a playback event, not a payment receipt</h2>
