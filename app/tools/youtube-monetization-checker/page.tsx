@@ -1,4 +1,5 @@
 import Link from '@/components/CanonicalLink';
+import Image from 'next/image';
 import Checker from './Checker';
 
 export const metadata = {
@@ -54,6 +55,10 @@ export default function YouTubeMonetizationCheckerPage() {
             <h1 className="mt-2 text-3xl font-bold tracking-tight text-slate-950 sm:text-4xl">YouTube Monetization Checker</h1>
             <p className="mt-3 max-w-3xl text-base leading-7 text-slate-700">This page answers one question: has this YouTube channel’s public subscriber count reached the 1,000-subscriber line? The result is a public count check, not a decision about full YPP eligibility or approval.</p>
             <div className="mt-6"><Checker /></div>
+            <figure className="mt-8">
+              <Image src="/images/youtube-public-count-api-flow.svg" alt="Public YouTube Data API channel fields flow to a subscriber comparison with 1,000; qualified watch hours, Shorts eligibility, Earn status, and revenue are not returned" width={1200} height={440} unoptimized className="h-auto w-full rounded-2xl border border-slate-200" />
+              <figcaption className="mt-2 text-sm leading-6 text-slate-600">The result describes public API fields only; it does not inspect private YPP eligibility or revenue.</figcaption>
+            </figure>
 
             <section className="mt-12" aria-labelledby="three-steps">
               <h2 id="three-steps" className="text-2xl font-bold text-slate-950">Use the public count check in three steps</h2>

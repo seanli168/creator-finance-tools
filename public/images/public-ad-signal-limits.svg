@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+  <title id="title">An ad appearing in playback does not reveal who earns</title>
+  <desc id="desc">One observed ad may be served on a video outside YPP or placed by a rights holder. Neither case proves that the uploader receives a share. A channel owner checks private status in Studio Earn and revenue in Analytics.</desc>
+  <rect width="1200" height="440" rx="28" fill="#f3f7fb"/>
+  <text x="56" y="64" fill="#12304a" font-family="Arial,sans-serif" font-size="30" font-weight="700">An ad shows a playback event, not its payee</text>
+  <g font-family="Arial,sans-serif">
+    <rect x="56" y="122" width="250" height="204" rx="20" fill="#fff" stroke="#bfd2e2" stroke-width="2"/>
+    <text x="84" y="170" fill="#183347" font-size="21" font-weight="700"><tspan x="84">What you saw</tspan></text>
+    <rect x="84" y="197" width="194" height="80" rx="14" fill="#fff0dc"/>
+    <text x="104" y="229" fill="#74440d" font-size="18" font-weight="700"><tspan x="104">An ad appeared</tspan><tspan x="104" dy="25">during playback</tspan></text>
+    <path d="M318 224h52m-12-12 12 12-12 12" fill="none" stroke="#176b87" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="382" y="122" width="302" height="204" rx="20" fill="#fff" stroke="#bfd2e2" stroke-width="2"/>
+    <text x="410" y="170" fill="#183347" font-size="21" font-weight="700"><tspan x="410">More than one mechanism</tspan></text>
+    <rect x="410" y="196" width="246" height="50" rx="12" fill="#e8f2f8"/>
+    <text x="428" y="227" fill="#183347" font-size="17"><tspan x="428">YouTube may show ads on</tspan><tspan x="428" dy="22">videos outside YPP</tspan></text>
+    <rect x="410" y="258" width="246" height="50" rx="12" fill="#e8f2f8"/>
+    <text x="428" y="289" fill="#183347" font-size="17"><tspan x="428">A rights holder may run ads</tspan><tspan x="428" dy="22">when the uploader lacks rights</tspan></text>
+    <path d="M696 224h52m-12-12 12 12-12 12" fill="none" stroke="#176b87" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="760" y="122" width="384" height="204" rx="20" fill="#fff" stroke="#bfd2e2" stroke-width="2"/>
+    <text x="790" y="170" fill="#183347" font-size="21" font-weight="700"><tspan x="790">Still unknown from the ad</tspan></text>
+    <text x="790" y="218" fill="#536a7c" font-size="18"><tspan x="790">• Is the channel in YPP?</tspan><tspan x="790" dy="30">• Does the uploader receive a share?</tspan><tspan x="790" dy="30">• What does private revenue show?</tspan></text>
+  </g>
+  <text x="56" y="382" fill="#536a7c" font-family="Arial,sans-serif" font-size="18">For your own channel, check the exact status in Studio → Earn and reported revenue in Analytics → Revenue.</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+  <title id="title">Public YouTube channel fields and their limits</title>
+  <desc id="desc">A channel URL, handle, or channel ID resolves to public YouTube Data API fields for subscribers, public video count, and latest upload date. The result compares subscribers with 1,000 and cannot read watch hours, Shorts eligibility, Earn status, or revenue.</desc>
+  <rect width="1200" height="440" rx="28" fill="#f3f7fb"/>
+  <text x="56" y="64" fill="#12304a" font-family="Arial,sans-serif" font-size="30" font-weight="700">What the checker reads—and what stays private</text>
+  <g font-family="Arial,sans-serif">
+    <rect x="56" y="124" width="226" height="208" rx="20" fill="#fff" stroke="#bfd2e2" stroke-width="2"/>
+    <text x="82" y="166" fill="#183347" font-size="21" font-weight="700"><tspan x="82">Input</tspan></text>
+    <text x="82" y="211" fill="#536a7c" font-size="18"><tspan x="82">Channel URL</tspan><tspan x="82" dy="31">@handle</tspan><tspan x="82" dy="31">Channel ID</tspan></text>
+    <path d="M294 228h42m-12-12 12 12-12 12" fill="none" stroke="#176b87" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="348" y="124" width="386" height="208" rx="20" fill="#fff" stroke="#bfd2e2" stroke-width="2"/>
+    <text x="376" y="166" fill="#183347" font-size="21" font-weight="700"><tspan x="376">Public API response</tspan></text>
+    <text x="376" y="211" fill="#536a7c" font-size="17"><tspan x="376">statistics.subscriberCount</tspan><tspan x="376" dy="31">statistics.videoCount</tspan><tspan x="376" dy="31">snippet.publishedAt</tspan></text>
+    <path d="M746 228h42m-12-12 12 12-12 12" fill="none" stroke="#176b87" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="800" y="124" width="344" height="208" rx="20" fill="#e1f3ee" stroke="#9dcdbd" stroke-width="2"/>
+    <text x="828" y="166" fill="#125343" font-size="21" font-weight="700"><tspan x="828">Public result</tspan></text>
+    <text x="828" y="211" fill="#244b40" font-size="18"><tspan x="828">Compare subscribers to 1,000</tspan><tspan x="828" dy="31">Show public video count and</tspan><tspan x="828" dy="27">latest upload date</tspan></text>
+  </g>
+  <rect x="56" y="360" width="1088" height="46" rx="12" fill="#fff0dc"/>
+  <text x="78" y="390" fill="#74440d" font-family="Arial,sans-serif" font-size="17" font-weight="700">Not returned: qualified watch hours · Shorts eligibility · private Earn/review status · revenue</text>
+</svg>

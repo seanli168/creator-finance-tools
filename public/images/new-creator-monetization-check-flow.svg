@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">A new creator's public count check and private YPP confirmation</title>
+  <desc id="desc">Enter a YouTube channel URL, handle, or ID. Read public channel counts and compare subscribers with 1,000. Confirm eligibility, application review, and earnings privately in YouTube Studio Earn.</desc>
+  <rect width="1200" height="420" rx="28" fill="#f3f7fb"/>
+  <text x="56" y="64" fill="#12304a" font-family="Arial,sans-serif" font-size="30" font-weight="700">A public count is a starting point, not an approval</text>
+  <g font-family="Arial,sans-serif">
+    <rect x="56" y="112" width="248" height="202" rx="20" fill="#fff" stroke="#bfd2e2" stroke-width="2"/>
+    <circle cx="91" cy="150" r="19" fill="#176b87"/><text x="85" y="157" fill="#fff" font-size="18" font-weight="700">1</text>
+    <text x="78" y="202" fill="#183347" font-size="22" font-weight="700"><tspan x="78">Enter your</tspan><tspan x="78" dy="30">channel</tspan></text>
+    <text x="78" y="277" fill="#536a7c" font-size="17"><tspan x="78">URL · @handle ·</tspan><tspan x="78" dy="24">channel ID</tspan></text>
+    <path d="M316 211h42m-12-12 12 12-12 12" fill="none" stroke="#176b87" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="370" y="112" width="248" height="202" rx="20" fill="#fff" stroke="#bfd2e2" stroke-width="2"/>
+    <circle cx="405" cy="150" r="19" fill="#176b87"/><text x="399" y="157" fill="#fff" font-size="18" font-weight="700">2</text>
+    <text x="392" y="202" fill="#183347" font-size="22" font-weight="700"><tspan x="392">Read public</tspan><tspan x="392" dy="30">channel fields</tspan></text>
+    <text x="392" y="277" fill="#536a7c" font-size="17"><tspan x="392">Subscribers · videos ·</tspan><tspan x="392" dy="24">latest public upload</tspan></text>
+    <path d="M630 211h42m-12-12 12 12-12 12" fill="none" stroke="#176b87" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="684" y="112" width="228" height="202" rx="20" fill="#fff" stroke="#bfd2e2" stroke-width="2"/>
+    <circle cx="719" cy="150" r="19" fill="#176b87"/><text x="713" y="157" fill="#fff" font-size="18" font-weight="700">3</text>
+    <text x="706" y="202" fill="#183347" font-size="22" font-weight="700"><tspan x="706">Compare one</tspan><tspan x="706" dy="30">threshold</tspan></text>
+    <text x="706" y="277" fill="#74440d" font-size="17" font-weight="700"><tspan x="706">1,000 public</tspan><tspan x="706" dy="24">subscribers</tspan></text>
+    <path d="M924 211h42m-12-12 12 12-12 12" fill="none" stroke="#176b87" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="978" y="112" width="166" height="202" rx="20" fill="#e1f3ee" stroke="#9dcdbd" stroke-width="2"/>
+    <text x="1000" y="165" fill="#125343" font-size="20" font-weight="700"><tspan x="1000">Verify</tspan><tspan x="1000" dy="28">privately</tspan></text>
+    <text x="1000" y="239" fill="#244b40" font-size="16"><tspan x="1000">Studio → Earn</tspan><tspan x="1000" dy="24">for eligibility</tspan><tspan x="1000" dy="24">and status</tspan></text>
+  </g>
+  <text x="56" y="368" fill="#536a7c" font-family="Arial,sans-serif" font-size="18">Public counts do not reveal qualified watch hours, review decisions, or actual earnings.</text>
+</svg>
