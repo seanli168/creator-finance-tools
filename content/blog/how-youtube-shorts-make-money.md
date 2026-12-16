@@ -13,6 +13,8 @@ When YouTube first launched Shorts, many creators were confused about monetizati
 
 Today, Shorts can generate real income, but the system works very differently from traditional long-form videos.
 
+<img src="/images/youtube-shorts-revenue-flow.svg" alt="Shorts ad revenue flow from feed ads to a shared pool, music-cost accounting, eligible-view allocation, and the creator revenue report" width="1200" height="620" loading="lazy" />
+
 ---
 
 # Shorts Use Revenue Sharing

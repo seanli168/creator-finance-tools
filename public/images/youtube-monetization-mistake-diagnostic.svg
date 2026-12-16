@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+  <title id="title">YouTube monetization issue diagnostic path</title>
+  <desc id="desc">A four-step diagnostic separates channel eligibility, policy review, video-level ad suitability, and revenue reporting so creators check the right place first.</desc>
+  <rect width="1200" height="620" fill="#F8FAFC"/>
+  <text x="600" y="64" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#0F172A">Find the layer behind a monetization problem</text>
+  <text x="600" y="105" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#475569">Start with the exact status shown in Studio</text>
+  <g font-family="Arial,sans-serif">
+    <rect x="80" y="160" width="1040" height="82" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+    <circle cx="126" cy="201" r="25" fill="#0F766E"/><text x="126" y="209" text-anchor="middle" font-size="22" font-weight="700" fill="#FFFFFF">1</text>
+    <text x="174" y="194" font-size="22" font-weight="700" fill="#0F172A">Channel eligibility</text><text x="174" y="222" font-size="17" fill="#475569">Earn tab: thresholds, application access, and review status</text>
+    <path d="M600 244v28" stroke="#64748B" stroke-width="4"/><path d="m589 264 11 12 11-12" fill="none" stroke="#64748B" stroke-width="4"/>
+    <rect x="80" y="282" width="1040" height="82" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+    <circle cx="126" cy="323" r="25" fill="#0F766E"/><text x="126" y="331" text-anchor="middle" font-size="22" font-weight="700" fill="#FFFFFF">2</text>
+    <text x="174" y="316" font-size="22" font-weight="700" fill="#0F172A">Policy review</text><text x="174" y="344" font-size="17" fill="#475569">Read the named policy and the decision notice before changing content</text>
+    <path d="M600 366v28" stroke="#64748B" stroke-width="4"/><path d="m589 386 11 12 11-12" fill="none" stroke="#64748B" stroke-width="4"/>
+    <rect x="80" y="404" width="1040" height="82" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+    <circle cx="126" cy="445" r="25" fill="#0F766E"/><text x="126" y="453" text-anchor="middle" font-size="22" font-weight="700" fill="#FFFFFF">3</text>
+    <text x="174" y="438" font-size="22" font-weight="700" fill="#0F172A">Video-level ad suitability</text><text x="174" y="466" font-size="17" fill="#475569">Content tab: review checks, restrictions, and appeal options</text>
+    <path d="M600 488v28" stroke="#64748B" stroke-width="4"/><path d="m589 508 11 12 11-12" fill="none" stroke="#64748B" stroke-width="4"/>
+    <rect x="80" y="526" width="1040" height="70" rx="16" fill="#ECFCCB" stroke="#A3E635" stroke-width="2"/>
+    <circle cx="126" cy="561" r="23" fill="#4D7C0F"/><text x="126" y="569" text-anchor="middle" font-size="21" font-weight="700" fill="#FFFFFF">4</text>
+    <text x="174" y="568" font-size="21" font-weight="700" fill="#365314">Revenue reporting</text><text x="412" y="568" font-size="17" fill="#365314">Use Analytics and payment reports for actual account data</text>
+  </g>
+</svg>

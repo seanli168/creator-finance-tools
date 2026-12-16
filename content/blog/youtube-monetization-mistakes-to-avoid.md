@@ -26,6 +26,8 @@ A channel may get views but still earn very little because of problems with:
 
 Understanding these mistakes can help creators build a more profitable YouTube business.
 
+<img src="/images/youtube-monetization-mistake-diagnostic.svg" alt="Four-step YouTube monetization diagnosis covering channel eligibility, policy review, video-level ad suitability, and revenue reporting" width="1200" height="620" loading="lazy" />
+
 ---
 
 # Mistake 1: Relying Only On YouTube Ads

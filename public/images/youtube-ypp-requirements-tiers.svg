@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+  <title id="title">YouTube Partner Program eligibility tiers</title>
+  <desc id="desc">Two separate YouTube Partner Program pathways: the expanded YPP entry tier and the higher ads revenue-sharing tier, with their subscriber, upload, and viewing thresholds.</desc>
+  <rect width="1200" height="620" fill="#F8FAFC"/>
+  <text x="600" y="64" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#0F172A">Two YPP tiers answer different questions</text>
+  <text x="600" y="105" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#475569">Meeting a threshold does not guarantee approval</text>
+  <g font-family="Arial,sans-serif">
+    <rect x="64" y="152" width="510" height="365" rx="22" fill="#FFFFFF" stroke="#0D9488" stroke-width="3"/>
+    <rect x="64" y="152" width="510" height="72" rx="22" fill="#0F766E"/>
+    <text x="319" y="198" text-anchor="middle" font-size="25" font-weight="700" fill="#FFFFFF">Expanded YPP entry</text>
+    <text x="104" y="276" font-size="22" font-weight="700" fill="#0F172A">500 subscribers</text>
+    <text x="104" y="318" font-size="19" fill="#334155">+ 3 valid public uploads in 90 days</text>
+    <text x="104" y="363" font-size="19" fill="#334155">+ 3,000 public watch hours in 12 months</text>
+    <text x="104" y="396" text-anchor="middle" font-size="18" fill="#64748B">or</text>
+    <text x="104" y="432" font-size="19" fill="#334155">3 million valid Shorts views in 90 days</text>
+    <rect x="104" y="463" width="430" height="34" rx="10" fill="#CCFBF1"/><text x="319" y="487" text-anchor="middle" font-size="17" font-weight="700" fill="#115E59">Earlier access to eligible fan-funding features</text>
+    <rect x="626" y="152" width="510" height="365" rx="22" fill="#FFFFFF" stroke="#84CC16" stroke-width="3"/>
+    <rect x="626" y="152" width="510" height="72" rx="22" fill="#4D7C0F"/>
+    <text x="881" y="198" text-anchor="middle" font-size="25" font-weight="700" fill="#FFFFFF">Ads revenue sharing</text>
+    <text x="666" y="276" font-size="22" font-weight="700" fill="#0F172A">1,000 subscribers</text>
+    <text x="666" y="318" font-size="19" fill="#334155">+ 4,000 public watch hours in 12 months</text>
+    <text x="666" y="363" text-anchor="middle" font-size="18" fill="#64748B">or</text>
+    <text x="666" y="404" font-size="19" fill="#334155">10 million valid Shorts views in 90 days</text>
+    <rect x="666" y="463" width="430" height="34" rx="10" fill="#ECFCCB"/><text x="881" y="487" text-anchor="middle" font-size="17" font-weight="700" fill="#365314">Then the channel still goes through review</text>
+  </g>
+  <text x="600" y="570" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#64748B">Check the current requirements for your country and channel in YouTube Studio Earn</text>
+</svg>
