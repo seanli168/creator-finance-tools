@@ -17,6 +17,8 @@ But can faceless channels actually make money?
 
 The short answer is yes.
 
+<img src="/images/faceless-channel-revenue-stack.svg" alt="Faceless YouTube channels may combine separate ad, affiliate, sponsorship, and product income paths, each with its own requirements and reporting" width="1200" height="560" loading="lazy" />
+
 ---
 
 # What Is A Faceless YouTube Channel?
