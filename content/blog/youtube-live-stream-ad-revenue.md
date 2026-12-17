@@ -19,7 +19,7 @@ The distinction matters because “I enabled ads,” “a viewer saw an ad,” a
 
 3. **Check where the stream is playing.** If viewers watch on YouTube, the configured pre-roll, display, and mid-roll opportunities may be served according to YouTube’s ad systems. If the player is embedded on an external site and set to autoplay, YouTube says ads are turned off for that live stream. Keep this separate from the later replay. A replay’s status and settings should be checked in Studio after the stream ends.
 
-4. **Review the revenue report after the stream.** In YouTube Analytics, open the Revenue report and select the **Live** filter. YouTube says that view can break out ad revenue from live streams and live replays. Compare the same date range and distinguish the live session from its replay before deciding which part produced the reported amount. A public ad sighting cannot replace this account report.
+4. **Review the revenue report after the stream.** Open the channel’s YouTube Insights revenue breakdown and select the **Live** filter. YouTube says the breakdown can include ad revenue from live streams and live replays. Compare the same date range and distinguish the live session from its replay before deciding which part produced the reported amount. A public ad sighting cannot replace this account report.
 
 ## Diagnose the result by layer
 
@@ -31,7 +31,7 @@ The distinction matters because “I enabled ads,” “a viewer saw an ad,” a
 | The player is embedded externally with autoplay | YouTube says ads are turned off for that live stream | Check the YouTube playback and replay separately |
 | The Live filter shows revenue | The account report records revenue for the selected period and content filter | Keep the report’s date range and live/replay scope with your notes |
 
-Use a small record for each test stream. Save the stream date and URL, the Earn status, the stream’s Monetization switch, the mid-roll mode, whether an external autoplay embed was used, and the Analytics date range plus Live-filter result. Repeat the same checks on a later stream before comparing. This makes the setup reproducible without assuming that one viewer’s ad experience represents every viewer.
+Use a small record for each test stream. Save the stream date and URL, the Earn status, the stream’s Monetization switch, the mid-roll mode, whether an external autoplay embed was used, and the Insights date range plus Live-filter result. Repeat the same checks on a later stream before comparing. This makes the setup reproducible without assuming that one viewer’s ad experience represents every viewer.
 
 If you only want to compare a channel’s public subscriber count with a threshold, the [YouTube monetization checker](/tools/youtube-monetization-checker/) can read public channel counts. It cannot inspect the private Earn screen, stream settings, ad delivery, or live revenue report.
 
@@ -55,7 +55,7 @@ YouTube says ads are turned off for a live stream when its player is embedded on
 
 ### Where can I check live stream ad revenue?
 
-Use the channel’s YouTube Analytics Revenue report and select the Live filter. YouTube says this report can show a breakdown for live streams and live replays. A public channel checker cannot read it.
+Use the channel’s YouTube Insights revenue breakdown and select the Live filter. YouTube says this view can show a breakdown for live streams and live replays. A public channel checker cannot read it.
 
 ## Official sources
 
