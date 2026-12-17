@@ -52,6 +52,7 @@ export const YOUTUBE_MONETIZATION_CLUSTERS: YouTubeMonetizationCluster[] = [
     entrySlug: "youtube-rpm-for-beginners",
     slugs: [
       "does-youtube-pay-more-for-longer-videos",
+      "youtube-live-stream-ad-revenue",
       "how-many-youtube-views-to-make-money",
       "how-much-does-1-million-youtube-views-pay",
       "how-much-does-youtube-pay-for-1-million-views",
