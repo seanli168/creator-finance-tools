@@ -16,6 +16,8 @@ YouTube has created new opportunities for creators who do not want to appear on 
 
 A **faceless YouTube channel** allows creators to publish videos without showing their face.
 
+<img src="/images/faceless-youtube-income-map.svg" alt="Faceless YouTube formats connect original content and an audience to separate ad, affiliate, sponsorship, and product revenue paths" width="1200" height="560" loading="lazy" />
+
 Instead, creators use:
 
 - Voiceovers

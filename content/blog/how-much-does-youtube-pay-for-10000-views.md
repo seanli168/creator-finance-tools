@@ -13,6 +13,8 @@ For new creators, 10,000 views often feels like a major milestone.
 
 But how much money does that actually generate?
 
+<img src="/images/youtube-views-rpm-estimate.svg" alt="Revenue estimates depend on monetized playbacks and channel RPM; public views do not show ad delivery or finalized earnings" width="1200" height="560" loading="lazy" />
+
 ---
 
 # Example Revenue

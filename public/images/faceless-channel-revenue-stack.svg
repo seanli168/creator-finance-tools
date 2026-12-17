@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+  <title id="title">Revenue paths for a faceless YouTube channel</title>
+  <desc id="desc">Faceless YouTube channels can combine eligible YouTube ad revenue with affiliate commissions, sponsorships, and owned products, each with different requirements and reporting.</desc>
+  <rect width="1200" height="560" fill="#F8FAFC"/>
+  <text x="600" y="66" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#0F172A">A channel can combine separate income paths</text>
+  <text x="600" y="106" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#475569">The no-face format does not decide whether each path works</text>
+  <g font-family="Arial,sans-serif">
+    <rect x="190" y="150" width="820" height="64" rx="15" fill="#0F766E"/>
+    <text x="600" y="190" text-anchor="middle" font-size="23" font-weight="700" fill="#FFFFFF">Original videos and a defined audience</text>
+    <path d="M600 216v35M280 251h640M280 251v24M493 251v24M707 251v24M920 251v24" fill="none" stroke="#64748B" stroke-width="4"/>
+    <rect x="98" y="280" width="230" height="122" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+    <text x="213" y="324" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">YouTube ads</text><text x="213" y="359" text-anchor="middle" font-size="16" fill="#475569">Eligibility and settings</text><text x="213" y="384" text-anchor="middle" font-size="16" fill="#475569">Studio reports</text>
+    <rect x="378" y="280" width="230" height="122" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+    <text x="493" y="324" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">Affiliate links</text><text x="493" y="359" text-anchor="middle" font-size="16" fill="#475569">Disclosure and fit</text><text x="493" y="384" text-anchor="middle" font-size="16" fill="#475569">Network reporting</text>
+    <rect x="592" y="280" width="230" height="122" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+    <text x="707" y="324" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">Sponsorships</text><text x="707" y="359" text-anchor="middle" font-size="16" fill="#475569">Audience and agreement</text><text x="707" y="384" text-anchor="middle" font-size="16" fill="#475569">Contract reporting</text>
+    <rect x="806" y="280" width="230" height="122" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+    <text x="921" y="324" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">Products</text><text x="921" y="359" text-anchor="middle" font-size="16" fill="#475569">Audience need and offer</text><text x="921" y="384" text-anchor="middle" font-size="16" fill="#475569">Sales reporting</text>
+    <rect x="142" y="444" width="916" height="64" rx="15" fill="#ECFCCB" stroke="#A3E635" stroke-width="2"/>
+    <text x="600" y="484" text-anchor="middle" font-size="19" font-weight="700" fill="#365314">Track each source in its own account; views alone do not show total income</text>
+  </g>
+</svg>
