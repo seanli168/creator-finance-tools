@@ -35,14 +35,14 @@ Checked December 18, 2026. Keep only topics with an openable source, an exact cr
 
 ## Next workday topic prepared for 2026-12-19
 
-### Can a YouTube Partner Program rejection appeal succeed, and what should the video show?
+### What should I do when a YouTube video gets a yellow monetization icon?
 
-- **Target:** appeal YouTube monetization rejection / YPP suspension appeal video
-- **Question (original):** “Did anyone really got monetization back after appeal?” The post continues: “is it worth explaining yourself, admitting what you have done(as it's not against the rules) or it's already a lost case and they are just rejecting everyone after the first rejection?”
-- **Creator source/date:** [r/PartneredYoutube question](https://www.reddit.com/r/PartneredYoutube/comments/1y402e9/did_anyone_really_got_monetization_back_after/), published November 24, 2026 according to search result and opened December 18; the page currently labels it “20h ago” in the rendered view, so use the post's date metadata rather than the relative text when writing.
-- **Official source/date:** [Appeal a YouTube Partner Program suspension or application rejection](https://support.google.com/youtube/answer/9564590?hl=en), checked December 18, 2026. It specifies appeal routes, response timing, video appeal format and required evidence, and says not to delete videos before an appeal because the channel is assessed in its current state. [Rejected monetization FAQs](https://support.google.com/youtube/answer/9235730?hl=en) distinguishes first rejection from subsequent reapplications and describes the appeal window.
-- **Independent angle:** a decision tree that first distinguishes an application rejection, an already suspended channel, and a scheduled suspension, then maps each to the official deadline and applicable appeal route. For a video appeal, provide a shot list tying channel URL, policy-specific explanation, and behind-the-scenes creation evidence to the channel as a whole. Don't promise success or generalize from Reddit outcomes.
-- **Duplicate check:** search the existing article set for YPP appeal video, rejection appeal deadlines, and what evidence to show. Do not proceed until the current branch duplicate search is repeated on December 19; if the angle is already covered, choose another source-backed question.
+- **Target:** YouTube yellow monetization icon / limited ad earnings review
+- **Question (original):** “Is it better to leave yellow marked monetization or just remove earning from video altogether?”
+- **Creator source/date:** [r/PartneredYoutube question](https://www.reddit.com/r/PartneredYoutube/comments/1btg22g/is_it_better_to_leave_yellow_marked_monetization/), posted about three years before this review according to the Reddit page; checked December 18, 2026. The answers are personal experiences, not reliable policy.
+- **Official sources/date:** [Monetization icon guide for YouTube Studio](https://support.google.com/youtube/answer/9208564), [YouTube Self-Certification overview](https://support.google.com/youtube/answer/7687980), and [Upload videos to monetize with ads](https://support.google.com/youtube/answer/7561938), checked December 18, 2026. The icon guide says a yellow Limited status may earn less, allows a request for human review, and says a confirmed human decision is final; a video's icon can also change after upload.
+- **Independent angle:** a status-specific decision path: distinguish “Checking” from “Limited,” read the exact status description, decide whether to request a human review, then record the final decision and whether it changed. Explain why switching monetization off is a separate creator choice and does not appeal or overturn a Limited decision. Do not promise the review changes the result or use anecdotal revenue amounts.
+- **Duplicate check:** searched current `content/blog` for “yellow icon,” “limited ads,” “limited ad earnings,” and “self-certification”; no matches were found. Topic is distinct from the existing YPP appeal/rejection guides and the Studio-to-AdSense month reconciliation article.
 
 ## Daily benchmark cadence
 
