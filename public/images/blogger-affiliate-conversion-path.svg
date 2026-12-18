@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+  <title id="title">Blogger affiliate conversion path</title>
+  <desc id="desc">Five connected steps: identify a reader need, choose a relevant program, disclose the relationship, publish a tracked link, and review conversions.</desc>
+  <rect width="1200" height="560" rx="36" fill="#f7f8fc"/>
+  <text x="600" y="82" text-anchor="middle" font-family="Arial,sans-serif" font-size="38" font-weight="700" fill="#18243d">A useful affiliate link follows the reader’s need</text>
+  <g font-family="Arial,sans-serif" text-anchor="middle">
+    <rect x="46" y="190" width="196" height="210" rx="24" fill="#eaf0ff" stroke="#9db5ed" stroke-width="3"/>
+    <circle cx="144" cy="239" r="29" fill="#315fbd"/><text x="144" y="250" font-size="27" font-weight="700" fill="#fff">1</text>
+    <text x="144" y="307" font-size="23" font-weight="700" fill="#213d72"><tspan x="144">Reader</tspan><tspan x="144" dy="31">need</tspan></text>
+    <path d="M250 295h30m-12-12 12 12-12 12" stroke="#73819b" stroke-width="5" fill="none"/>
+    <rect x="290" y="190" width="196" height="210" rx="24" fill="#e8f6f0" stroke="#91cdb8" stroke-width="3"/>
+    <circle cx="388" cy="239" r="29" fill="#17805f"/><text x="388" y="250" font-size="27" font-weight="700" fill="#fff">2</text>
+    <text x="388" y="307" font-size="23" font-weight="700" fill="#17624c"><tspan x="388">Relevant</tspan><tspan x="388" dy="31">program</tspan></text>
+    <path d="M494 295h30m-12-12 12 12-12 12" stroke="#73819b" stroke-width="5" fill="none"/>
+    <rect x="534" y="190" width="196" height="210" rx="24" fill="#fff2dd" stroke="#e9bd78" stroke-width="3"/>
+    <circle cx="632" cy="239" r="29" fill="#b67514"/><text x="632" y="250" font-size="27" font-weight="700" fill="#fff">3</text>
+    <text x="632" y="307" font-size="23" font-weight="700" fill="#83540d"><tspan x="632">Clear</tspan><tspan x="632" dy="31">disclosure</tspan></text>
+    <path d="M738 295h30m-12-12 12 12-12 12" stroke="#73819b" stroke-width="5" fill="none"/>
+    <rect x="778" y="190" width="196" height="210" rx="24" fill="#f0eaff" stroke="#b8a2e6" stroke-width="3"/>
+    <circle cx="876" cy="239" r="29" fill="#7046ae"/><text x="876" y="250" font-size="27" font-weight="700" fill="#fff">4</text>
+    <text x="876" y="307" font-size="23" font-weight="700" fill="#513780"><tspan x="876">Tracked</tspan><tspan x="876" dy="31">referral</tspan></text>
+    <path d="M982 295h30m-12-12 12 12-12 12" stroke="#73819b" stroke-width="5" fill="none"/>
+    <rect x="1022" y="190" width="150" height="210" rx="24" fill="#e8f2f7" stroke="#9ab9ca" stroke-width="3"/>
+    <circle cx="1097" cy="239" r="29" fill="#34738e"/><text x="1097" y="250" font-size="27" font-weight="700" fill="#fff">5</text>
+    <text x="1097" y="307" font-size="22" font-weight="700" fill="#28576b"><tspan x="1097">Review</tspan><tspan x="1097" dy="31">actions</tspan></text>
+  </g>
+  <text x="600" y="482" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" fill="#526078">Clicks are not commissions: the program’s tracking and qualifying action determine attribution.</text>
+</svg>

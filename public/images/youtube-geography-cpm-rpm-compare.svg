@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc">
+  <title id="title">Compare audience geography without mixing CPM and RPM</title>
+  <desc id="desc">A three-step process: choose the same time window, inspect audience geography and CPM, then compare creator RPM separately.</desc>
+  <rect width="1200" height="650" rx="36" fill="#f7f8fb"/>
+  <text x="600" y="88" text-anchor="middle" font-family="Arial,sans-serif" font-size="37" font-weight="700" fill="#17233b">Compare geography with the right metric</text>
+  <g font-family="Arial,sans-serif">
+    <rect x="70" y="180" width="320" height="330" rx="26" fill="#fff" stroke="#9bb8f3" stroke-width="4"/>
+    <circle cx="230" cy="248" r="36" fill="#1a73e8"/><text x="230" y="260" text-anchor="middle" font-size="32" font-weight="700" fill="#fff">1</text>
+    <text x="230" y="325" text-anchor="middle" font-size="27" font-weight="700" fill="#1a3d7c">Fix the time window</text>
+    <text x="230" y="376" text-anchor="middle" font-size="22" fill="#34445f"><tspan x="230">Use the same dates,</tspan><tspan x="230" dy="32">currency, and report</tspan><tspan x="230" dy="32">when comparing regions.</tspan></text>
+    <rect x="440" y="180" width="320" height="330" rx="26" fill="#fff" stroke="#9bdac5" stroke-width="4"/>
+    <circle cx="600" cy="248" r="36" fill="#168568"/><text x="600" y="260" text-anchor="middle" font-size="32" font-weight="700" fill="#fff">2</text>
+    <text x="600" y="325" text-anchor="middle" font-size="27" font-weight="700" fill="#12634f">Read the geography</text>
+    <text x="600" y="376" text-anchor="middle" font-size="22" fill="#34445f"><tspan x="600">Audience location can</tspan><tspan x="600" dy="32">change advertiser demand.</tspan><tspan x="600" dy="32">CPM is an ad-side metric.</tspan></text>
+    <rect x="810" y="180" width="320" height="330" rx="26" fill="#fff" stroke="#f0bf77" stroke-width="4"/>
+    <circle cx="970" cy="248" r="36" fill="#c77a12"/><text x="970" y="260" text-anchor="middle" font-size="32" font-weight="700" fill="#fff">3</text>
+    <text x="970" y="325" text-anchor="middle" font-size="27" font-weight="700" fill="#8f5308">Compare creator RPM</text>
+    <text x="970" y="376" text-anchor="middle" font-size="22" fill="#34445f"><tspan x="970">RPM is creator revenue</tspan><tspan x="970" dy="32">per 1,000 views. It is</tspan><tspan x="970" dy="32">not the same as CPM.</tspan></text>
+  </g>
+  <text x="600" y="580" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#56637a">This diagram explains how to compare reports; it does not rank countries or provide rate estimates.</text>
+</svg>
