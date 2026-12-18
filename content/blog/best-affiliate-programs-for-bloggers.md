@@ -53,6 +53,8 @@ A reader clicks an affiliate link and subscribes.
 
 The blogger receives a commission.
 
+![A five-step affiliate publishing path from reader need to referral link, tracked action, and commission](/images/blogger-affiliate-conversion-path.svg)
+
 ---
 
 # Why Affiliate Marketing Is Perfect For Bloggers

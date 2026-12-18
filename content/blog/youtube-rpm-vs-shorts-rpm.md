@@ -15,6 +15,8 @@ But the revenue often feels surprisingly low.
 
 That’s because Shorts RPM works very differently from traditional YouTube monetization.
 
+![Two revenue paths: long-form watch-page ads and Shorts feed revenue sharing lead to separate RPM contexts](/images/youtube-longform-vs-shorts-rpm-paths.svg)
+
 ---
 
 # Long-Form Videos Usually Earn More

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660" role="img" aria-labelledby="title desc">
+  <title id="title">Long-form and Shorts revenue paths</title>
+  <desc id="desc">Two different YouTube revenue paths that make RPM comparisons context dependent.</desc>
+  <rect width="1200" height="660" rx="36" fill="#f6f8fc"/>
+  <text x="600" y="82" text-anchor="middle" font-family="Arial,sans-serif" font-size="38" font-weight="700" fill="#14213d">Two formats, two revenue paths</text>
+  <rect x="70" y="135" width="510" height="440" rx="28" fill="#fff" stroke="#96b4ff" stroke-width="4"/>
+  <rect x="620" y="135" width="510" height="440" rx="28" fill="#fff" stroke="#9bdac5" stroke-width="4"/>
+  <text x="325" y="198" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#174ea6">Long-form watch page</text>
+  <text x="875" y="198" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#13795b">Shorts feed</text>
+  <g font-family="Arial,sans-serif" font-size="25" fill="#25324b">
+    <rect x="125" y="240" width="400" height="74" rx="16" fill="#eaf0ff"/><text x="325" y="286" text-anchor="middle">Watch-page ad opportunities</text>
+    <path d="M325 323v38m-12-13 12 13 12-13" fill="none" stroke="#4b6fb8" stroke-width="5"/>
+    <rect x="125" y="375" width="400" height="74" rx="16" fill="#eaf0ff"/><text x="325" y="421" text-anchor="middle">Video revenue reporting</text>
+    <path d="M325 458v38m-12-13 12 13 12-13" fill="none" stroke="#4b6fb8" stroke-width="5"/>
+    <rect x="125" y="510" width="400" height="45" rx="14" fill="#d9e4ff"/><text x="325" y="541" text-anchor="middle" font-size="22">Compare RPM in its own context</text>
+    <rect x="675" y="240" width="400" height="74" rx="16" fill="#e5f6f0"/><text x="875" y="286" text-anchor="middle">Feed ads and shared revenue pool</text>
+    <path d="M875 323v38m-12-13 12 13 12-13" fill="none" stroke="#31866d" stroke-width="5"/>
+    <rect x="675" y="375" width="400" height="74" rx="16" fill="#e5f6f0"/><text x="875" y="421" text-anchor="middle">Shorts revenue reporting</text>
+    <path d="M875 458v38m-12-13 12 13 12-13" fill="none" stroke="#31866d" stroke-width="5"/>
+    <rect x="675" y="510" width="400" height="45" rx="14" fill="#ccecdf"/><text x="875" y="541" text-anchor="middle" font-size="22">Compare RPM in its own context</text>
+  </g>
+  <text x="600" y="625" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#56637a">RPM summarizes revenue per 1,000 views; it does not make the underlying formats equivalent.</text>
+</svg>

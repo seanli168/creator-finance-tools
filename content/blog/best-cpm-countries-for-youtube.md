@@ -15,6 +15,8 @@ It measures how much advertisers pay for 1,000 ad impressions.
 
 Some countries consistently generate much higher CPM than others.
 
+![A geography comparison workflow showing audience location, advertiser CPM, and creator RPM as distinct measures](/images/youtube-geography-cpm-rpm-compare.svg)
+
 ---
 
 # Highest CPM Countries
