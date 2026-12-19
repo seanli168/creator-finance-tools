@@ -11,6 +11,8 @@ Yes.
 
 YouTube does pay creators for Shorts.
 
+<img src="/images/youtube-shorts-eligibility-to-revenue-path.svg" alt="Shorts feed advertising, shared revenue allocation, eligible views, and a creator revenue outcome; the diagram shows a process rather than a payout estimate" width="1200" height="680" loading="lazy" />
+
 ## How Shorts Monetization Works
 
 Revenue comes from:

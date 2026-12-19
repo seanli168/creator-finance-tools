@@ -9,6 +9,8 @@ date: "2026-06-23"
 
 TikTok RPM varies significantly depending on audience location.
 
+<img src="/images/tiktok-rpm-audience-location-factors.svg" alt="Illustration of audience location as one factor among audience mix, eligible views, and program rules; no country rates or earnings are estimated" width="1200" height="680" loading="lazy" />
+
 ## Highest RPM Countries
 
 * United States

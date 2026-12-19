@@ -9,6 +9,8 @@ date: "2026-07-04"
 
 Yes, affiliate marketing can make you rich—but only under specific conditions.
 
+<img src="/images/affiliate-marketing-income-path.svg" alt="Illustrative affiliate marketing path from relevant audience and trust through a suitable offer and tracked conversion to commission; it does not predict income" width="1200" height="680" loading="lazy" />
+
 ## What Top Affiliates Earn
 
 * $1,000/month beginners
