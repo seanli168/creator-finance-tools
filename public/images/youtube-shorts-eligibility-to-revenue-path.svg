@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+  <title id="title">How Shorts feed revenue reaches creators</title>
+  <desc id="desc">A non-numeric process map from Shorts feed ads, through shared revenue allocation and eligible views, to a creator revenue outcome.</desc>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1220"/><stop offset="1" stop-color="#182844"/></linearGradient><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0v6l9-3z" fill="#7dd3fc"/></marker></defs>
+  <rect width="1200" height="680" rx="32" fill="url(#bg)"/>
+  <text x="64" y="86" fill="#f8fafc" font-family="Arial,sans-serif" font-size="34" font-weight="700">Shorts feed revenue is a process, not a per-view rate</text>
+  <text x="64" y="132" fill="#cbd5e1" font-family="Arial,sans-serif" font-size="21">Use your own YouTube Studio account for the actual amount and eligibility details.</text>
+  <g font-family="Arial,sans-serif" text-anchor="middle">
+    <rect x="64" y="236" width="238" height="172" rx="22" fill="#123b5a" stroke="#38bdf8" stroke-width="3"/>
+    <text x="183" y="294" fill="#bae6fd" font-size="20" font-weight="700">SHORTS FEED</text><text x="183" y="342" fill="#fff" font-size="28" font-weight="700">Ads appear</text><text x="183" y="376" fill="#cbd5e1" font-size="18">between videos</text>
+    <rect x="350" y="236" width="238" height="172" rx="22" fill="#26344d" stroke="#a78bfa" stroke-width="3"/>
+    <text x="469" y="294" fill="#ddd6fe" font-size="20" font-weight="700">ALLOCATION</text><text x="469" y="342" fill="#fff" font-size="28" font-weight="700">Shared pool</text><text x="469" y="376" fill="#cbd5e1" font-size="18">rules apply</text>
+    <rect x="636" y="236" width="238" height="172" rx="22" fill="#3a3020" stroke="#fbbf24" stroke-width="3"/>
+    <text x="755" y="294" fill="#fde68a" font-size="20" font-weight="700">ELIGIBILITY</text><text x="755" y="342" fill="#fff" font-size="28" font-weight="700">Views counted</text><text x="755" y="376" fill="#cbd5e1" font-size="18">under program rules</text>
+    <rect x="922" y="236" width="214" height="172" rx="22" fill="#123d35" stroke="#34d399" stroke-width="3"/>
+    <text x="1029" y="294" fill="#a7f3d0" font-size="20" font-weight="700">CREATOR</text><text x="1029" y="342" fill="#fff" font-size="28" font-weight="700">Revenue</text><text x="1029" y="376" fill="#cbd5e1" font-size="18">check Studio</text>
+  </g>
+  <g stroke="#7dd3fc" stroke-width="4" fill="none" marker-end="url(#arrow)"><path d="M304 322h38"/><path d="M590 322h38"/><path d="M876 322h38"/></g>
+  <rect x="64" y="486" width="1072" height="112" rx="20" fill="#111827" stroke="#475569" stroke-width="2"/>
+  <text x="96" y="532" fill="#f8fafc" font-family="Arial,sans-serif" font-size="21" font-weight="700">What this diagram does not tell you</text>
+  <text x="96" y="570" fill="#cbd5e1" font-family="Arial,sans-serif" font-size="19">It gives no fixed rate, guaranteed amount, or account-specific result. Check YouTube Studio for your own figures.</text>
+</svg>
