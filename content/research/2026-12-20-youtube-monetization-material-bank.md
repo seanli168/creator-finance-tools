@@ -6,8 +6,9 @@
 - **Candidate question:** Can a channel apply to YPP if some uploads have Content ID claims?
 - **Verbatim creator question:** “Couldn't find a good answer to this so decided to ask here. If some of your videos have copyright claim and some of them don't are you able to still get monetized?” [r/NewTubers question](https://www.reddit.com/r/NewTubers/comments/1ty9tdx/couldnt_find_a_good_answer_to_this_so_decided_to/), checked Dec 20, 2026. Audience evidence only.
 - **Official sources, checked Dec 20, 2026:** [Learn about copyright claims](https://support.google.com/youtube/answer/6013276?hl=en); [YPP overview & eligibility](https://support.google.com/youtube/answer/72851?hl=en); [Dispute a Content ID claim](https://support.google.com/youtube/answer/2797454?hl=en).
-- **YTLarge daily check:** monetization checker and other pages surfaced by a search for the topic. No sampled page gave an owner-side reproducible separation of exact claim policy, Earn qualified counter, and channel-wide YPP review. This is a sampled gap, not a claim that no other page exists.
-- **TubeBuddy / CoSchedule:** weekly check was completed Dec 19; no additional weekly review due today.
+- **YTLarge daily check:** searched the domain for copyright claims and YPP eligibility. The sampled results surfaced its public channel monetization checker, but no claim-specific owner workflow. This is a sampled gap, not a claim that no other page exists.
+- **TubeBuddy weekly check:** [Copyright Strike vs. Claim](https://www.tubebuddy.com/blog/whats-the-difference-between-a-copyright-strike-and-a-copyright-claim/) covers claim-versus-strike effects and the rightsholder's monetization options. It does not give a reproducible sequence that keeps claim action, Earn activity, and channel review in separate records. Weekly check date: Dec 20.
+- **CoSchedule weekly check:** searched for YouTube copyright claims and YPP eligibility; no relevant page surfaced in the sampled results. Weekly check date: Dec 20.
 - **Overlap check:** searched current `content/blog` for copyright claims, Content ID, claim policy, YPP application, strikes, and qualified watch hours. Existing pages mention copyright claims as a video issue or discuss reused content, but no page was found that answers the precise mixed-claim channel question using separate claim / Earn / review records.
 
 ## Published article
@@ -20,8 +21,11 @@
 
 ## Next workday candidate — Dec 21
 
-Candidate: “Why does YouTube Earn show fewer public watch hours than Analytics?”
-- Search official help pages on YPP qualified watch hours and Studio Analytics, and re-check overlap before use.
-- Add only if an accessible original creator question can be cited verbatim, with a working source link; otherwise record that the candidate lacks audience evidence and choose another source-backed question.
-- Angle: reproduce aligned date window and content-type exclusions, then report the Earn counter without deriving it from total Analytics watch time.
-- No monthly search volume has been verified; none claimed.
+### How long does YouTube YPP review take when Earn says “In progress”?
+
+- **Target:** `youtube monetization`; the question is about an already-submitted channel review, not eligibility thresholds.
+- **Verbatim creator question:** “I applied for the YouTube Partner Program 5 days ago. I’ve completed the first two steps (accepted terms and linked AdSense), but the channel review still says \"In progress.\" For those who recently applied, how long did your review take? Is this normal?” [r/NewTubers thread](https://www.reddit.com/r/NewTubers/comments/1ycgvnw/ypp_review_still_in_progress_after_5_days/), posted Dec 4, 2026; opened and checked Dec 20, 2026.
+- **Official source:** [YouTube Partner Program overview & eligibility](https://support.google.com/youtube/answer/72851?hl=en), checked Dec 20, 2026. It says **In Progress** under **Get Reviewed** means the application was received, typical review is about one month, delays can occur, applications are handled in order, and changes to video privacy or deleting videos might affect the application.
+- **Independent angle:** make a no-guess timeline from the completed signup steps, the exact Earn status, submission date, and current date. Treat “about one month” as typical rather than a deadline, and keep anecdotal Reddit turnaround times separate from official guidance.
+- **Duplicate check:** `youtube-monetization-watch-hours-drop-pending-review.md` explains counter movement while an application is pending; it does not center on the time expectation or distinguish status confirmation from a calendar countdown. Recheck overlap before drafting.
+- **Search-volume evidence:** none verified; no monthly number recorded.

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+  <title id="title">Blog traffic and monetization paths</title>
+  <desc id="desc">A diagram showing that traffic intent flows into different monetization paths: affiliate referrals, display advertising, and services. Visitor count alone does not determine earnings.</desc>
+  <rect width="1200" height="680" rx="32" fill="#f4f7fb"/>
+  <text x="64" y="80" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#14233d">Traffic becomes income through different paths</text>
+  <text x="64" y="124" font-family="Arial,sans-serif" font-size="20" fill="#53647d">Visitor count alone cannot answer whether a blog will earn</text>
+  <g font-family="Arial,sans-serif">
+    <rect x="70" y="215" width="310" height="275" rx="24" fill="#fff" stroke="#cdd8e8" stroke-width="3"/>
+    <text x="105" y="274" font-size="26" font-weight="700" fill="#14233d">Traffic mix</text>
+    <text x="105" y="329" font-size="21" fill="#354761">Search intent</text><text x="105" y="369" font-size="21" fill="#354761">Audience location</text><text x="105" y="409" font-size="21" fill="#354761">Pageviews &amp; return visits</text><text x="105" y="449" font-size="21" fill="#354761">Topic and trust</text>
+    <path d="M395 350h95m-18-20 22 20-22 20" fill="none" stroke="#3478c8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="510" y="215" width="270" height="275" rx="24" fill="#eaf3ff" stroke="#b9d1fa" stroke-width="3"/>
+    <text x="545" y="274" font-size="26" font-weight="700" fill="#14233d">Choose a path</text>
+    <text x="545" y="329" font-size="21" fill="#354761">Purchase intent?</text><text x="545" y="369" font-size="21" fill="#354761">Ad inventory?</text><text x="545" y="409" font-size="21" fill="#354761">Useful service?</text><text x="545" y="449" font-size="21" fill="#354761">Match offer to need</text>
+    <path d="M795 350h85m-18-20 22 20-22 20" fill="none" stroke="#3478c8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="900" y="185" width="235" height="90" rx="18" fill="#d9f3ec"/><rect x="900" y="307" width="235" height="90" rx="18" fill="#fff0cf"/><rect x="900" y="429" width="235" height="90" rx="18" fill="#f2defb"/>
+    <text x="1018" y="241" text-anchor="middle" font-size="23" font-weight="700" fill="#176b59">Affiliate</text><text x="1018" y="363" text-anchor="middle" font-size="23" font-weight="700" fill="#8b5a00">Display ads</text><text x="1018" y="485" text-anchor="middle" font-size="23" font-weight="700" fill="#713c93">Services</text>
+  </g>
+  <text x="64" y="590" font-family="Arial,sans-serif" font-size="20" fill="#53647d">Estimate only after choosing a path; no traffic threshold guarantees income.</text>
+</svg>

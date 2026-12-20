@@ -11,6 +11,8 @@ tags: ["blog traffic", "blog income", "affiliate marketing"]
 
 One of the most common questions new bloggers ask is how much traffic is needed before a website starts earning money.
 
+<img src="/images/blog-traffic-monetization-paths.svg" alt="Diagram connecting traffic mix and search intent to affiliate, advertising, and service monetization paths" width="1200" height="680" loading="lazy" />
+
 The answer depends on the monetization method.
 
 ---
