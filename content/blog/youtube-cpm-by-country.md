@@ -11,6 +11,8 @@ tags: ["youtube cpm", "youtube earnings", "youtube monetization"]
 
 One of the biggest factors affecting YouTube revenue is audience location.
 
+<img src="/images/youtube-cpm-country-factors.svg" alt="Diagram showing how audience location and advertiser demand relate to CPM, while creator RPM and final pay also depend on other factors" width="1200" height="680" loading="lazy" />
+
 Creators with mostly US viewers often earn dramatically more money than channels with traffic from lower-income countries.
 
 ---

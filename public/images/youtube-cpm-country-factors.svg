@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+  <title id="title">How audience location relates to YouTube CPM</title>
+  <desc id="desc">A three-step diagram: viewer location influences advertiser demand; ad impressions and monetized playback relate to CPM; creator revenue is not the same as CPM and also depends on other factors.</desc>
+  <rect width="1200" height="680" rx="32" fill="#f4f7fb"/>
+  <text x="64" y="80" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#14233d">Why CPM can differ by audience location</text>
+  <text x="64" y="124" font-family="Arial,sans-serif" font-size="20" fill="#53647d">A causal map, not a country rate table</text>
+  <g font-family="Arial,sans-serif">
+    <rect x="64" y="200" width="300" height="300" rx="24" fill="#fff" stroke="#cdd8e8" stroke-width="3"/>
+    <circle cx="112" cy="250" r="27" fill="#d9f3ec"/><text x="112" y="259" text-anchor="middle" font-size="24" font-weight="700" fill="#176b59">1</text>
+    <text x="96" y="330" font-size="28" font-weight="700" fill="#14233d">Audience</text>
+    <text x="96" y="375" font-size="22" fill="#354761">Where viewers are</text><text x="96" y="412" font-size="22" fill="#354761">is one input into</text><text x="96" y="449" font-size="22" fill="#354761">advertiser demand.</text>
+    <rect x="450" y="200" width="300" height="300" rx="24" fill="#fff" stroke="#cdd8e8" stroke-width="3"/>
+    <circle cx="498" cy="250" r="27" fill="#dce9ff"/><text x="498" y="259" text-anchor="middle" font-size="24" font-weight="700" fill="#2857a5">2</text>
+    <text x="482" y="330" font-size="28" font-weight="700" fill="#14233d">Ad market</text>
+    <text x="482" y="375" font-size="22" fill="#354761">Demand, format,</text><text x="482" y="412" font-size="22" fill="#354761">season, and the</text><text x="482" y="449" font-size="22" fill="#354761">impression mix vary.</text>
+    <rect x="836" y="200" width="300" height="300" rx="24" fill="#fff" stroke="#cdd8e8" stroke-width="3"/>
+    <circle cx="884" cy="250" r="27" fill="#fff0cf"/><text x="884" y="259" text-anchor="middle" font-size="24" font-weight="700" fill="#8b5a00">3</text>
+    <text x="868" y="330" font-size="28" font-weight="700" fill="#14233d">Creator result</text>
+    <text x="868" y="375" font-size="22" fill="#354761">CPM is not the</text><text x="868" y="412" font-size="22" fill="#354761">same as a creator's</text><text x="868" y="449" font-size="22" fill="#354761">RPM or final pay.</text>
+    <path d="M380 350h54m-18-18 18 18-18 18M766 350h54m-18-18 18 18-18 18" fill="none" stroke="#3478c8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="64" y="590" font-family="Arial,sans-serif" font-size="20" fill="#53647d">Compare the same metric and reporting window before drawing a country-level conclusion.</text>
+</svg>

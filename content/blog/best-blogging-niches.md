@@ -9,6 +9,8 @@ date: "2026-06-30"
 
 Choosing the right niche is one of the most important blogging decisions.
 
+<img src="/images/blogging-niche-fit-framework.svg" alt="Three-part niche-fit diagram combining audience demand, a workable monetization path, and sustainable expertise" width="1200" height="680" loading="lazy" />
+
 ## Finance
 
 One of the highest-paying categories online.
