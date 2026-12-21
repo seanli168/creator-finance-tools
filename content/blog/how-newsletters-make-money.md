@@ -13,6 +13,8 @@ Email newsletters have become one of the fastest-growing creator business models
 
 Many creators now consider email lists more valuable than social media followers.
 
+<img src="/images/newsletter-revenue-streams-map.svg" alt="Four newsletter revenue paths: sponsorships, paid subscriptions, affiliate referrals, and products or services" width="1200" height="640" loading="lazy" />
+
 ---
 
 # Why Email Lists Matter
