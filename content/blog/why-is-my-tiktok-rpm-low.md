@@ -9,6 +9,8 @@ date: "2026-07-02"
 
 Many creators struggle with low TikTok RPM.
 
+<img src="/images/tiktok-rpm-context-map.svg" alt="A context map for TikTok RPM: compare the reporting period, audience mix, eligible views, and creator-program status without assuming a universal rate" width="1200" height="640" loading="lazy" />
+
 ## 7 Main Reasons
 
 ### 1. Low-value audience countries

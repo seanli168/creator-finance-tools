@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" role="img" aria-labelledby="title desc">
+  <title id="title">Income paths available to a small YouTube creator</title>
+  <desc id="desc">A map from a useful video library and audience to possible YouTube revenue features and independent business income. Eligibility and actual earnings are not assumed.</desc>
+  <rect width="1200" height="660" rx="32" fill="#f4f7fb"/>
+  <text x="600" y="74" text-anchor="middle" font-family="Arial,sans-serif" font-size="36" font-weight="700" fill="#14233d">A small channel can have different income paths</text>
+  <text x="600" y="114" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#53647d">These are possible routes, not a promise that every channel qualifies</text>
+  <rect x="420" y="238" width="360" height="168" rx="28" fill="#173b6c"/>
+  <text x="600" y="295" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#fff">Useful video library</text>
+  <text x="600" y="338" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#dce9ff">Audience trust + repeat viewing</text>
+  <g font-family="Arial,sans-serif">
+    <rect x="56" y="160" width="286" height="180" rx="22" fill="#fff" stroke="#9bb7ee" stroke-width="3"/>
+    <text x="82" y="206" font-size="25" font-weight="700" fill="#174ea6">YouTube features</text>
+    <text x="82" y="247" font-size="19" fill="#354761">Ads &amp; Premium</text><text x="82" y="278" font-size="19" fill="#354761">Memberships &amp; Supers</text><text x="82" y="309" font-size="17" fill="#53647d">If eligible and enabled</text>
+    <rect x="858" y="160" width="286" height="180" rx="22" fill="#fff" stroke="#9bdac5" stroke-width="3"/>
+    <text x="884" y="206" font-size="25" font-weight="700" fill="#13795b">Brand deals</text>
+    <text x="884" y="247" font-size="19" fill="#354761">Sponsored placements</text><text x="884" y="278" font-size="19" fill="#354761">Agreed campaign terms</text><text x="884" y="309" font-size="17" fill="#53647d">Track each contract</text>
+    <rect x="56" y="420" width="286" height="164" rx="22" fill="#fff" stroke="#e4c582" stroke-width="3"/>
+    <text x="82" y="466" font-size="25" font-weight="700" fill="#8b5a00">Affiliate links</text>
+    <text x="82" y="507" font-size="19" fill="#354761">Disclosed referrals</text><text x="82" y="538" font-size="17" fill="#53647d">Measure tracked actions</text>
+    <rect x="858" y="420" width="286" height="164" rx="22" fill="#fff" stroke="#c4a8e8" stroke-width="3"/>
+    <text x="884" y="466" font-size="25" font-weight="700" fill="#6843a4">Own offers</text>
+    <text x="884" y="507" font-size="19" fill="#354761">Products or services</text><text x="884" y="538" font-size="17" fill="#53647d">Track sales separately</text>
+    <path d="M402 280 350 250m448 30 52-30M402 362l-52 88m448-88 52 88" fill="none" stroke="#5378af" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <text x="600" y="627" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#53647d">Subscriber count alone does not establish eligibility or predict income.</text>
+</svg>

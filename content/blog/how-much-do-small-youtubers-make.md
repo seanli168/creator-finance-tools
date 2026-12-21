@@ -15,6 +15,8 @@ But many creators are surprised to learn that even modest channels can generate 
 
 Especially in the right niche.
 
+<img src="/images/small-youtube-channel-income-paths.svg" alt="Possible income paths for a small YouTube channel: platform features when eligible, brand deals, affiliate links, and the creator’s own offers" width="1200" height="660" loading="lazy" />
+
 ---
 
 # Most Small Channels Earn Modest Ad Revenue
