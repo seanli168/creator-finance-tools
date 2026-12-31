@@ -29,6 +29,20 @@ The February 2027 announcement contains separate requirements for different purp
 
 These are YouTube’s stated categories as checked on December 9, 2026. Its announcement says the higher ads and Premium entry thresholds apply to new creators and that a channel already in YPP is not impacted by that threshold change. The page does not give a separate example for someone who has earlier-access features but has not activated ads or Premium sharing. If that describes your channel, read the exact path and status shown in your own Studio → Earn page instead of assuming which cohort applies. ([YouTube’s YPP changes](https://support.google.com/youtube/answer/12843009) · [YPP overview and eligibility](https://support.google.com/youtube/answer/72851))
 
+## If a YPP application is still under review on February 1
+
+**Quick answer:** YouTube says the higher entry thresholds start February 1, 2027, and describes them as applying to “new creators.” Its published update does not spell out a separate example for an application submitted before that date whose review is still pending on February 1. Do not assume that the submission date or decision date alone settles your case: record the exact status in Studio → Earn and use the threshold and instructions YouTube shows for your channel.
+
+To make the situation reproducible, keep a small date record rather than relying on a forum prediction:
+
+1. Record the date Earn first showed the route as available and the exact route/threshold text displayed.
+2. Record when each signup step was completed. YouTube says the channel enters the review queue after accepting YPP terms and linking an active AdSense for YouTube account; **In Progress** under **Get Reviewed** means the application was received.
+3. If the review crosses February 1, save the Earn status and the displayed eligibility text on that date. Compare it with the official update, then ask Creator Support through Studio if the page does not say which rule applies. Do not interpret a pending review as approval or rejection.
+
+The official update says the new 8,000-hour or 20-million-qualified-Shorts route applies to new creators starting February 1, and says existing YPP status is unaffected. The eligibility page describes the review queue and says applications are handled in the order received, but neither page gives the exact pending-application transition example above. That gap is the answer: the public text does not establish a universal “submit by Jan 31 and you are grandfathered” rule. A public checker can show public subscriber and video counts only; it cannot read the private Earn route, application timestamp, or review status. ([YouTube’s February 1 update](https://support.google.com/youtube/answer/12843009?hl=en) · [YPP eligibility and review steps](https://support.google.com/youtube/answer/72851?hl=en))
+
+A creator recently asked whether there was a rush-related backlog: “I'm wondering if it's just a massive backlog right now with everyone rushing to apply before the new requirements in February.” That is a question about review timing, not evidence of which threshold YouTube will use. Treat replies and individual review times as anecdotes, not policy. ([Creator question on r/NewTubers](https://www.reddit.com/r/NewTubers/comments/1ylscqd/over_3_weeks_waiting_on_ypp_review_anyone_else/))
+
 ## What current partners should do before January 31
 
 The terms deadline is a separate action from meeting an entry threshold. YouTube says creators should review and accept the updated terms in YouTube Studio by January 31, 2027. If a module’s updated terms are not accepted by then, the associated monetization features stop earning from February 1; YouTube says accepting later can restore access to those features. The page also says this does not change the channel’s YPP status. ([YouTube’s terms update](https://support.google.com/youtube/answer/12843009))
